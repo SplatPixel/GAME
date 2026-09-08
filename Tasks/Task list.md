@@ -17,14 +17,21 @@ Three tasks max (another government lie)
 
 
 ## Hammer
+- [[bugfixing t]]
 
 
 ## Jargo
+- [[bugfixing t]]
+- [[drawing t]]
 
 
 ## Reanna
+- [[designing t]]
+- [[bugfixing t]]
 
 
 ## Xenia
+- [[writing t]]
+- [[bugfixing t]]
 
 

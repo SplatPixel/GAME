@@ -11,14 +11,19 @@
             "id": "73f49ac8b45d5658",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "kanban",
               "state": {
-                "file": "Dev docs/basic idea.md",
-                "mode": "source",
-                "source": false
+                "file": "Kanban.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    null
+                  ]
+                }
               },
-              "icon": "lucide-file",
-              "title": "basic idea"
+              "icon": "lucide-trello",
+              "title": "Kanban"
             }
           }
         ]
@@ -204,10 +209,17 @@
   },
   "active": "73f49ac8b45d5658",
   "lastOpenFiles": [
-    "Dev docs/Management/Untitled.md",
-    "Dev docs/basic idea.md",
-    "Task list.md",
+    "tasks/drawing t.md",
     "Kanban.md",
+    "tasks/designing t.md",
+    "Task list.md",
+    "tasks/writing t.md",
+    "tasks/producing t.md",
+    "tasks/new song t.md",
+    "tasks/bugfixing t.md",
+    "tasks",
+    "Dev docs/basic idea.md",
+    "Dev docs/Management/Untitled.md",
     "Task Repository.md",
     "Dev docs/Management",
     "templates",
