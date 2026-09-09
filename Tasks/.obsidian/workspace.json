@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dev docs/Management/Untitled.md",
+                "file": "Task list.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "Task list"
             }
           }
         ]
@@ -204,11 +204,12 @@
   },
   "active": "73f49ac8b45d5658",
   "lastOpenFiles": [
-    "Dev docs/DesignDocument.md",
-    "DesignDocument.md",
-    "Dev docs/basic idea.md",
-    "Task list.md",
     "Kanban.md",
+    "Task list.md",
+    "Dev docs/DesignDocument.md",
+    "Dev docs/basic idea.md",
+    "Dev docs/Management/Untitled.md",
+    "DesignDocument.md",
     "tasks/drawing t.md",
     "tasks/designing t.md",
     "tasks/writing t.md",
@@ -216,7 +217,6 @@
     "tasks/new song t.md",
     "tasks/bugfixing t.md",
     "tasks",
-    "Dev docs/Management/Untitled.md",
     "Task Repository.md",
     "Dev docs/Management",
     "templates",

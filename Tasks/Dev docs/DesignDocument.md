@@ -8,7 +8,7 @@ WE are a crew member of the ship sent to fix/repair the ship while it is on its 
 
 In the middle of the night another ship from earth has collided with ours and anti-gravity has depleted forcing us to only use jetpacks as modes of transportation. While exploring our ship looking to fix the anti-gravity (with another crew member?) and trying to send a distress signal to anybody nearby, we find our monster lurking. 
 ### General Gameplay
-The plan is to electrocute the monster by finding items on the ship. Goal: create some sort of electrical device that when monster steps on it, it dies [TRAP IT AND KILL IT INSTEAD?]. But the monster takes a crew member one by one. 
+The plan is to electrocute the monster by finding items on the ship. Goal: create some sort of electrical device that when monster steps on it, it dies {TRAP IT AND KILL IT INSTEAD?}. But the monster takes a crew member one by one. 
 
 Over the span of one day the player uses jetpack and uses skills from their job to traverse the ship and collect items, all while maintaining their oxygen levels. As player traverses they see remains of other crewmates that have been taken by the monster. 
 ### Endings
@@ -24,7 +24,7 @@ Over the span of one day the player uses jetpack and uses skills from their job 
   <img width="1416" height="884" alt="Untitled" src="https://github.com/user-attachments/assets/308e6477-f129-43ce-8fbc-8019bc5b64b5" />
 ### Oxygen Levels:
 - A bar located somewhere on screen will indicate the oxygen level of our player
-- Certain rooms on map will have a supply of oxygen, but some required the oxygen supply to be fixed via a minigame [UNDECIDED]
+- Certain rooms on map will have a supply of oxygen, but some required the oxygen supply to be fixed via a minigame {UNDECIDED}
 ## Characters:
 ### NPCs
 Crew Members:
@@ -32,9 +32,9 @@ Crew Members:
 - Vice Captain / Pilot
 - Scientists x2 (Collects data on metal samples to see if it is feasible to use)
 - Communications Operator
-- Engineer [Player]
+- Engineer {Player}
 ### Monster
-Name: Sleeptalker [UNDECIDED]
+Name: Sleeptalker {UNDECIDED}
 Characteristics:
 - Shapeshifter: changes into other crew members after absorbing them (takes only outer layer leaving bones and organs)
 - Weaknesses: Electricity(?), cannot enter a room without being invited in
@@ -45,7 +45,7 @@ VISUAL:
 <img width="515" height="585" alt="Screenshot 2026-09-08 at 5 05 30 PM" src="https://github.com/user-attachments/assets/980574a5-9d7c-4e9c-94e5-dfd27327d319" />
 
 ### Player
-Name: [UNDECIDED]
+Name: {UNDECIDED}
 Characteristics:
 - Occupation: depends on what ability we’d like to choose
 - Man: Mid to late 30s
