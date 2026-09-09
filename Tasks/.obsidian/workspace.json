@@ -11,19 +11,14 @@
             "id": "73f49ac8b45d5658",
             "type": "leaf",
             "state": {
-              "type": "kanban",
+              "type": "markdown",
               "state": {
-                "file": "Kanban.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    null
-                  ]
-                }
+                "file": "Task list.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-trello",
-              "title": "Kanban"
+              "icon": "lucide-file",
+              "title": "Task list"
             }
           }
         ]
@@ -209,10 +204,10 @@
   },
   "active": "73f49ac8b45d5658",
   "lastOpenFiles": [
-    "tasks/drawing t.md",
     "Kanban.md",
-    "tasks/designing t.md",
     "Task list.md",
+    "tasks/drawing t.md",
+    "tasks/designing t.md",
     "tasks/writing t.md",
     "tasks/producing t.md",
     "tasks/new song t.md",

@@ -17,19 +17,19 @@ kanban-plugin: board
 - [ ] [[designing t]]
 	#Reanna #design
 - [ ] [[bugfixing t]]
-    #Reanna #Programming
-
+	#Reanna #Programming
 - [ ] [[bugfixing t]]
-    #Xenia #Programming
-
+	#Xenia #Programming
 - [ ] [[bugfixing t]]
-    #Jargo #Programming
-
+	#Jargo #Programming
 - [ ] [[bugfixing t]]
-    #Hammer #Programming
-
+	#Hammer #Programming
 - [ ] [[drawing t]]
-    #Jargo #Visual
+	#Jargo #Visual
+- [ ] [[bugfixing t]]
+	#Butterfliez #Programming
+- [ ] [[bugfixing t]]
+    #Snick #Programming
 
 
 
