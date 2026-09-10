@@ -7,7 +7,7 @@ kanban-plugin: board
 ## Permanent tasks
 
 - [ ] [[producing t]]
-	#Captain #producing
+	#Captain #Producing
 - [ ] [[new song t]]
 	#Captain #Audio
 - [ ] [[bugfixing t]]
@@ -15,7 +15,7 @@ kanban-plugin: board
 - [ ] [[writing t]]
 	#Xenia #writing
 - [ ] [[designing t]]
-	#Reanna #design
+	#Reanna #Design
 - [ ] [[bugfixing t]]
 	#Reanna #Programming
 - [ ] [[bugfixing t]]
@@ -56,10 +56,11 @@ kanban-plugin: board
 
 - [ ] [[narrative structure t]]
 	#Xenia #Writing
-
-
 - [ ] [[update design document t]]
-    #Reanna #Design
+	#Reanna #Design
+- [ ] [[loggerbot update t]]
+	#Captain #Producing
+
 
 
 

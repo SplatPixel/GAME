@@ -15,7 +15,7 @@ Three tasks max (another government lie)
 - [[new song t]]
 - [[bugfixing t]]
 - [[common screen song t]]
-
+- [[loggerbot update t]]
 
 ## Hammer
 - [[bugfixing t]]
