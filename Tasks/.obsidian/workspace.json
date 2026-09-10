@@ -11,19 +11,14 @@
             "id": "73f49ac8b45d5658",
             "type": "leaf",
             "state": {
-              "type": "kanban",
+              "type": "markdown",
               "state": {
-                "file": "Kanban.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    null
-                  ]
-                }
+                "file": "Dev docs/Management/Untitled.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-trello",
-              "title": "Kanban"
+              "icon": "lucide-file",
+              "title": "Untitled"
             }
           }
         ]
@@ -207,23 +202,47 @@
       "obsidian-trash-explorer:Open trash explorer": false
     }
   },
-  "active": "73f49ac8b45d5658",
+  "active": "99ea4fcb8a72507c",
   "lastOpenFiles": [
-    "tasks/drawing t.md",
-    "Kanban.md",
-    "tasks/designing t.md",
-    "Task list.md",
-    "tasks/writing t.md",
-    "tasks/producing t.md",
-    "tasks/new song t.md",
-    "tasks/bugfixing t.md",
-    "tasks",
     "Dev docs/basic idea.md",
     "Dev docs/Management/Untitled.md",
-    "Task Repository.md",
+    "Kanban.md",
+    "loggerbot update t.md",
+    "Dev docs/Design/oldDesignDocument.md",
+    "Dev docs/Design/Art/Character design.md",
+    "Dev docs/Design/Art/Level design.md",
+    "Dev docs/Design/Art",
+    "Dev docs/Design/Untitled.canvas",
+    "Dev docs/Design/Characters/Player.md",
+    "Dev docs/Design/Characters/NPC's.md",
+    "Dev docs/Design/Characters/Monster.md",
+    "Dev docs/Design/Characters",
+    "Dev docs/Design/Mechanics/Oxygen.md",
+    "Dev docs/Design/Mechanics/Jetpack.md",
+    "Dev docs/Design/Mechanics",
+    "Dev docs/Design/Gameplay/Endings.md",
+    "Dev docs/Design/Gameplay/General gameplay.md",
+    "Dev docs/Design/Gameplay/Tutorial.md",
+    "Dev docs/Design/Gameplay",
+    "Dev docs/Design/Untitled.md",
+    "tasks/update design document t.md",
+    "tasks/designing t.md",
+    "Dev docs/Design",
+    "tasks/narrative structure t.md",
+    "Dev docs/Narrative/opening stories.md",
+    "Dev docs/Narrative/Narrative structure.md",
+    "tasks/opening stories t.md",
+    "Dev docs/Narrative",
+    "tasks/player collision t.md",
+    "tasks/player spritesheet t.md",
+    "tasks/player movement wasd t.md",
+    "tasks/images/scaled_sheet.png",
+    "tasks/prototype room t.md",
+    "tasks/images/stage1_tilemap.png",
+    "tasks/images/background spritesheet t.png",
+    "tasks/images",
+    "tasks",
     "Dev docs/Management",
-    "templates",
-    "Dev docs",
-    "Welcome.md"
+    "templates"
   ]
 }
