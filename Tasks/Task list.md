@@ -14,31 +14,41 @@ Three tasks max (another government lie)
 - [[producing t]]
 - [[new song t]]
 - [[bugfixing t]]
+- [[common screen song t]]
 
 
 ## Hammer
 - [[bugfixing t]]
+- [[player movement wasd t]]
 
 
 ## Jargo
 - [[bugfixing t]]
 - [[drawing t]]
+- [[background spritesheet t]]
+- [[player spritesheet t]]
 
 
 ## Reanna
 - [[designing t]]
 - [[bugfixing t]]
+- [[prototype room t]]
+- [[update design document t]]
 
 
 ## Xenia
 - [[writing t]]
 - [[bugfixing t]]
+- [[opening stories t]]
+- [[narrative structure t]]
 
 
 ## Butterfliez
 - [[bugfixing t]]
+- [[player movement mouse t]]
 
 
 ## Snick
 - [[bugfixing t]]
+- [[player collision t]]
 

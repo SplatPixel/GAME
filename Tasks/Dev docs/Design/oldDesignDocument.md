@@ -1,3 +1,6 @@
+
+everything here appears in segments of the design folder. If your Reanna pls delete this at some point.
+
 # Breach: Design Document
 This document will serve as guidelines for the game our team intends to create. Information here can be changed if agreed upon all members of Hubble-Baloo Studios. 
 ## Gameplay

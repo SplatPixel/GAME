@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Task list.md",
+                "file": "Dev docs/Design/oldDesignDocument.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Task list"
+              "title": "oldDesignDocument"
             }
           }
         ]
@@ -204,23 +204,45 @@
   },
   "active": "73f49ac8b45d5658",
   "lastOpenFiles": [
+    "Dev docs/Design/Art/Character design.md",
+    "Dev docs/Design/oldDesignDocument.md",
+    "Dev docs/Design/Art/Level design.md",
+    "Dev docs/Design/Art",
+    "Dev docs/Design/Untitled.canvas",
+    "Dev docs/Design/Characters/Player.md",
+    "Dev docs/Design/Characters/NPC's.md",
+    "Dev docs/Design/Characters/Monster.md",
+    "Dev docs/Design/Characters",
+    "Dev docs/Design/Mechanics/Oxygen.md",
+    "Dev docs/Design/Mechanics/Jetpack.md",
+    "Dev docs/Design/Mechanics",
+    "Dev docs/Design/Gameplay/Endings.md",
+    "Dev docs/Design/Gameplay/General gameplay.md",
+    "Dev docs/Design/Gameplay/Tutorial.md",
+    "Dev docs/Design/Gameplay",
+    "Dev docs/Design/Untitled.md",
+    "tasks/update design document t.md",
     "Kanban.md",
-    "Task list.md",
-    "Dev docs/DesignDocument.md",
-    "Dev docs/basic idea.md",
-    "Dev docs/Management/Untitled.md",
-    "DesignDocument.md",
-    "tasks/drawing t.md",
     "tasks/designing t.md",
-    "tasks/writing t.md",
-    "tasks/producing t.md",
-    "tasks/new song t.md",
-    "tasks/bugfixing t.md",
+    "Dev docs/Design",
+    "tasks/narrative structure t.md",
+    "Dev docs/Narrative/opening stories.md",
+    "Dev docs/Narrative/Narrative structure.md",
+    "tasks/opening stories t.md",
+    "Dev docs/Narrative",
+    "tasks/player collision t.md",
+    "tasks/player spritesheet t.md",
+    "tasks/player movement wasd t.md",
+    "tasks/images/scaled_sheet.png",
+    "tasks/prototype room t.md",
+    "tasks/background spritesheet t.md",
+    "tasks/images/stage1_tilemap.png",
+    "tasks/images/background spritesheet t.png",
+    "tasks/images",
+    "tasks/player movement mouse t.md",
+    "tasks/common screen song t.md",
     "tasks",
-    "Task Repository.md",
     "Dev docs/Management",
-    "templates",
-    "Dev docs",
-    "Welcome.md"
+    "templates"
   ]
 }
