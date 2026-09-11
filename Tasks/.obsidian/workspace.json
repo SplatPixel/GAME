@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Task list.md",
+                "file": "Dev docs/Management/Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Task list"
+              "title": "Untitled"
             }
           }
         ]
@@ -174,12 +174,22 @@
             "state": {
               "type": "QUICKSHARE_SIDE_VIEW",
               "state": {},
+              "icon": "lucide-ghost",
+              "title": "QUICKSHARE_SIDE_VIEW"
+            }
+          },
+          {
+            "id": "452c9ff36206edd2",
+            "type": "leaf",
+            "state": {
+              "type": "QUICKSHARE_SIDE_VIEW",
+              "state": {},
               "icon": "cloud",
               "title": "QuickShare"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -204,14 +214,7 @@
   },
   "active": "73f49ac8b45d5658",
   "lastOpenFiles": [
-    "Task Repository.md",
-    "Dev docs/Design/Gameplay/General gameplay.md",
-    "Dev docs/Design/Gameplay/Endings.md",
-    "tasks/loggerbot update t.md",
-    "Kanban.md",
-    "Task list.md",
-    "Dev docs/Management/Untitled.md",
-    "Dev docs/basic idea.md",
+    "Dev docs/DesignDocument.md",
     "tasks/update design document t.md",
     "tasks/prototype room t.md",
     "tasks/player spritesheet t.md",
@@ -220,6 +223,7 @@
     "tasks/player collision t.md",
     "tasks/opening stories t.md",
     "tasks/narrative structure t.md",
+    "tasks/loggerbot update t.md",
     "tasks/images/stage1_tilemap.png",
     "tasks/images/scaled_sheet.png",
     "tasks/images/background spritesheet t.png",
@@ -229,18 +233,23 @@
     "Dev docs/Narrative/opening stories.md",
     "Dev docs/Narrative/Narrative structure.md",
     "Dev docs/Narrative",
-    "Dev docs/Design/Gameplay/Tutorial.md",
     "Dev docs/Design/Mechanics/Oxygen.md",
     "Dev docs/Design/Mechanics/Jetpack.md",
-    "Dev docs/Design/Characters/Monster.md",
+    "Dev docs/Design/Gameplay/Tutorial.md",
+    "Dev docs/Design/Gameplay/General gameplay.md",
+    "Dev docs/Design/Gameplay/Endings.md",
     "Dev docs/Design/Characters/Player.md",
     "Dev docs/Design/Characters/NPC's.md",
+    "Dev docs/Design/Characters/Monster.md",
+    "Dev docs/Design/Art/Level design.md",
+    "Dev docs/Design/Art/Character design.md",
+    "Dev docs/Design/oldDesignDocument.md",
     "Dev docs/Design/Mechanics",
     "Dev docs/Design/Gameplay",
     "Dev docs/Design/Characters",
     "Dev docs/Design/Art",
     "Dev docs/Design",
-    "Dev docs/Design/Untitled.canvas",
+    "Dev docs/Management/Untitled.md",
     "tasks",
     "Dev docs/Management",
     "templates"
