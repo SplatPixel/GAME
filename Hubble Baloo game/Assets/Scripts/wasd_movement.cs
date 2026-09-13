@@ -9,9 +9,10 @@ public class wasd_movement : MonoBehaviour
     public float runSpeed = 8f;
     public float acceleration = 40f;
     public float deacceleration = 10f;
-    public float turnSpeed = 400f;
+    public float turnSpeed = 128f;
     private float moveInput = 0f;
     private float turnInput = 0f;
+    private float moveSpeed = 0f;
 
     private Rigidbody2D rb;
     // Start is called before the first frame update
@@ -23,7 +24,7 @@ public class wasd_movement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        float moveSpeed = walkSpeed;
+        moveSpeed = walkSpeed;
         if (Input.GetKey(KeyCode.W)) {
             moveInput = 1f;
             if (Input.GetKey(KeyCode.LeftShift)) {
@@ -41,7 +42,11 @@ public class wasd_movement : MonoBehaviour
         if (Input.GetKey(KeyCode.D)) {
             turnInput -= 1f;
         }
-        float rotationAmount = rb.rotation + turnInput * turnSpeed * Time.deltaTime;
+        
+    }
+
+    void FixedUpdate() {
+        float rotationAmount = rb.rotation + (turnInput * turnSpeed * Time.fixedDeltaTime);
         rb.MoveRotation(rotationAmount);
         Vector2 targetVelocity = transform.up * moveInput * moveSpeed;
         float rate = 0f;
@@ -51,6 +56,6 @@ public class wasd_movement : MonoBehaviour
             rate = acceleration;
         }
 
-        rb.velocity = Vector2.MoveTowards(rb.velocity, targetVelocity, rate*Time.deltaTime);
+        rb.velocity = Vector2.MoveTowards(rb.velocity, targetVelocity, rate*Time.fixedDeltaTime);
     }
 }
