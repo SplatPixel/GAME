@@ -1141,7 +1141,7 @@ MonoBehaviour:
   runSpeed: 8
   acceleration: 40
   deacceleration: 10
-  turnSpeed: 1000
+  turnSpeed: 128
 --- !u!50 &997983698
 Rigidbody2D:
   serializedVersion: 4
