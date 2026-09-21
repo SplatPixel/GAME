@@ -5262,15 +5262,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a751f4d0544e7dd4986dd51293695975, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  holePanel: {fileID: 1524138379}
-  holeImage: {fileID: 1370841100}
-  width: 10
-  height: 8
-  tileSize: 16
-  foamSpeed: 0.05
-  fallSpeed: 0.1
-  maxDistance: 2
-  debugFlag: 0
 --- !u!114 &483704211
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5413,7 +5404,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1029183125, guid: 7f07944f8e2c0594dbfb1b586a6d4553, type: 3}
+  m_Sprite: {fileID: 1051707608, guid: edf0610bcd13289439e73d6ad1f345e1, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5701,7 +5692,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -868403721, guid: 7f07944f8e2c0594dbfb1b586a6d4553, type: 3}
+  m_Sprite: {fileID: 1466111181, guid: edf0610bcd13289439e73d6ad1f345e1, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -6105,7 +6096,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfb7bdbef83816d4f9eb6eeddb003e2b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  holeMinigame: {fileID: 483704210}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
