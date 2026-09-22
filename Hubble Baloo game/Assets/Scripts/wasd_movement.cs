@@ -75,4 +75,8 @@ public class wasd_movement : MonoBehaviour
             return acceleration;
         }
     }
+
+    public Vector3 getPosition() {
+        return transform.position;
+    }
 }

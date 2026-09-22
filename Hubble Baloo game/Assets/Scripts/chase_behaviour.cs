@@ -13,6 +13,8 @@ public class chase_behaviour : MonoBehaviour
     private List<Vector2> targetVelocities = new List<Vector2>();
     private List<float> rates = new List<float>();
     private float timer = 0f;
+    private bool started = false;
+    private Vector3 startingPos;
     // Start is called before the first frame update
     void Start()
     {
@@ -26,7 +28,14 @@ public class chase_behaviour : MonoBehaviour
     }
     
     void FixedUpdate() {
+        if (timer == 0) {
+            startingPos = movementReference.getPosition();
+        }
         timer += Time.fixedDeltaTime;
+        if (!started && timer >= timeDelay) {
+            transform.position = startingPos;
+            started = true;
+        }
         listTimes.Add(timer + timeDelay);
         rotationAmounts.Add(movementReference.getRotationAmount());
         targetVelocities.Add(movementReference.getTargetVelocity());
