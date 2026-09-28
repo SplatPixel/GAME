@@ -2,8 +2,10 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+
 public class PlayerOxygen : MonoBehaviour
 {
+    public GameOverScreen gameOverScreen;
     public float Oxygen =100, MaxOxygen = 100;
     public OxygenBarUI oxygenBar;
 
@@ -23,6 +25,11 @@ public class PlayerOxygen : MonoBehaviour
         if (Input.GetKeyDown("e"))
         {
             IncreaseOxygen(10f);
+        }
+
+        if(Oxygen <= 0)
+        {
+            gameOverScreen.Setup();
         }
     }
 
