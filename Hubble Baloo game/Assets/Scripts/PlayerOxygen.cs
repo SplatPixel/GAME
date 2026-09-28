@@ -30,6 +30,7 @@ public class PlayerOxygen : MonoBehaviour
         if(Oxygen <= 0)
         {
             gameOverScreen.Setup();
+            gameObject.SetActive(false);
         }
     }
 
