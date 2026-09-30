@@ -13,6 +13,8 @@ public class wasd_movement : MonoBehaviour
     private float moveInput = 0f;
     private float turnInput = 0f;
     private float moveSpeed = 0f;
+    private float rotationAmount;
+    private Vector2 targetVelocity;
 
     private Rigidbody2D rb;
     // Start is called before the first frame update
@@ -46,9 +48,9 @@ public class wasd_movement : MonoBehaviour
     }
 
     void FixedUpdate() {
-        float rotationAmount = rb.rotation + (turnInput * turnSpeed * Time.fixedDeltaTime);
+        rotationAmount = rb.rotation + (turnInput * turnSpeed * Time.fixedDeltaTime);
         rb.MoveRotation(rotationAmount);
-        Vector2 targetVelocity = transform.up * moveInput * moveSpeed;
+        targetVelocity = transform.up * moveInput * moveSpeed;
         float rate = 0f;
         if (moveInput == 0) {
             rate = deacceleration;
@@ -57,5 +59,24 @@ public class wasd_movement : MonoBehaviour
         }
 
         rb.velocity = Vector2.MoveTowards(rb.velocity, targetVelocity, rate*Time.fixedDeltaTime);
+    }
+
+    public float getRotationAmount() {
+        return rotationAmount;
+    }
+
+    public Vector2 getTargetVelocity() {
+        return targetVelocity;
+    }
+    public float getRate() {
+        if (moveInput == 0) {
+            return deacceleration;
+        } else {
+            return acceleration;
+        }
+    }
+
+    public Vector3 getPosition() {
+        return transform.position;
     }
 }
