@@ -25,6 +25,9 @@ public class InteractionDetector : MonoBehaviour
                     if (interactable.TryGetComponent<Item>(out Item item)) {
                         item.interactWith(this.gameObject);
                     }
+                    if (interactable.TryGetComponent<Door>(out Door door)) {
+                        door.interactWith(this.gameObject);
+                    }
                 }
 
             }
@@ -56,6 +59,11 @@ public class InteractionDetector : MonoBehaviour
     private Interactable selectInteraction(List<Interactable> interactables) {
         foreach (Interactable interactable in interactables) {
             if (interactable.getType() == "Item") {
+                return interactable;
+            }
+        }
+        foreach (Interactable interactable in interactables) {
+            if (interactable.getType() == "Door") {
                 return interactable;
             }
         }

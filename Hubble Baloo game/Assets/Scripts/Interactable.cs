@@ -6,7 +6,7 @@ public class Interactable : MonoBehaviour
 {
     protected string type = "none";
 
-    public void interactWith(GameObject interactor) {
+    public virtual void interactWith(GameObject interactor) {
         Debug.Log("If you are getting this message it means one of two things:\n" +
         "   1. You gave an object the Interactables Script Directly. If you did " +
         "this, please instead put a child class of Interactable on your game " +

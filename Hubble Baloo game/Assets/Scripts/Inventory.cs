@@ -5,8 +5,7 @@ using UnityEngine;
 public class Inventory : MonoBehaviour
 {
 
-    [SerializeField]
-    private List<Item> itemList = new List<Item>();
+    [SerializeField] private List<Item> itemList = new List<Item>();
 
     public bool addToInventory(GameObject item) {
         if (item.TryGetComponent<Item>(out Item itemComponent)) {

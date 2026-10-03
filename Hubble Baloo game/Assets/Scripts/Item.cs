@@ -16,7 +16,7 @@ public class Item : Interactable
         return itemName;
     }
 
-    public void interactWith(GameObject interactor) {
+    public override void interactWith(GameObject interactor) {
         if (interactor.TryGetComponent<Inventory>(out Inventory inventory)) {
             inventory.addToInventory(this);
         }
