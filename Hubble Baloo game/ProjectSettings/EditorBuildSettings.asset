@@ -15,6 +15,6 @@ EditorBuildSettings:
     path: Assets/Scenes/prototype_room.unity
     guid: 1afaa0f61b23446cd93796780e82fe83
   - enabled: 1
-    path: Assets/Scenes/HoleScene.unity
+    path: Assets/Scenes/HoleScene - Copy.unity
     guid: 2fe9560334d7837478fd3745c57dfc76
   m_configObjects: {}
