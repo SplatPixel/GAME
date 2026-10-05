@@ -1532,7 +1532,7 @@ MonoBehaviour:
   isUnlocked: 1
   keyNeeded: 
   keyAmount: 0
-  openTimer: 8
+  openTimer: 5
   sprites:
   - {fileID: 1456445380, guid: c946256a6447cfb458649971b67ddab9, type: 3}
   - {fileID: -1201731097, guid: c946256a6447cfb458649971b67ddab9, type: 3}
@@ -1543,6 +1543,9 @@ MonoBehaviour:
   spriteRenderer: {fileID: 878207939}
   frameRate: 12
   spriteWhereCollisionTurnsOff: 2
+  player: {fileID: 997983694}
+  playerTimerExtension: 3
+  keepOpenProx: 1
 --- !u!212 &878207939
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -1694,7 +1697,7 @@ Transform:
   m_GameObject: {fileID: 997983694}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.004352331, y: 0.15412414, z: -1}
+  m_LocalPosition: {x: 0.08, y: -0.35, z: -1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1902,7 +1905,7 @@ MonoBehaviour:
   isUnlocked: 0
   keyNeeded: kingKey
   keyAmount: 1
-  openTimer: 8
+  openTimer: 5
   sprites:
   - {fileID: 1456445380, guid: c946256a6447cfb458649971b67ddab9, type: 3}
   - {fileID: -1201731097, guid: c946256a6447cfb458649971b67ddab9, type: 3}
@@ -1913,6 +1916,9 @@ MonoBehaviour:
   spriteRenderer: {fileID: 1154063815}
   frameRate: 12
   spriteWhereCollisionTurnsOff: 2
+  player: {fileID: 997983694}
+  playerTimerExtension: 3
+  keepOpenProx: 1
 --- !u!212 &1154063815
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2028,7 +2034,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}

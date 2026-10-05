@@ -11,7 +11,7 @@ public class Door : Interactable
 
     private bool doorOpen = false;
 
-    [SerializeField] private float openTimer = 8f;
+    [SerializeField] private float openTimer = 5f;
     private float currTimer = 0f;
 
     private BoxCollider2D boxCol;
@@ -23,6 +23,10 @@ public class Door : Interactable
     private float timePerFrame;
     private float frameTimer = 0;
     public int spriteWhereCollisionTurnsOff = 2;
+
+    public GameObject player;
+    public float playerTimerExtension = 3f;
+    public float keepOpenProx = 1f;
 
     // Start is called before the first frame update
     void Start()
@@ -37,6 +41,9 @@ public class Door : Interactable
     {
         if (doorOpen) {
             currTimer += Time.deltaTime;
+            if (currTimer >= openTimer - playerTimerExtension && Vector2.Distance(transform.position, player.transform.position) < keepOpenProx) {
+                currTimer = openTimer - playerTimerExtension;
+            }
             if (currTimer >= openTimer) {
                 currTimer = 0f;
                 doorOpen = false;
