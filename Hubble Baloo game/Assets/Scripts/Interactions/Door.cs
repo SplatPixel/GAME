@@ -14,10 +14,22 @@ public class Door : Interactable
     [SerializeField] private float openTimer = 8f;
     private float currTimer = 0f;
 
+    private BoxCollider2D boxCol;
+
+    public List<Sprite> sprites;
+    public SpriteRenderer spriteRenderer;
+    private int currSprite = 0;
+    public float frameRate = 6;
+    private float timePerFrame;
+    private float frameTimer = 0;
+    public int spriteWhereCollisionTurnsOff = 2;
+
     // Start is called before the first frame update
     void Start()
     {
         type = "Door";
+        boxCol = GetComponent<BoxCollider2D>();
+        timePerFrame = 1f/frameRate;
     }
 
     // Update is called once per frame
@@ -29,10 +41,32 @@ public class Door : Interactable
                 currTimer = 0f;
                 doorOpen = false;
             }
-            this.gameObject.SetActive(false);
+            if (currSprite > spriteWhereCollisionTurnsOff) {
+                boxCol.enabled = false;
+            } else {
+                boxCol.enabled = true;
+            }
         } else {
-            this.gameObject.SetActive(true);
+            boxCol.enabled = true;
         }
+    }
+
+    void FixedUpdate() {
+        frameTimer += Time.fixedDeltaTime;
+        if (frameTimer >= timePerFrame) {
+            frameTimer = 0;
+            if (doorOpen) {
+                currSprite++;
+            } else {
+                currSprite--;
+            }
+        }
+        if (currSprite < 0) {
+            currSprite = 0;
+        } else if (currSprite >= sprites.Count) {
+            currSprite = sprites.Count - 1;
+        }
+        spriteRenderer.sprite = sprites[currSprite];
     }
 
     public override void interactWith(GameObject interactor) {
