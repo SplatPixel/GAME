@@ -10,7 +10,15 @@ public class PlayerOxygen : MonoBehaviour
     public OxygenBarUI oxygenBar;
 
     public float drainperSecond = 1f;
-    private bool draining = false;
+
+    //STATES THAT DONT DEPLETE OXYGEN:
+    private List<GameState> noDeplete = new List<GameState>{
+        GameState.TitleScreen,
+        GameState.Hub,
+        GameState.JSRoom,
+        GameState.Cutscene,
+        GameState.Dialogue,
+        GameState.MonsterDialogue};
 
     // Start is called before the first frame update
     void Start()
@@ -20,10 +28,11 @@ public class PlayerOxygen : MonoBehaviour
 
     // Update is called once per frame
     void Update()
-    {
-        if (draining)
+    {   
+        Debug.Log(oxygenLevels);
+        if (!noDeplete.Contains(StateMachineGame.Instance.Current))
         {
-            DecreaseOxygen(drainperSecond * Time*deltaTime);
+            DecreaseOxygen(drainperSecond * Time.deltaTime);
         }
         if(Input.GetKeyDown("q"))
         {
@@ -36,6 +45,7 @@ public class PlayerOxygen : MonoBehaviour
 
         if(Oxygen <= 0)
         {
+            StateMachineGame.Instance.ChangeState(GameState.Death);
             gameOverScreen.Setup();
             gameObject.SetActive(false);
         }
@@ -57,8 +67,4 @@ public class PlayerOxygen : MonoBehaviour
         oxygenBar.SetOxygen(Oxygen);
     }
 
-    public void SetDraining(bool value)
-    {
-        draining = value;
-    }
 }
