@@ -19,19 +19,20 @@ public class PlayerStateMachine : MonoBehaviour
     // Disabled -> Idle
 
     // Interactions:
-    // Repair Hole, near a hole press e, interactable
-    // Collect Item -> near an item, press e, interactable
-    // Use Item -> item selected in hotbar and key is pressed, interactable
-    // Open Door -> key applied to correct door
-    // Lock Door -> automatic in specified doors, should go in door code
-    // NPC Dialogue -> near an NPC
-    // Monster intercation -> device part collected and player interacts with door to leave room
+    // Repair Hole, near a hole press e - INTERACTABLE
+    // Collect Item -> near an item, press e - INTERACTABLE
+    // Use Item -> item selected in hotbar and key is pressed - INTERACTABLE
+    // Open Door -> key applied to correct door - DOOR CODE
+    // Lock Door -> automatic in specified doors - DOOR CODE
 
     [SerializeField] private wasd_movement movement;
+    [SerializeField] private PlayerOxygen oxygen;
     private Rigidbody2D rb;
 
     private PlayerState current = PlayerState.Idle;
     public PlayerState Current => current;
+
+    // MOVEMENT STUFF
     private bool MoveKeyHeld() => Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.S);
     private bool RunHeld() => Input.GetKey(KeyCode.W) && Input.GetKey(KeyCode.LeftShift);
     void Start()
@@ -111,6 +112,18 @@ public class PlayerStateMachine : MonoBehaviour
         {
             ChangeState(PlayerState.Disabled);
         }
+    }
+
+    public void SetOxygenDraining(bool isDraining)
+    // how fast oxygen drains
+    {
+        oxygen.SetDraining(isDraining);
+    }
+
+    public void RestoreOxygen()
+    // completely restores oxygen
+    {
+        oxygen.IncreaseOxygen(oxygen.MaxOxygen);
     }
 
 }
