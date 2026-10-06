@@ -27,6 +27,7 @@ public class PlayerStateMachine : MonoBehaviour
 
     [SerializeField] private wasd_movement movement;
     [SerializeField] private PlayerOxygen oxygen;
+    [SerializeField] public Inventory inventory;
     private Rigidbody2D rb;
 
     private PlayerState current = PlayerState.Idle;
@@ -120,10 +121,18 @@ public class PlayerStateMachine : MonoBehaviour
     //     oxygen.SetDraining(isDraining);
     // }
 
+<<<<<<< Updated upstream
     // public void RestoreOxygen()
     // // completely restores oxygen
     // {
     //     oxygen.IncreaseOxygen(oxygen.MaxOxygen);
     // }
+=======
+    public void RestoreOxygen()
+    // completely restores oxygen
+    {
+        oxygen.changeOxygen(oxygen.maxOxygen);
+    }
+>>>>>>> Stashed changes
 
 }
