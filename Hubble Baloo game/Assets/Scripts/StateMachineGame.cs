@@ -11,7 +11,8 @@ public enum GameState
         Hallway,
         JSRoom, // Still Image rooms
         Cutscene, // Final Ending -> checks whether all yarn has been collected, then plays extra scene after credits roll
-        Dialogue, // includes journal entries
+        Dialogue, // includes journal entries, NPC interactions, locked doors interactions
+        MonsterDialogue, 
         Death
     }
 
@@ -46,6 +47,8 @@ public class StateMachineGame : MonoBehaviour
     // Cutscene: Oxygen doesn't deplete, no movement + interactions allowed, "Space" to hit last shot
     // Death: No movement, just button presses
     // Dialogue: No movement, "E" to keep moving between dialogue and exit dialogue eventually, or "ESC" to exit out of dialogue completely, Oxygen doesn't deplete
+
+    public static StateMachineGame Instance {get; private set;}
 
     [SerializeField] private PlayerStateMachine player;
 
@@ -96,19 +99,33 @@ public class StateMachineGame : MonoBehaviour
         switch (state)
         {
             case GameState.Hub:
-                // RESTORE OXYGEN TO FULL HEALTH
+                // STOP MONSTER CHASE BEHAVIOUR
                 break;
 
-            case GameState.Hallway:
+            case GameState.MainRooms:
+                // START MOVEMENT AND OXYGEN DEPLETING
                 // START CHASE BEHAVIOUR IN MONSTER
                 break;
             
             case GameState.Death:
+                // STOP ALL MOVEMENT, OXYGEN DEPLETING
                 // CALL GAME OVER SCREEN
                 break;
             
             case GameState.Cutscene:
+                // STOP ALL MOVEMENT, OXYGEN DEPLETING
                 // CALL GAME CUTSCENE
+                break;
+
+            case GameState.Dialogue:
+                // DIALOGUE TRIGGER CALLED
+                // PLAYER MOVEMENT DISABLED, OXYGEN DEPLETING DISABLED
+                break;
+
+            case GameState.MonsterDialogue:
+                // ONLY HAPPENS WHEN PLAYER COLLECTS ANOTHER DEVICE PART AND IS LEAVING THE ROOM AT A SPECIFIC DOOR
+                // DIALOGUE TRIGGER CALLED
+                // PLAYER MOVEMENT DISABLED, OXYGEN DEPLETING DISABLED
                 break;
         }
     }

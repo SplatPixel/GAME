@@ -9,6 +9,9 @@ public class PlayerOxygen : MonoBehaviour
     public float Oxygen =100, MaxOxygen = 100;
     public OxygenBarUI oxygenBar;
 
+    public float drainperSecond = 1f;
+    private bool draining = false;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -18,9 +21,13 @@ public class PlayerOxygen : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (draining)
+        {
+            DecreaseOxygen(drainperSecond * Time*deltaTime);
+        }
         if(Input.GetKeyDown("q"))
         {
-            IncreaseOxygen(-10f);
+            DecreaseOxygen(10f);
         }
         if (Input.GetKeyDown("e"))
         {
@@ -40,5 +47,18 @@ public class PlayerOxygen : MonoBehaviour
         Oxygen = Mathf.Clamp(Oxygen, 0, MaxOxygen); //just incase it goes over
 
         oxygenBar.SetOxygen(Oxygen);
+    }
+
+    public void DecreaseOxygen(float oxygenChange)
+    {
+        Oxygen -= oxygenChange;
+        Oxygen = Mathf.Clamp(Oxygen, 0, MaxOxygen); //just incase it goes over
+
+        oxygenBar.SetOxygen(Oxygen);
+    }
+
+    public void SetDraining(bool value)
+    {
+        draining = value;
     }
 }
