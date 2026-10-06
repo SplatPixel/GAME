@@ -9,7 +9,7 @@ public class PlayerOxygen : MonoBehaviour
     public float oxygen =100, maxOxygen = 100;
     public BarUI oxygenBar;
 
-    public float drainperSecond = 1f;
+    public float drainPerSecond = 1f;
 
     //STATES THAT DONT DEPLETE OXYGEN:
     private List<GameState> noDeplete = new List<GameState>{
@@ -65,11 +65,6 @@ public class PlayerOxygen : MonoBehaviour
         oxygen = Mathf.Clamp(oxygen, 0, maxOxygen); //just incase it goes over
 
         oxygenBar.SetValue(oxygen);
-    }
-
-    public void SetDraining(bool value)
-    {
-        draining = value;
     }
     IEnumerator DrainEverySecond()
     {
