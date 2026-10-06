@@ -7,7 +7,7 @@ public enum GameState
         
         TitleScreen,
         Hub, // Mess Hall + Cockpit (REMOVE?)
-        MainArea,
+        MainArea, 
         JSRoom, // Still Image rooms
         Cutscene, // Final Ending -> checks whether all yarn has been collected, then plays extra scene after credits roll
         Dialogue, // includes journal entries, NPC interactions, locked doors interactions
@@ -20,7 +20,7 @@ public enum Act
     Tutorial, // CHANGES STATE WHEN TITLESCREEN HAS BEEN PRESSED
     ActOne,
     ActTwo, 
-    ActThree,  // Bonus Level rooms, Main Story Rooms
+    ActThree  // Bonus Level rooms, Main Story Rooms
 }
 
 public class StateMachineGame : MonoBehaviour
@@ -60,11 +60,10 @@ public class StateMachineGame : MonoBehaviour
     [SerializeField] private PlayerStateMachine player;
 
     private GameState currentState = GameState.TitleScreen;
+    private Act currentAct = Act.Tutorial;
     private GameState previousState;
     public GameState CurrentState => currentState;
-    private Act currentAct = Act.Tutorial;
     public Act CurrentAct => currentAct;
-
     private int yarnCount;
     private int deviceParts;
     void Awake()
@@ -76,6 +75,8 @@ public class StateMachineGame : MonoBehaviour
 
     void Update()
     {   
+        //Switches between Acts 
+
         //ACCESS INVENTORY OF PLAYER
         yarnCount = player.inventory.search("YARN");
         deviceParts = player.inventory.search("DEVICEPART");
@@ -105,7 +106,6 @@ public class StateMachineGame : MonoBehaviour
         if (next == currentState) {
             return;
         }
-
         previousState = currentState;
         currentState = next;
 

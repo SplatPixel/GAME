@@ -120,6 +120,7 @@ public class PlayerStateMachine : MonoBehaviour
     // {
     //     oxygen.SetDraining(isDraining);
     // }
+
     public void RestoreOxygen()
     // completely restores oxygen
     {
