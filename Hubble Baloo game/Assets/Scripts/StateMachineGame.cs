@@ -102,7 +102,7 @@ public class StateMachineGame : MonoBehaviour
                 // STOP MONSTER CHASE BEHAVIOUR
                 break;
 
-            case GameState.MainRooms:
+            case GameState.MainRoom:
                 // START MOVEMENT AND OXYGEN DEPLETING
                 // START CHASE BEHAVIOUR IN MONSTER
                 break;

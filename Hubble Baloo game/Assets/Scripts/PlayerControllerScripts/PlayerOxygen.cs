@@ -23,7 +23,7 @@ public class PlayerOxygen : MonoBehaviour
     {
         if (draining)
         {
-            DecreaseOxygen(drainperSecond * Time*deltaTime);
+            DecreaseOxygen(drainperSecond * Time.deltaTime);
         }
         if(Input.GetKeyDown("q"))
         {
