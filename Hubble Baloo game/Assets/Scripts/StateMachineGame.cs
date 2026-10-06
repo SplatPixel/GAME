@@ -5,15 +5,17 @@ using UnityEngine;
 public enum GameState
     {
         
-        TitleScreen, 
-        Hub, // Mess Hall + Cockpit
-        MainRoom, // Bonus Level rooms, Main Story Rooms
-        Hallway,
+        TitleScreen,
+        Hub, // Mess Hall + Cockpit (REMOVE?)
+        Tutorial, // CHANGES STATE WHEN TITLESCREEN HAS BEEN PRESSED
+        ActOne,
+        ActTwo, 
+        ActThree,  // Bonus Level rooms, Main Story Rooms
         JSRoom, // Still Image rooms
         Cutscene, // Final Ending -> checks whether all yarn has been collected, then plays extra scene after credits roll
         Dialogue, // includes journal entries, NPC interactions, locked doors interactions
         MonsterDialogue, 
-        Death
+        Death // DEALT WITH IN PLAYEROXYGEN
     }
 
 public class StateMachineGame : MonoBehaviour
@@ -55,10 +57,34 @@ public class StateMachineGame : MonoBehaviour
     private GameState current = GameState.TitleScreen;
     private GameState previous;
     public GameState Current => current;
-    void Start()
-    {
+
+    private int yarnCount;
+    private int deviceParts;
+    void Awake()
+    {   
+        Instance = this;
         ApplyRules(current);
         OnEnter(current);
+    }
+
+    void Update()
+    {   
+        //ACCESS INVENTORY OF PLAYER
+        //yarnCount = player.search("YARN");
+        //deviceParts = player.search("DEVICEPART");
+
+        if (deviceParts == 1) // add another condition for if player is in hub 
+        {
+            ChangeState(GameState.ActOne);
+        }
+        else if (deviceParts == 2)// add another condition for if player is in hub 
+        {
+            ChangeState(GameState.ActTwo);
+        }
+        else if (deviceParts == 3)// add another condition for if player is in hub 
+        {
+            ChangeState(GameState.ActThree);
+        }
     }
 
     public void ChangeState(GameState next)
@@ -74,23 +100,12 @@ public class StateMachineGame : MonoBehaviour
         OnEnter(current);
     }
 
-    public void EndDialogue()
-    {
-        if (current != GameState.Dialogue)
-        {
-            return;
-        }
-
-        current = previous;
-        ApplyRules(current);
-    }
-
     private void ApplyRules(GameState state)
     {
-        bool canMove = state == GameState.Hub || state == GameState.MainRoom || state == GameState.Hallway;
+        bool canMove = state == GameState.ActOne || state == GameState.ActTwo || state == GameState.ActThree || state == GameState.Tutorial;
         player.MovementEnabled(canMove);
 
-        bool oxygenDepletes = state == GameState.MainRoom || state == GameState.Hallway;
+        bool oxygenDepletes = state == GameState.ActOne || state == GameState.ActTwo || state == GameState.ActThree || state == GameState.Tutorial;
         // CREATE A PLAYER CONTROLLER AND A FUNCTION TO DEPLETE OXYGEN
     }
 
@@ -102,9 +117,21 @@ public class StateMachineGame : MonoBehaviour
                 // STOP MONSTER CHASE BEHAVIOUR
                 break;
 
-            case GameState.MainRoom:
+            case GameState.Tutorial:
                 // START MOVEMENT AND OXYGEN DEPLETING
                 // START CHASE BEHAVIOUR IN MONSTER
+                break;
+            
+            case GameState.ActOne:
+                break;
+
+            case GameState.ActTwo:
+                break;
+            
+            case GameState.ActThree:
+                break;
+
+            case GameState.TitleScreen:
                 break;
             
             case GameState.Death:
@@ -126,6 +153,9 @@ public class StateMachineGame : MonoBehaviour
                 // ONLY HAPPENS WHEN PLAYER COLLECTS ANOTHER DEVICE PART AND IS LEAVING THE ROOM AT A SPECIFIC DOOR
                 // DIALOGUE TRIGGER CALLED
                 // PLAYER MOVEMENT DISABLED, OXYGEN DEPLETING DISABLED
+                break;
+            
+            case GameState.JSRoom:
                 break;
         }
     }

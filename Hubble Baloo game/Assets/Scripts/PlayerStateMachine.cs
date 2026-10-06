@@ -114,16 +114,16 @@ public class PlayerStateMachine : MonoBehaviour
         }
     }
 
-    public void SetOxygenDraining(bool isDraining)
-    // how fast oxygen drains
-    {
-        oxygen.SetDraining(isDraining);
-    }
+    // public void SetOxygenDraining(bool isDraining)
+    // // how fast oxygen drains
+    // {
+    //     oxygen.SetDraining(isDraining);
+    // }
 
-    public void RestoreOxygen()
-    // completely restores oxygen
-    {
-        oxygen.changeOxygen(oxygen.maxOxygen);
-    }
+    // public void RestoreOxygen()
+    // // completely restores oxygen
+    // {
+    //     oxygen.IncreaseOxygen(oxygen.MaxOxygen);
+    // }
 
 }
