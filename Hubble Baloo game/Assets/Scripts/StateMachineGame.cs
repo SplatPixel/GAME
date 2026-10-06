@@ -48,17 +48,32 @@ public class StateMachineGame : MonoBehaviour
     // Death: No movement, just button presses
     // Dialogue: No movement, "E" to keep moving between dialogue and exit dialogue eventually, or "ESC" to exit out of dialogue completely, Oxygen doesn't deplete
 
-    public static StateMachineGame Instance {get; private set;}
+    private static StateMachineGame _instance;
+    public static StateMachineGame Instance { get { return _instance; }}
 
     [SerializeField] private PlayerStateMachine player;
 
     private GameState current = GameState.TitleScreen;
     private GameState previous;
     public GameState Current => current;
+    private bool inDialogue = false;
+    
+    void Awake() {
+        _instance = this;
+    }
+
     void Start()
     {
         ApplyRules(current);
         OnEnter(current);
+    }
+
+    public void setInDialogue(bool boolean) {
+        inDialogue = boolean;
+    }
+
+    public bool getInDialogue() {
+        return inDialogue;
     }
 
     public void ChangeState(GameState next)
@@ -102,7 +117,7 @@ public class StateMachineGame : MonoBehaviour
                 // STOP MONSTER CHASE BEHAVIOUR
                 break;
 
-            case GameState.MainRooms:
+            case GameState.MainRoom:
                 // START MOVEMENT AND OXYGEN DEPLETING
                 // START CHASE BEHAVIOUR IN MONSTER
                 break;
