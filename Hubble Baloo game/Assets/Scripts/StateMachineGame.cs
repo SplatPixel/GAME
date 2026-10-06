@@ -93,10 +93,6 @@ public class StateMachineGame : MonoBehaviour
             return;
         }
 
-<<<<<<< Updated upstream
-        previous = current;
-        current = next;
-=======
         previousState = currentState;
         currentState = next;
 
@@ -112,7 +108,6 @@ public class StateMachineGame : MonoBehaviour
         }
 
         currentAct = next;
->>>>>>> Stashed changes
 
         ApplyRules(current);
         OnEnter(current);
