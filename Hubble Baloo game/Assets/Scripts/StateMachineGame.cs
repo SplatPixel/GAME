@@ -123,7 +123,7 @@ public class StateMachineGame : MonoBehaviour
         player.MovementEnabled(canMove);
 
         //bool oxygenDepletes = state == GameState.ActOne || state == GameState.ActTwo || state == GameState.ActThree || state == GameState.Tutorial;
-        // CREATE A PLAYER CONTROLLER AND A FUNCTION TO DEPLETE OXYGEN
+        //CREATE A PLAYER CONTROLLER AND A FUNCTION TO DEPLETE OXYGEN
     }
 
     private void OnEnterState(GameState state)
