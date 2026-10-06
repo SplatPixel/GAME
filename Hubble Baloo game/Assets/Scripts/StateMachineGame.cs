@@ -78,20 +78,20 @@ public class StateMachineGame : MonoBehaviour
         //Switches between Acts 
 
         //ACCESS INVENTORY OF PLAYER
-        //yarnCount = player.search("YARN");
-        //deviceParts = player.search("DEVICEPART");
+        yarnCount = player.inventory.search("YARN");
+        deviceParts = player.inventory.search("DEVICEPART");
 
         if (deviceParts == 1) // add another condition for if player is in hub 
         {
-            ChangeState(GameState.ActOne);
+            ChangeAct(Act.ActOne);
         }
         else if (deviceParts == 2)// add another condition for if player is in hub 
         {
-            ChangeState(GameState.ActTwo);
+            ChangeAct(Act.ActTwo);
         }
         else if (deviceParts == 3)// add another condition for if player is in hub 
         {
-            ChangeState(GameState.ActThree);
+            ChangeAct(Act.ActThree);
         }
     }
 
@@ -100,12 +100,11 @@ public class StateMachineGame : MonoBehaviour
         if (next == currentState) {
             return;
         }
-
-        previous = currentState;
+        previousState = currentState;
         currentState = next;
 
         ApplyRules(currentState);
-        OnEnter(currentState);
+        OnEnterState(currentState);
     }
 
     public void ChangeAct(Act next)

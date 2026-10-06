@@ -6219,7 +6219,6 @@ MonoBehaviour:
   maxOxygen: 100
   oxygenBar: {fileID: 238718747}
   drainPerSecond: 1
-  draining: 0
 --- !u!114 &1041962967
 MonoBehaviour:
   m_ObjectHideFlags: 0

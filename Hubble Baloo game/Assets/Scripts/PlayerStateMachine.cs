@@ -27,6 +27,7 @@ public class PlayerStateMachine : MonoBehaviour
 
     [SerializeField] private wasd_movement movement;
     [SerializeField] private PlayerOxygen oxygen;
+    [SerializeField] public Inventory inventory;
     private Rigidbody2D rb;
 
     private PlayerState current = PlayerState.Idle;
@@ -123,7 +124,7 @@ public class PlayerStateMachine : MonoBehaviour
     public void RestoreOxygen()
     // completely restores oxygen
     {
-        oxygen.IncreaseOxygen(oxygen.MaxOxygen);
+        oxygen.changeOxygen(oxygen.maxOxygen);
     }
 
 }
