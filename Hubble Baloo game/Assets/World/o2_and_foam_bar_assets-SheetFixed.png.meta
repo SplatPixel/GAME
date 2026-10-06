@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: edf0610bcd13289439e73d6ad1f345e1
+guid: 40a0a4dc7ff3f944f85247a6b9a80e6a
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -93,24 +93,11 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: oxygen_assets 1_0
+      name: o2_and_foam_bar_assets-SheetFixed_0
       rect:
         serializedVersion: 2
         x: 0
@@ -124,14 +111,35 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8748463cb1aa58d4898d296de751c2ea
-      internalID: 1466111181
+      spriteID: 91ea9cedf7754864c80fc38f63abcf3b
+      internalID: -1417607472
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: oxygen_assets 1_1
+      name: o2_and_foam_bar_assets-SheetFixed_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 192
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f103b41cff4364c40905baa2fd2c8b0f
+      internalID: 1096586915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: o2_and_foam_bar_assets-SheetFixed_2
       rect:
         serializedVersion: 2
         x: 0
@@ -145,14 +153,35 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c2e050bb63f81a445acf4bca3a04b809
-      internalID: 1051707608
+      spriteID: d85cfd058513e314a8bc922924734848
+      internalID: -1798244855
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: oxygen_assets 1_2
+      name: o2_and_foam_bar_assets-SheetFixed_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 192
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f236d0c3439584428a80618abce9287
+      internalID: 1136307179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: o2_and_foam_bar_assets-SheetFixed_4
       rect:
         serializedVersion: 2
         x: 0
@@ -166,8 +195,29 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 205f8cf93d1cf4f47affc4bc0c26d3ee
-      internalID: -139713494
+      spriteID: cfa74290cff04a942938fbd7796ffea0
+      internalID: 610601709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: o2_and_foam_bar_assets-SheetFixed_5
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e16392e1e23e514db0b7b66f81f4faa
+      internalID: 1375052671
       vertices: []
       indices: 
       edges: []
@@ -183,9 +233,12 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      oxygen_assets 1_0: 1466111181
-      oxygen_assets 1_1: 1051707608
-      oxygen_assets 1_2: -139713494
+      o2_and_foam_bar_assets-SheetFixed_0: -1417607472
+      o2_and_foam_bar_assets-SheetFixed_1: 1096586915
+      o2_and_foam_bar_assets-SheetFixed_2: -1798244855
+      o2_and_foam_bar_assets-SheetFixed_3: 1136307179
+      o2_and_foam_bar_assets-SheetFixed_4: 610601709
+      o2_and_foam_bar_assets-SheetFixed_5: 1375052671
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -123,7 +123,7 @@ public class PlayerStateMachine : MonoBehaviour
     public void RestoreOxygen()
     // completely restores oxygen
     {
-        oxygen.IncreaseOxygen(oxygen.MaxOxygen);
+        oxygen.changeOxygen(oxygen.maxOxygen);
     }
 
 }

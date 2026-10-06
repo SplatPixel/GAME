@@ -6,59 +6,70 @@ using UnityEngine;
 public class PlayerOxygen : MonoBehaviour
 {
     public GameOverScreen gameOverScreen;
-    public float Oxygen =100, MaxOxygen = 100;
-    public OxygenBarUI oxygenBar;
+    public float oxygen =100, maxOxygen = 100;
+    public BarUI oxygenBar;
 
-    public float drainperSecond = 1f;
-    private bool draining = false;
+    public float drainPerSecond = 1f;
+    public bool draining = false;
 
+    private Coroutine drainEverySecond;
     // Start is called before the first frame update
     void Start()
     {
-        oxygenBar.SetMaxOxygen(MaxOxygen);
+        oxygenBar.SetMaxValue(maxOxygen);
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (draining)
+        if (Input.GetKeyDown("o"))
         {
-            DecreaseOxygen(drainperSecond * Time.deltaTime);
+            if (drainEverySecond == null)
+            {
+                drainEverySecond = StartCoroutine(DrainEverySecond());
+            }
+            else
+            {
+                StopCoroutine(drainEverySecond);
+                drainEverySecond = null;
+                Debug.Log("Stopped draining");
+            }
         }
         if(Input.GetKeyDown("q"))
         {
-            DecreaseOxygen(10f);
+            changeOxygen(-10f);
         }
         if (Input.GetKeyDown("e"))
         {
-            IncreaseOxygen(10f);
+            changeOxygen(10f);
         }
 
-        if(Oxygen <= 0)
+        if(oxygen <= 0)
         {
             gameOverScreen.Setup();
             gameObject.SetActive(false);
         }
     }
-
-    public void IncreaseOxygen(float oxygenChange)
+    public void changeOxygen(float oxygenChange)
     {
-        Oxygen += oxygenChange;
-        Oxygen = Mathf.Clamp(Oxygen, 0, MaxOxygen); //just incase it goes over
+        oxygen += oxygenChange;
+        oxygen = Mathf.Clamp(oxygen, 0, maxOxygen); //just incase it goes over
 
-        oxygenBar.SetOxygen(Oxygen);
-    }
-
-    public void DecreaseOxygen(float oxygenChange)
-    {
-        Oxygen -= oxygenChange;
-        Oxygen = Mathf.Clamp(Oxygen, 0, MaxOxygen); //just incase it goes over
-
-        oxygenBar.SetOxygen(Oxygen);
+        oxygenBar.SetValue(oxygen);
     }
 
     public void SetDraining(bool value)
     {
         draining = value;
     }
+    IEnumerator DrainEverySecond()
+    {
+        while (oxygen > 0)
+        {
+            yield return new WaitForSeconds(1f); // Wait exactly 1 second
+            changeOxygen(-drainPerSecond);
+            
+        }
+    }
+
 }
