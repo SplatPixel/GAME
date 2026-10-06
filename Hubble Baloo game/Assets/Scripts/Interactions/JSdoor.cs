@@ -2,44 +2,58 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class JSDoor : MonoBehaviour
+public class JSDoor : Door
 {
     [SerializeField] private GameObject popupImage;
     private bool isShowing;
-    private bool playerInRange;
+    private bool hasShown = false;
+    // private bool playerInRange;
     // Start is called before the first frame update
     void Start()
     {
+        type = "Door";
+        boxCol = GetComponent<BoxCollider2D>();
+        timePerFrame = 1f/frameRate;
         popupImage.SetActive(false);
     }
 
     // Update is called once per frame
-    void Update()
-    {
-        if (!Input.GetKeyDown(KeyCode.E)) return;
+    // void Update()
+    // {
+    //     if (!Input.GetKeyDown(KeyCode.E)) return;
 
-        if (isShowing)
-        {
-            SetPopup(false); // always allow closing
-        }
-        else if (playerInRange)
-        {
-            SetPopup(true);  // only open when in range
-        }
+    //     if (isShowing)
+    //     {
+    //         SetPopup(false); // always allow closing
+    //     }
+    //     else if (playerInRange)
+    //     {
+    //         SetPopup(true);  // only open when in range
+    //     }
+    // }
+
+    public override void interactWith(GameObject interactor) {
+        // if (!isShowing) {
+        //     SetPopup(true);
+        // } else {
+        //     setPopup(false);
+        // }
+        SetPopup(isShowing);
     }
+
     private void SetPopup(bool show)
     {
-        isShowing = show;
-        popupImage.SetActive(show);
+        isShowing = !show;
+        popupImage.SetActive(!show);
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
-    {
-        if (other.CompareTag("Player")) playerInRange = true;
-    }
+//     private void OnTriggerEnter2D(Collider2D other)
+//     {
+//         if (other.CompareTag("Player")) playerInRange = true;
+//     }
 
-    private void OnTriggerExit2D(Collider2D other)
-    {
-        if (other.CompareTag("Player")) playerInRange = false;
-    }
+//     private void OnTriggerExit2D(Collider2D other)
+//     {
+//         if (other.CompareTag("Player")) playerInRange = false;
+    // }
 }
