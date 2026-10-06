@@ -14,13 +14,13 @@ public class Door : Interactable
     [SerializeField] private float openTimer = 5f;
     private float currTimer = 0f;
 
-    private BoxCollider2D boxCol;
+    protected BoxCollider2D boxCol;
 
     public List<Sprite> sprites;
     public SpriteRenderer spriteRenderer;
     private int currSprite = 0;
     public float frameRate = 6;
-    private float timePerFrame;
+    protected float timePerFrame;
     private float frameTimer = 0;
     public int spriteWhereCollisionTurnsOff = 2;
 
