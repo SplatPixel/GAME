@@ -12,15 +12,14 @@ public class DialogueScriptSecond : MonoBehaviour
 
     private List<string> peopleTalkingOrder = new List<string>();
     private List<string> dialogueInOrder = new List<string>();
-    [SerializeField] private float textSpeed = 1f;
+    [SerializeField] private float textSpeed = 0.06f;
     private int index = 0;
     private bool startDialogue = false;
     private bool firstLine = true;
 
     [SerializeField] private KeyCode interactKey = KeyCode.E;
     // Start is called before the first frame update
-    void Start()
-    {
+    void Start() {
         if (csvFile != null) {
             ReadCSV();
         } else {
@@ -50,8 +49,7 @@ public class DialogueScriptSecond : MonoBehaviour
             }
         }
     }
-    void NextLine()
-    {
+    void NextLine() {
         if (startDialogue) {
             if (index < dialogueInOrder.Count - 1)
             {
@@ -72,8 +70,7 @@ public class DialogueScriptSecond : MonoBehaviour
     }
 
     // Update is called once per frame
-    void ReadCSV()
-    {
+    void ReadCSV() {
         string[] lines = csvFile.text.Split(new string[] {"\r\n", "\n"}, StringSplitOptions.None);
 
         for (int i = 1; i < lines.Length; i++) {
@@ -95,8 +92,7 @@ public class DialogueScriptSecond : MonoBehaviour
 
     }
 
-    IEnumerator TypeLine()
-    {
+    IEnumerator TypeLine() {
         foreach (char c in dialogueInOrder[index].ToCharArray())
         {
             textComponent.text += c;
@@ -104,8 +100,7 @@ public class DialogueScriptSecond : MonoBehaviour
         }
     }
 
-    void StartDialogue()
-    {
+    void StartDialogue() {
         index = 0;
         StartCoroutine(TypeLine());
     }

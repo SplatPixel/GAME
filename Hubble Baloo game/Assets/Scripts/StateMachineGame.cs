@@ -70,7 +70,7 @@ public class StateMachineGame : MonoBehaviour
     {   
         Instance = this;
         ApplyRules(currentState);
-        OnEnterState(currentState);
+        // OnEnterState(currentState);
     }
 
     void Update()
