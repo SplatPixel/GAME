@@ -22,12 +22,7 @@ public class InteractionDetector : MonoBehaviour
                 List<Interactable> interactables = getInteractables();
                 if (interactables.Count > 0) {
                     Interactable interactable = selectInteraction(interactables);
-                    if (interactable.TryGetComponent<Item>(out Item item)) {
-                        item.interactWith(this.gameObject);
-                    }
-                    if (interactable.TryGetComponent<Door>(out Door door)) {
-                        door.interactWith(this.gameObject);
-                    }
+                    interactable.interactWith(this.gameObject);
                 }
 
             }
