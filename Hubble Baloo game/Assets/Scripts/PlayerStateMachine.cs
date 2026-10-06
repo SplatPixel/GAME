@@ -120,19 +120,10 @@ public class PlayerStateMachine : MonoBehaviour
     // {
     //     oxygen.SetDraining(isDraining);
     // }
-
-<<<<<<< Updated upstream
-    // public void RestoreOxygen()
-    // // completely restores oxygen
-    // {
-    //     oxygen.IncreaseOxygen(oxygen.MaxOxygen);
-    // }
-=======
     public void RestoreOxygen()
     // completely restores oxygen
     {
         oxygen.changeOxygen(oxygen.maxOxygen);
     }
->>>>>>> Stashed changes
 
 }
