@@ -13,7 +13,7 @@ public class OxygenParticleNode : MonoBehaviour
         if (player != null)
         {
             // Rapidly adds oxygen for every particle that makes contact
-            player.IncreaseOxygen(oxygenPerParticle);
+            player.changeOxygen(oxygenPerParticle);
         }
     }
 }

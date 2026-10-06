@@ -3,8 +3,11 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
+
 public class HoleMinigame : MonoBehaviour
 {
+
+    public PlayerFoam playerFoam;
     public GameObject holePanel;
     public RawImage holeImage;
 
@@ -41,6 +44,12 @@ public class HoleMinigame : MonoBehaviour
     private int totalTiles = 0;
     private int filledTiles = 0;
 
+    private float foamCost = 25; //set amount for now
+
+    private float originalFoam;
+
+    private bool neverOpened = true;
+    
     void Start()
     {
         grid = new int[width, height];
@@ -90,7 +99,8 @@ public class HoleMinigame : MonoBehaviour
 
         // Hide the minigame when the game starts
         holePanel.SetActive(false);
-    }
+
+        }
 
     void Update()
     {
@@ -145,6 +155,9 @@ public class HoleMinigame : MonoBehaviour
             holeFilled = true;
 
             Debug.Log("Hole filled!");
+            playerFoam.setFoam(originalFoam - foamCost);
+            //basically overrides all the little changes in foam that we saw during the filling minigame
+            //so this way we avoid floating point numbers and we get a simple fraction taken out (25/100 for now)
         }
     }
 
@@ -153,6 +166,11 @@ public class HoleMinigame : MonoBehaviour
     {
         isOpen = true;
         holePanel.SetActive(true);
+        if(neverOpened)
+        {
+            neverOpened = false;
+            originalFoam = playerFoam.foam;
+        }
     }
 
     // Close the minigame
@@ -236,7 +254,9 @@ public class HoleMinigame : MonoBehaviour
             filledTiles++;
 
             DrawGrid();
+            playerFoam.changeFoam(-(foamCost / (float)totalTiles));
         }
+
     }
 
     // Make the foam fall to empty tiles below it
