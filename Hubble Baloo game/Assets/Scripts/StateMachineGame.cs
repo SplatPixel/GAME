@@ -70,20 +70,20 @@ public class StateMachineGame : MonoBehaviour
     void Update()
     {   
         //ACCESS INVENTORY OF PLAYER
-        //yarnCount = player.search("YARN");
-        //deviceParts = player.search("DEVICEPART");
+        yarnCount = player.inventory.search("YARN");
+        deviceParts = player.inventory.search("DEVICEPART");
 
         if (deviceParts == 1) // add another condition for if player is in hub 
         {
-            ChangeState(GameState.ActOne);
+            ChangeAct(Act.ActOne);
         }
         else if (deviceParts == 2)// add another condition for if player is in hub 
         {
-            ChangeState(GameState.ActTwo);
+            ChangeAct(Act.ActTwo);
         }
         else if (deviceParts == 3)// add another condition for if player is in hub 
         {
-            ChangeState(GameState.ActThree);
+            ChangeAct(Act.ActThree);
         }
     }
 
@@ -93,8 +93,26 @@ public class StateMachineGame : MonoBehaviour
             return;
         }
 
+<<<<<<< Updated upstream
         previous = current;
         current = next;
+=======
+        previousState = currentState;
+        currentState = next;
+
+        ApplyRules(currentState);
+        OnEnterState(currentState);
+    }
+
+    public void ChangeAct(Act next)
+    {
+        if (next == currentAct)
+        {
+            return;
+        }
+
+        currentAct = next;
+>>>>>>> Stashed changes
 
         ApplyRules(current);
         OnEnter(current);
