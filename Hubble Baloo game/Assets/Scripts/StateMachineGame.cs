@@ -18,7 +18,7 @@ public enum GameState
 public enum Act
 {
     Tutorial, // CHANGES STATE WHEN TITLESCREEN HAS BEEN PRESSED
-     ActOne,
+    ActOne,
     ActTwo, 
     ActThree,  // Bonus Level rooms, Main Story Rooms
 }
@@ -94,6 +94,12 @@ public class StateMachineGame : MonoBehaviour
         }
     }
 
+    public void RevertState()
+    {
+        //goes back to previous state
+        ChangeState(previousState);
+    }
+
     public void ChangeState(GameState next)
     {
         if (next == currentState) {
@@ -104,7 +110,7 @@ public class StateMachineGame : MonoBehaviour
         currentState = next;
 
         ApplyRules(currentState);
-        OnEnterState(currentState);
+        //OnEnterState(currentState);
     }
 
     public void ChangeAct(Act next)
@@ -117,51 +123,55 @@ public class StateMachineGame : MonoBehaviour
         currentAct = next;
     }
 
-    private void ApplyRules(GameState state)
+    public void ApplyRules(GameState state) 
     {
+        //player movement
         bool canMove = state == GameState.Hub || state == GameState.MainArea;
         player.MovementEnabled(canMove);
-
-        //bool oxygenDepletes = state == GameState.ActOne || state == GameState.ActTwo || state == GameState.ActThree || state == GameState.Tutorial;
-        //CREATE A PLAYER CONTROLLER AND A FUNCTION TO DEPLETE OXYGEN
     }
 
-    private void OnEnterState(GameState state)
-    {
-        switch (state)
-        {
-            case GameState.Hub:
-                // STOP MONSTER CHASE BEHAVIOUR
-                break;
-
-            case GameState.TitleScreen:
-                break;
-            
-            case GameState.Death:
-                // STOP ALL MOVEMENT, OXYGEN DEPLETING
-                // CALL GAME OVER SCREEN
-                break;
-            
-            case GameState.Cutscene:
-                // STOP ALL MOVEMENT, OXYGEN DEPLETING
-                // CALL GAME CUTSCENE
-                break;
-
-            case GameState.Dialogue:
-                // DIALOGUE TRIGGER CALLED
-                // PLAYER MOVEMENT DISABLED, OXYGEN DEPLETING DISABLED
-                break;
-
-            case GameState.MonsterDialogue:
-                // ONLY HAPPENS WHEN PLAYER COLLECTS ANOTHER DEVICE PART AND IS LEAVING THE ROOM AT A SPECIFIC DOOR
-                // DIALOGUE TRIGGER CALLED
-                // PLAYER MOVEMENT DISABLED, OXYGEN DEPLETING DISABLED
-                break;
-            
-            case GameState.JSRoom:
-                break;
-        }
+    public bool depleteOxygen()
+    {   
+        // returns bool if current state is in main area
+        return currentState == GameState.MainArea;
     }
+
+    // private void OnEnterState(GameState state)
+    // {
+    //     switch (state)
+    //     {
+    //         case GameState.Hub:
+    //             // STOP MONSTER CHASE BEHAVIOUR
+    //             break;
+
+    //         case GameState.TitleScreen:
+    //             break;
+            
+    //         case GameState.Death:
+    //             // STOP ALL MOVEMENT, OXYGEN DEPLETING
+    //             // CALL GAME OVER SCREEN
+    //             break;
+            
+    //         case GameState.Cutscene:
+    //             // STOP ALL MOVEMENT, OXYGEN DEPLETING
+    //             // CALL GAME CUTSCENE
+    //             break;
+
+    //         case GameState.Dialogue:
+    //             // DIALOGUE TRIGGER CALLED
+    //             // PLAYER MOVEMENT DISABLED, OXYGEN DEPLETING DISABLED
+    //             break;
+
+    //         case GameState.MonsterDialogue:
+    //             // ONLY HAPPENS WHEN PLAYER COLLECTS ANOTHER DEVICE PART AND IS LEAVING THE ROOM AT A SPECIFIC DOOR
+    //             // DIALOGUE TRIGGER CALLED
+    //             // PLAYER MOVEMENT DISABLED, OXYGEN DEPLETING DISABLED
+    //             break;
+            
+    //         case GameState.JSRoom:
+    //             break;
+    //     }
+    // }
 
     
 }
