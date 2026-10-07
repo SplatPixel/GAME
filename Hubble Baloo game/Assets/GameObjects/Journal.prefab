@@ -102,8 +102,8 @@ MonoBehaviour:
   words: PutTextHere
   journalPanel: {fileID: 0}
   sprites:
-  - {fileID: 1447539406, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
   - {fileID: 1577634170, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+  - {fileID: 1447539406, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
   spriteRenderer: {fileID: 7351606557422602414}
   player: {fileID: 0}
   glowRange: 1.5
