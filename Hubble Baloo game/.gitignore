@@ -16,6 +16,12 @@
 # They also could contain extremely sensitive data
 /[Mm]emoryCaptures/
 
+
+#vibecoded fmod stuff
+Assets/Fmod/Hubble baloo/.cache/
+Assets/Fmod/Hubble baloo/.unsaved/
+
+
 # Recordings can get excessive in size
 /[Rr]ecordings/
 
