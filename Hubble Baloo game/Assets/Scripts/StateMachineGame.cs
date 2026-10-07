@@ -57,9 +57,7 @@ public class StateMachineGame : MonoBehaviour
 
     public static StateMachineGame Instance {get; private set;}
 
-    [SerializeField] private PlayerStateMachine player;
-
-    private GameState currentState = GameState.TitleScreen;
+    private GameState currentState = GameState.MainArea;
     private Act currentAct = Act.Tutorial;
     private GameState previousState;
     public GameState CurrentState => currentState;
@@ -70,7 +68,7 @@ public class StateMachineGame : MonoBehaviour
     {   
         Instance = this;
         ApplyRules(currentState);
-        // OnEnterState(currentState);
+        //OnEnterState(currentState);
     }
 
     void Update()
@@ -78,8 +76,8 @@ public class StateMachineGame : MonoBehaviour
         //Switches between Acts 
 
         //ACCESS INVENTORY OF PLAYER
-        yarnCount = player.inventory.search("YARN");
-        deviceParts = player.inventory.search("DEVICEPART");
+        yarnCount = PlayerStateMachine.Instance.inventory.search("YARN");
+        deviceParts = PlayerStateMachine.Instance.inventory.search("DEVICEPART");
 
         if (deviceParts == 1) // add another condition for if player is in hub 
         {
@@ -98,18 +96,24 @@ public class StateMachineGame : MonoBehaviour
     public void RevertState()
     {
         //goes back to previous state
+        Debug.Log("PREVIOUS "+previousState);
         ChangeState(previousState);
     }
 
     public void ChangeState(GameState next)
     {
+        Debug.Log(currentState);
         if (next == currentState) {
             return;
         }
         previousState = currentState;
         currentState = next;
+        Debug.Log(currentState);
+
+        Debug.Log("rules applied HAHA");
 
         ApplyRules(currentState);
+        
         //OnEnterState(currentState);
     }
 
@@ -126,8 +130,9 @@ public class StateMachineGame : MonoBehaviour
     public void ApplyRules(GameState state) 
     {
         //player movement
+        Debug.Log("checking rules");
         bool canMove = state == GameState.Hub || state == GameState.MainArea;
-        player.MovementEnabled(canMove);
+        PlayerStateMachine.Instance.MovementEnabled(canMove);
     }
 
     public bool depleteOxygen()
