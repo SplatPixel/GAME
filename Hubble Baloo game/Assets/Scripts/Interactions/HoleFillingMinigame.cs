@@ -44,7 +44,7 @@ public class HoleMinigame : MonoBehaviour
     private int totalTiles = 0;
     private int filledTiles = 0;
 
-    private float foamCost = 25; //set amount for now
+    private float foamCost = 10; //set amount for now
 
     private float originalFoam;
 

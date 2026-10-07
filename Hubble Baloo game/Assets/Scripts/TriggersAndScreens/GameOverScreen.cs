@@ -13,7 +13,7 @@ public class GameOverScreen : MonoBehaviour
     }
 
     public void RestartButton() {
-        SceneManager.LoadScene("HoleScene");
+        SceneManager.LoadScene("Tech Demo Room");
     }
     public void ExitButton()
     {

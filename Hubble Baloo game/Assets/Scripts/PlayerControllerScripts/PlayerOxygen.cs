@@ -8,8 +8,13 @@ public class PlayerOxygen : MonoBehaviour
     public GameOverScreen gameOverScreen;
     public float oxygen =100, maxOxygen = 100;
     public BarUI oxygenBar;
+    public float holeDamage = -20f;
 
     public float drainPerSecond = 1f;
+
+    private bool timerOn = false;
+    private float invincibilityTimer = 0f;
+    public float maxTimer = 1f;
 
     //STATES THAT DONT DEPLETE OXYGEN:
     private List<GameState> noDeplete = new List<GameState>{
@@ -43,14 +48,6 @@ public class PlayerOxygen : MonoBehaviour
                 Debug.Log("Stopped draining");
             }
         }
-        if(Input.GetKeyDown("q"))
-        {
-            changeOxygen(-10f);
-        }
-        if (Input.GetKeyDown("e"))
-        {
-            changeOxygen(10f);
-        }
 
         if(oxygen <= 0)
         {
@@ -58,7 +55,31 @@ public class PlayerOxygen : MonoBehaviour
             gameOverScreen.Setup();
             gameObject.SetActive(false);
         }
+
+        if (timerOn) {
+            invincibilityTimer += Time.deltaTime;
+            if (invincibilityTimer >= maxTimer) {
+                changeOxygen(holeDamage);
+                invincibilityTimer = 0;
+            }
+        } else {
+            invincibilityTimer = 0;
+        }
     }
+
+    void OnTriggerEnter2D(Collider2D other) {
+        if (other.CompareTag("Hole")) {
+            changeOxygen(holeDamage);
+            timerOn = true;
+        }
+        
+
+    }
+
+    void OnTriggerExit2D(Collider2D other) {
+        timerOn = false;
+    }
+
     public void changeOxygen(float oxygenChange)
     {
         oxygen += oxygenChange;

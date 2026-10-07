@@ -62,6 +62,14 @@ public class InteractionDetector : MonoBehaviour
                 return interactable;
             }
         }
+        foreach (Interactable interactable in interactables)
+        {
+            if (interactable.getType() == "Hole")
+            {
+                return interactable;
+            }
+        }
         return interactables[0];
+        
     }
 }

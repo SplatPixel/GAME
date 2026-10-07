@@ -21,10 +21,18 @@ public class BarUI : MonoBehaviour
     }
     public void SetValue(float value)
     {
-        Value = value;
-        float shiftAmount = (MaxValue - Value)*shiftPerUnit;
+        Debug.Log("BarUI: " + gameObject.name);
+        Debug.Log("rectTransform: " + rectTransform);
 
-        // 2. Apply it by subtracting the shift from your starting position
-        rectTransform.anchoredPosition = new Vector2((startingXPosition - shiftAmount), rectTransform.anchoredPosition.y);
+        Value = value;
+        float shiftAmount = (MaxValue - Value) * shiftPerUnit;
+
+        rectTransform.anchoredPosition =
+            new Vector2(
+                startingXPosition - shiftAmount,
+                rectTransform.anchoredPosition.y
+            );
+
+        Debug.Log("BarUI SetValue finished");
     }
 }
