@@ -18,12 +18,8 @@ public class PlayerFoam : MonoBehaviour
     // Update is called once per frame
     public void changeFoam(float foamChange)
     {
-        Debug.Log(foamChange);
-        Debug.Log("Hello");
         foam += foamChange;
-        Debug.Log(foam);
-        
-        foam = Mathf.Clamp(foam, 0, maxFoam); //just incase it goes over
+        foam = Mathf.Clamp(foam, 0, maxFoam);
 
         foamBar.SetValue(foam);
     }
