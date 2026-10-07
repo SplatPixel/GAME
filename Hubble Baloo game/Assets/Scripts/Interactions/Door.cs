@@ -19,7 +19,7 @@ public class Door : Interactable
     public List<Sprite> sprites;
     public SpriteRenderer spriteRenderer;
     private int currSprite = 0;
-    public float frameRate = 6;
+    public float frameRate = 12;
     protected float timePerFrame;
     private float frameTimer = 0;
     public int spriteWhereCollisionTurnsOff = 2;
@@ -77,11 +77,14 @@ public class Door : Interactable
     }
 
     public override void interactWith(GameObject interactor) {
-        if (isUnlocked || keyNeeded == "") {
+        // if (isUnlocked || keyNeeded == "") {
+        if (isUnlocked) {
             doorOpen = true;
         } else if (interactor.TryGetComponent<Inventory>(out Inventory inventory)) {
             if (inventory.search(keyNeeded) >= keyAmount) {
-                isUnlocked = true;
+                if (keyNeeded != "") {
+                    isUnlocked = true;
+                }
             }
         }
     }

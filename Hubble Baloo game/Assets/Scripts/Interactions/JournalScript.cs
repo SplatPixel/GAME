@@ -10,6 +10,13 @@ public class JournalScript : Interactable
     private bool isActive = false;
     public GameObject journalPanel;
 
+    public Sprite[] sprites = new Sprite[2];
+    public SpriteRenderer spriteRenderer;
+
+    public GameObject player;
+
+    public float glowRange = 1f;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -20,9 +27,14 @@ public class JournalScript : Interactable
     // Update is called once per frame
     void Update()
     {
-        if (isActive == true && Input.GetKeyDown(KeyCode.Q))
+        if (isActive == true && Input.GetKeyDown(KeyCode.E))
         {
             CloseJournal();
+        }
+        if (Vector2.Distance(transform.position, player.transform.position) < glowRange) {
+            spriteRenderer.sprite = sprites[1];
+        } else {
+            spriteRenderer.sprite = sprites[0];
         }
     }
 

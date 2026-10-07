@@ -112,11 +112,13 @@ public class PlayerStateMachine : MonoBehaviour
         {
             player.GetComponent<wasd_movement>().enabled = false;
             rb.velocity = Vector2.zero;
+            player.GetComponent<InteractionDetector>().enabled = false;
         }
         else
         {
             Debug.Log(state);
             player.GetComponent<wasd_movement>().enabled = true;
+            player.GetComponent<InteractionDetector>().enabled = true;
         }
     }
 
