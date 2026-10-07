@@ -20,7 +20,7 @@ public class JournalScript : Interactable
     // Update is called once per frame
     void Update()
     {
-        if (isActive == true && Input.GetKeyDown(KeyCode.Escape))
+        if (isActive == true && Input.GetKeyDown(KeyCode.Q))
         {
             CloseJournal();
         }
