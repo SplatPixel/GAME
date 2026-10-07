@@ -1,0 +1,44 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using System;
+
+public class InteractableDialogue : Interactable
+{
+    [SerializeField] private TextAsset csvFile;
+    private List<string> nameList = new List<string>();
+    private List<string> dialogueList = new List<string>();
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        type = "Dialogue";
+        if (csvFile != null) {
+            ReadCSV();
+        } else {
+            Debug.Log("Please put a csv file in the dialogue");
+        }
+    }
+
+    void ReadCSV() {
+        string[] lines = csvFile.text.Split(new string[] {"\r\n", "\n"}, StringSplitOptions.None);
+
+        for (int i = 1; i < lines.Length; i++) {
+            if (string.IsNullOrWhiteSpace(lines[i])) continue;
+
+            string[] rowData = lines[i].Split(',');
+            nameList.Add(rowData[1]);
+            dialogueList.Add(rowData[2]);
+        }
+    }
+
+    public override void interactWith(GameObject interactor) {
+        DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
