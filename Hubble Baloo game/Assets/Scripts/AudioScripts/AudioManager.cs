@@ -1,0 +1,48 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using FMODUnity;
+using System.Diagnostics;
+using FMOD.Studio;
+
+// In Hiearchy, Creat Empty and drage this .cs onto it to Audo Manage GameObjects
+
+public class AudioManager : MonoBehaviour
+{
+    public static AudioManager Instance;
+    private EventInstance musicInstance;
+
+    void Awake()
+    {
+        // Make certain there is only one AudioManager
+        if (Instance != null)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Instance = this;
+
+        // Keep the AudioManager when Scenes change
+        DontDestroyOnLoad(gameObject);
+    }
+
+    // Plays a sound only once
+    public void PlayOneShot(EventReference sound, Vector3 position)
+    {
+        RuntimeManager.PlayOneShot(sound, position);
+    }
+    // Starts background music
+    public void PlayMusic(EventReference music)
+    {
+        musicInstance = RuntimeManager.CreateInstance(music);
+        musicInstance.start();
+    }
+
+    // Stops background music
+    public void StopMusic()
+    {
+        musicInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
+        musicInstance.release();
+    }
+}
