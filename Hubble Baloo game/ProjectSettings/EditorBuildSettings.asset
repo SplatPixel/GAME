@@ -17,4 +17,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/HoleScene - Copy.unity
     guid: 2fe9560334d7837478fd3745c57dfc76
+  - enabled: 1
+    path: Assets/Scenes/Tech Demo Room.unity
+    guid: 6d00f870995c44f449a3a6c2c970580f
   m_configObjects: {}

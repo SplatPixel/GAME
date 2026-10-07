@@ -48,14 +48,6 @@ public class PlayerOxygen : MonoBehaviour
                 Debug.Log("Stopped draining");
             }
         }
-        if(Input.GetKeyDown("q"))
-        {
-            changeOxygen(-10f);
-        }
-        if (Input.GetKeyDown("e"))
-        {
-            changeOxygen(10f);
-        }
 
         if(oxygen <= 0)
         {
@@ -78,8 +70,9 @@ public class PlayerOxygen : MonoBehaviour
     void OnTriggerEnter2D(Collider2D other) {
         if (other.CompareTag("Hole")) {
             changeOxygen(holeDamage);
+            timerOn = true;
         }
-        timerOn = true;
+        
 
     }
 
