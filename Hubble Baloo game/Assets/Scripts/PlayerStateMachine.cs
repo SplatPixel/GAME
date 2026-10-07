@@ -25,9 +25,14 @@ public class PlayerStateMachine : MonoBehaviour
     // Open Door -> key applied to correct door - DOOR CODE
     // Lock Door -> automatic in specified doors - DOOR CODE
 
-    [SerializeField] private wasd_movement movement;
+    // [SerializeField] private wasd_movement movement;
+
+    public static PlayerStateMachine Instance {get; private set;}
     [SerializeField] private PlayerOxygen oxygen;
     [SerializeField] public Inventory inventory;
+
+    [SerializeField] private GameObject player;
+    private wasd_movement movement;
     private Rigidbody2D rb;
 
     private PlayerState current = PlayerState.Idle;
@@ -38,8 +43,10 @@ public class PlayerStateMachine : MonoBehaviour
     private bool RunHeld() => Input.GetKey(KeyCode.W) && Input.GetKey(KeyCode.LeftShift);
     void Start()
     {
-        rb = GetComponent<Rigidbody2D>();
+        Instance = this;
         EnterState(current);
+
+        movement = player.GetComponent<wasd_movement>();
     }
 
     void Update()
@@ -86,24 +93,34 @@ public class PlayerStateMachine : MonoBehaviour
 
     private void ChangeState(PlayerState next)
     {
+        Debug.Log(current);
         if (next == current)
         {
             return;
         }
 
         current = next;
+        Debug.Log(current);
         EnterState(current);
     }
 
     private void EnterState(PlayerState state)
     {
-        movement.enabled = (state != PlayerState.Disabled);
+        if (rb == null) {rb = GetComponent<Rigidbody2D>();}
 
         if (state == PlayerState.Disabled)
+        {
+            player.GetComponent<wasd_movement>().enabled = false;
             rb.velocity = Vector2.zero;
+        }
+        else
+        {
+            Debug.Log(state);
+            player.GetComponent<wasd_movement>().enabled = true;
+        }
     }
 
-    public void MovementEnabled( bool isAllowed)
+    public void MovementEnabled(bool isAllowed)
     {
         if (isAllowed)
         {
