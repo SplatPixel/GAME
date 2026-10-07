@@ -44,9 +44,14 @@ public class Door : Interactable
             if (currTimer >= openTimer - playerTimerExtension && Vector2.Distance(transform.position, player.transform.position) < keepOpenProx) {
                 currTimer = openTimer - playerTimerExtension;
             }
-            if (currTimer >= openTimer) {
+            if (currTimer >= openTimer) 
+            {
                 currTimer = 0f;
                 doorOpen = false;
+                    // Play door closing sound
+            AudioManager.Instance.PlayOneShot(
+            FMODEvents.instance.doorClose,
+            transform.position);
             }
             if (currSprite > spriteWhereCollisionTurnsOff) {
                 boxCol.enabled = false;
@@ -76,17 +81,55 @@ public class Door : Interactable
         spriteRenderer.sprite = sprites[currSprite];
     }
 
-    public override void interactWith(GameObject interactor) {
-        // if (isUnlocked || keyNeeded == "") {
-        if (isUnlocked) {
+public override void interactWith(GameObject interactor)
+{
+    // Door is already unlocked
+    if (isUnlocked)
+    {
+        if (!doorOpen)
+        {
             doorOpen = true;
-        } else if (interactor.TryGetComponent<Inventory>(out Inventory inventory)) {
-            if (inventory.search(keyNeeded) >= keyAmount) {
-                if (keyNeeded != "") {
-                    isUnlocked = true;
-                }
-            }
+
+            // Regular door opening sound
+            AudioManager.Instance.PlayOneShot(
+                FMODEvents.instance.doorOpen,
+                transform.position
+            );
         }
     }
 
+    // Door is locked and needs a key
+    else if (keyNeeded != "" && interactor.TryGetComponent<Inventory>(out Inventory inventory))
+    {
+        // Player has enough of the needed key
+        if (inventory.search(keyNeeded) >= keyAmount)
+        {
+            isUnlocked = true;
+            doorOpen = true;
+
+            // Key door successfully opens
+            AudioManager.Instance.PlayOneShot(
+                FMODEvents.instance.keyDoorOpen,
+                transform.position
+            );
+        }
+        else
+        {
+            // Player tried key door without the needed key
+            AudioManager.Instance.PlayOneShot(
+                FMODEvents.instance.keyDoorLocked,
+                transform.position
+            );
+        }
+    }
+
+    // Locked door that does not use a key
+    else
+    {
+        AudioManager.Instance.PlayOneShot(
+            FMODEvents.instance.doorLocked,
+            transform.position
+        );
+    }
+}
 }
