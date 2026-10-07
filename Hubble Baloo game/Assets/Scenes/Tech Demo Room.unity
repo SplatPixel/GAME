@@ -367,6 +367,13 @@ MonoBehaviour:
       Data3: 1115411864
       Data4: 1804915607
     Path: event:/Interaction/foam/foam refill
+  nearbyEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
   sprites:
   - {fileID: -1174440720, guid: aa55c547e3d079948a7669b593a3a7a9, type: 3}
   - {fileID: -93482218, guid: aa55c547e3d079948a7669b593a3a7a9, type: 3}
@@ -10350,6 +10357,13 @@ MonoBehaviour:
       Data3: 2059568561
       Data4: -393325694
     Path: event:/Interaction/key pickup
+  nearbyEvent:
+    Guid:
+      Data1: -184424240
+      Data2: 1163231631
+      Data3: -878998376
+      Data4: -515374465
+    Path: event:/Interaction/key nearby
   sprites:
   - {fileID: 757259016, guid: aa55c547e3d079948a7669b593a3a7a9, type: 3}
   - {fileID: 1238002698, guid: aa55c547e3d079948a7669b593a3a7a9, type: 3}
@@ -10567,13 +10581,13 @@ MonoBehaviour:
       Data3: 1314056590
       Data4: -280821450
     Path: event:/Interaction/door/key door locked
-  <ignorance>k__BackingField:
+  <Theme>k__BackingField:
     Guid:
-      Data1: -951609537
-      Data2: 1124161083
-      Data3: 203682434
-      Data4: 1544304073
-    Path: event:/Music/Ignorance
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
 --- !u!4 &1685984407
 Transform:
   m_ObjectHideFlags: 0

@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using FMODUnity;
+using FMOD.Studio;
 
 public class Item : Interactable
 {
@@ -12,6 +13,10 @@ public class Item : Interactable
     [SerializeField]
     private EventReference pickupSound;
 
+    // Optional sound that plays while the item exists
+    [SerializeField]
+    private EventReference nearbyEvent;
+
     public Sprite[] sprites = new Sprite[2];
     public SpriteRenderer spriteRenderer;
 
@@ -19,9 +24,21 @@ public class Item : Interactable
 
     public float glowRange = 3f;
 
+    private EventInstance nearbySound;
+
     void Start()
     {
         type = "Item";
+
+        // Start nearby sound if this item has one
+        if (!nearbyEvent.IsNull)
+        {
+            nearbySound = RuntimeManager.CreateInstance(nearbyEvent);
+
+            RuntimeManager.AttachInstanceToGameObject(nearbySound,transform);
+
+            nearbySound.start();
+        }
     }
 
     void Update()
@@ -45,7 +62,14 @@ public class Item : Interactable
     {
         if (interactor.TryGetComponent<Inventory>(out Inventory inventory))
         {
-            // Play the sound for this item
+            // Stop nearby sound if this item has one
+            if (!nearbyEvent.IsNull)
+            {
+                nearbySound.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
+                nearbySound.release();
+            }
+
+            // Play pickup sound
             AudioManager.Instance.PlayOneShot(
                 pickupSound,
                 transform.position
