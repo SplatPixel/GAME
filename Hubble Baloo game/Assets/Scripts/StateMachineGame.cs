@@ -91,6 +91,7 @@ public class StateMachineGame : MonoBehaviour
         {
             ChangeAct(Act.ActThree);
         }
+
     }
 
     public void RevertState()
@@ -98,6 +99,11 @@ public class StateMachineGame : MonoBehaviour
         //goes back to previous state
         Debug.Log("PREVIOUS "+previousState);
         ChangeState(previousState);
+    }
+
+    public GameState ReturnCurrentState()
+    {
+        return currentState;
     }
 
     public void ChangeState(GameState next)
@@ -133,12 +139,21 @@ public class StateMachineGame : MonoBehaviour
         Debug.Log("checking rules");
         bool canMove = state == GameState.Hub || state == GameState.MainArea;
         PlayerStateMachine.Instance.MovementEnabled(canMove);
+        //depleteOxygen();
     }
 
-    public bool depleteOxygen()
+    public void depleteOxygen()
     {   
-        // returns bool if current state is in main area
-        return currentState == GameState.MainArea;
+        // triggers oxygen depleting 
+        if (currentState == GameState.MainArea)
+        {
+            PlayerStateMachine.Instance.oxygen.changeOxygen(-5f);
+        }
+        else if (currentState == GameState.Hub)
+        {
+            PlayerStateMachine.Instance.RestoreOxygen();
+        }
+
     }
 
     // private void OnEnterState(GameState state)
