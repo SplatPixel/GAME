@@ -16,7 +16,7 @@ public class ClickChecker : MonoBehaviour
     {
         if (Input.anyKeyDown)
         {
-            SceneManager.LoadScene("HoleScene");
+            SceneManager.LoadScene("Tech Demo Room");
         }
     }
 }

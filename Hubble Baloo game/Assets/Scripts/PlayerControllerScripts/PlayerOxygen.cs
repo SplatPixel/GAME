@@ -8,11 +8,11 @@ public class PlayerOxygen : MonoBehaviour
     public GameOverScreen gameOverScreen;
     public float oxygen =100, maxOxygen = 100;
     public BarUI oxygenBar;
-    public float holeDamage = -20f;
+    public float holeDamage = -15f;
 
     public float drainPerSecond = 1f;
 
-    private bool timerOn = false;
+    public bool timerOn = false;
     private float invincibilityTimer = 0f;
     public float maxTimer = 1f;
 
@@ -24,6 +24,8 @@ public class PlayerOxygen : MonoBehaviour
         GameState.Cutscene,
         GameState.Dialogue,
         GameState.MonsterDialogue};
+    
+    private float MainAreaDamage = -1f;
 
     private Coroutine drainEverySecond;
     // Start is called before the first frame update
@@ -64,6 +66,15 @@ public class PlayerOxygen : MonoBehaviour
             }
         } else {
             invincibilityTimer = 0;
+        }
+
+        if (!noDeplete.Contains(StateMachineGame.Instance.ReturnCurrentState()) && Time.frameCount % 5000 == 0)
+        {
+            changeOxygen(MainAreaDamage);
+        }
+        else if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Hub)
+        {
+            changeOxygen(maxOxygen);
         }
     }
 

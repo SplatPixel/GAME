@@ -28,7 +28,7 @@ public class PlayerStateMachine : MonoBehaviour
     // [SerializeField] private wasd_movement movement;
 
     public static PlayerStateMachine Instance {get; private set;}
-    [SerializeField] private PlayerOxygen oxygen;
+    [SerializeField] public PlayerOxygen oxygen;
     [SerializeField] public Inventory inventory;
 
     [SerializeField] private GameObject player;
@@ -91,7 +91,7 @@ public class PlayerStateMachine : MonoBehaviour
         }
     }
 
-    private void ChangeState(PlayerState next)
+    public void ChangeState(PlayerState next)
     {
         Debug.Log(current);
         if (next == current)
