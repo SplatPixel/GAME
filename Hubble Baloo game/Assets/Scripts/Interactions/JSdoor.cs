@@ -33,18 +33,21 @@ public class JSDoor : Door
     // }
 
     public override void interactWith(GameObject interactor) {
-        // if (!isShowing) {
-        //     SetPopup(true);
-        // } else {
-        //     setPopup(false);
-        // }
-        SetPopup(isShowing);
+        if (!isShowing) {
+            SetPopup(true);
+            StateMachineGame.Instance.ChangeState(GameState.JSRoom);
+        } else {
+            SetPopup(false);
+            StateMachineGame.Instance.RevertState();
+        }
+        
     }
 
     private void SetPopup(bool show)
     {
-        isShowing = !show;
-        popupImage.SetActive(!show);
+        Debug.Log($"[JSDoor] SetPopup({show}) on {GetInstanceID()}, isShowing {isShowing} → {show}");
+        isShowing = show;
+        popupImage.SetActive(show);
     }
 
 //     private void OnTriggerEnter2D(Collider2D other)
