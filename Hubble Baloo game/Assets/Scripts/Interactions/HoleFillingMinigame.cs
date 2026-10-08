@@ -63,8 +63,6 @@ public class HoleMinigame : MonoBehaviour
                 GameObject tempHolePanel = Instantiate(holePanelPrefab, canvasTransform);
 
                 RectTransform rect = tempHolePanel.GetComponent<RectTransform>();
-                rect.anchoredPosition = new Vector2(156, -105);
-                rect.localRotation = Quaternion.Euler(0, 0, 0);
 
                 holes.Add(currentHole, tempHolePanel);
 
