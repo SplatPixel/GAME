@@ -25,7 +25,7 @@ public class HoleInteractable : Interactable
     }
 
     public override void interactWith(GameObject interactor) {
-        holeMinigame.OpenHole();
+        holeMinigame.OpenHole(gameObject);
     }
 
     // void OnTriggerEnter2D(Collider2D other)
