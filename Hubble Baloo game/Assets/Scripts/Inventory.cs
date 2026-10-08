@@ -39,5 +39,15 @@ public class Inventory : MonoBehaviour
         return counter;
     }
 
+    public bool removeItem(string itemName) {
+        for (int i = 0; i < itemList.Count; i++) {
+            if (itemName == itemList[i].getName()) {
+                itemList.RemoveAt(i);
+                return true;
+            }
+        }
+        return false;
+    }
+
 }
 
