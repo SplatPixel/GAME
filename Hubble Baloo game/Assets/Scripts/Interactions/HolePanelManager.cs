@@ -40,7 +40,7 @@ public class HolePanelManager : MonoBehaviour
     private int totalTiles = 0;
     private int filledTiles = 0;
     private float foamCost = 10; //set amount for now
-    private float originalFoam;
+    private float unitCost;
 
     void Awake()
     {
@@ -49,7 +49,6 @@ public class HolePanelManager : MonoBehaviour
         childTransform = transform.GetChild(0);
         holeChild = childTransform.gameObject;
         holeImage = holeChild.GetComponent<RawImage>();
-        originalFoam = playerFoam.foam;
 
         grid = new int[width, height];
 
@@ -96,6 +95,7 @@ public class HolePanelManager : MonoBehaviour
 
         DrawGrid();
 
+        unitCost = (foamCost / (float)totalTiles);  //cost of each unit
 
     }
 
@@ -143,7 +143,10 @@ public class HolePanelManager : MonoBehaviour
             holeFilled = true;
 
             Debug.Log("Hole filled!");
-            playerFoam.setFoam(originalFoam - foamCost);
+            if (Mathf.Abs((playerFoam.foam - (float)(int)playerFoam.foam)) < 0.001f)
+            {
+                playerFoam.setFoam((int)playerFoam.foam); // Forces it to be exactly 90
+            }
             //basically overrides all the little changes in foam that we saw during the filling minigame
             //so this way we avoid floating point numbers and we get a simple fraction taken out (25/100 for now)
         }
@@ -222,7 +225,10 @@ public class HolePanelManager : MonoBehaviour
             filledTiles++;
 
             DrawGrid();
-            playerFoam.changeFoam(-(foamCost / (float)totalTiles));
+            playerFoam.changeFoam(-unitCost);
+
+
+
         }
 
     }

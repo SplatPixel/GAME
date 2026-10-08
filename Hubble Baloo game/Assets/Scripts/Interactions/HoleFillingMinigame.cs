@@ -96,7 +96,7 @@ public class HoleMinigame : MonoBehaviour
                 GameObject holeChildGameObject = hole.transform.GetChild(0).gameObject;
                 holeChildGameObject.tag = "FinishedHole"; //doesnt do anything special, just changes it from hole so it wont do damage anymore
                 Debug.Log("Worked");
-}
+            }
             holePanel.SetActive(false);
         }
         debugFlag = false;
