@@ -1,13 +1,18 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMOD.Studio;
+using FMODUnity;
 
 public class TitleMusic : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
+    //this allows start to run across multiple frames
+    IEnumerator Start()
     {
-        AudioManager.Instance.PlayMusic(FMODEvents.instance.Theme);
+        while (!RuntimeManager.HaveAllBanksLoaded) //sticks the entire process in a loop until the banks are loaded so event code can be valid
+            yield return null;
+
+        AudioManager.Instance.PlayMusic(FMODEvents.instance.Title); //this bozo wasnt playing which is why this start is weird
     }
 
     //Play a sound when a title screen button is pressed
@@ -21,5 +26,9 @@ public class TitleMusic : MonoBehaviour
     void Update()
     {
         
+    }
+    
+    private void OnDestroy(){
+        AudioManager.Instance.StopMusic();
     }
 }

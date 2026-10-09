@@ -2,6 +2,8 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
+using FMODUnity;
+using FMOD.Studio;
 
 public class JournalScript : Interactable
 {
@@ -12,6 +14,7 @@ public class JournalScript : Interactable
 
     public Sprite[] sprites = new Sprite[2];
     public SpriteRenderer spriteRenderer;
+
 
     public GameObject player;
 
@@ -44,6 +47,12 @@ public class JournalScript : Interactable
         textBox.text = "";
         journalPanel.SetActive(false);
         StateMachineGame.Instance.RevertState();
+
+        //close audio
+        AudioManager.Instance.PlayOneShot(
+            FMODEvents.instance.journalClose,
+            transform.position
+        );        
     }
 
     public override void interactWith(GameObject interactor)
@@ -52,6 +61,12 @@ public class JournalScript : Interactable
         textBox.text = words;
         journalPanel.SetActive(true);
         StateMachineGame.Instance.ChangeState(GameState.Dialogue);
+        
+        //open audio
+        AudioManager.Instance.PlayOneShot(
+            FMODEvents.instance.journalOpen,
+            transform.position
+        );
     }
 
 }

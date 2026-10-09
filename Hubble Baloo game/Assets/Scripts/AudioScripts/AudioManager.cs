@@ -45,4 +45,9 @@ public class AudioManager : MonoBehaviour
         musicInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
         musicInstance.release();
     }
+    public static bool IsEventPlaying(EventInstance eventInstance) //checks if event is playing without also stopping
+    {
+        eventInstance.getPlaybackState(out PLAYBACK_STATE state);
+        return state != PLAYBACK_STATE.STOPPED && state != PLAYBACK_STATE.STOPPING;
+    }    
 }

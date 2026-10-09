@@ -98,7 +98,7 @@ public class StateMachineGame : MonoBehaviour
     public void RevertState()
     {
         //goes back to previous state
-        Debug.Log("PREVIOUS "+previousState);
+        //Debug.Log("PREVIOUS "+previousState);
         ChangeState(previousState);
     }
 
@@ -109,15 +109,15 @@ public class StateMachineGame : MonoBehaviour
 
     public void ChangeState(GameState next)
     {
-        Debug.Log(currentState);
+        //Debug.Log(currentState);
         if (next == currentState) {
             return;
         }
         previousState = currentState;
         currentState = next;
-        Debug.Log(currentState);
+        //Debug.Log(currentState);
 
-        Debug.Log("rules applied HAHA");
+        //Debug.Log("rules applied HAHA");
 
         ApplyRules(currentState);
         
@@ -137,7 +137,7 @@ public class StateMachineGame : MonoBehaviour
     public void ApplyRules(GameState state) 
     {
         //player movement
-        Debug.Log("checking rules");
+        //Debug.Log("checking rules");
         bool canMove = state == GameState.Hub || state == GameState.MainArea || state == GameState.Chase;
         PlayerStateMachine.Instance.MovementEnabled(canMove);
         //depleteOxygen();

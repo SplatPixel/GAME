@@ -533,6 +533,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b8839d7b6dbc6d42b72affd6d543816, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  titleMusic: {fileID: 1062565522}
 --- !u!1 &1062565521
 GameObject:
   m_ObjectHideFlags: 0
@@ -606,7 +607,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 933772d6bf124c949b24f2e85bf41332, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  <door>k__BackingField:
+  <journalClose>k__BackingField:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  <journalOpen>k__BackingField:
     Guid:
       Data1: 0
       Data2: 0
@@ -627,7 +635,35 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  <finalYarnObtain>k__BackingField:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  <yarnNearby>k__BackingField:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  <yarnObtain>k__BackingField:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
   <titleButton>k__BackingField:
+    Guid:
+      Data1: -1746041837
+      Data2: 1186281849
+      Data3: -1675582026
+      Data4: -117642854
+    Path: event:/Interaction/title button
+  <Vent>k__BackingField:
     Guid:
       Data1: 0
       Data2: 0
@@ -676,13 +712,34 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
-  <Theme>k__BackingField:
+  <foamRefill>k__BackingField:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  <foamUse>k__BackingField:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  <Title>k__BackingField:
     Guid:
       Data1: -951609537
       Data2: 1124161083
       Data3: 203682434
       Data4: 1544304073
     Path: event:/Music/Ignorance
+  <jumpscare>k__BackingField:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
 --- !u!4 &1123094393
 Transform:
   m_ObjectHideFlags: 0
