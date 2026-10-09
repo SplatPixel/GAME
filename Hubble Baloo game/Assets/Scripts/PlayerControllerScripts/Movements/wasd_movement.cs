@@ -10,13 +10,15 @@ public class wasd_movement : MonoBehaviour
     public float runSpeed = 8f;
     public float acceleration = 40f;
     public float deacceleration = 10f;
-    public float turnSpeed = 128f;
+    public float turnSpeed = 160f;
+    public float runningPenalty = 32f;
 
     private float moveInput = 0f;
     private float turnInput = 0f;
     private float moveSpeed = 0f;
     private float rotationAmount;
     private Vector2 targetVelocity;
+    private int running = 0;
 
     private EventInstance movementSound;
 
@@ -34,6 +36,7 @@ public class wasd_movement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        running = 0;
         // Zack instructed me that left turns set direction = 1,
         // and right turns set direction = 2
         if (Input.GetKey(KeyCode.A))
@@ -63,6 +66,7 @@ public class wasd_movement : MonoBehaviour
 
             if (Input.GetKey(KeyCode.LeftShift))
             {
+                running = 1;
                 moveSpeed = runSpeed;
             }
         }
@@ -98,7 +102,7 @@ public class wasd_movement : MonoBehaviour
 
     void FixedUpdate()
     {
-        rotationAmount = rb.rotation + (turnInput * turnSpeed * Time.fixedDeltaTime);
+        rotationAmount = rb.rotation + (turnInput * (turnSpeed - (runningPenalty*running)) * Time.fixedDeltaTime);
         rb.MoveRotation(rotationAmount);
 
         targetVelocity = transform.up * moveInput * moveSpeed;

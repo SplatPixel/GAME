@@ -105,6 +105,7 @@ public class PlayerOxygen : MonoBehaviour
 
     void OnTriggerExit2D(Collider2D other) {
         timerOn = false;
+        timerOnMon = false;
     }
 
     public void changeOxygen(float oxygenChange)
