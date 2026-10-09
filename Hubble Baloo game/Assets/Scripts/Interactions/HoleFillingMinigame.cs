@@ -10,6 +10,7 @@ public class HoleMinigame : MonoBehaviour
     public GameObject holePanelPrefab;
     private GameObject holePanel;
     private HolePanelManager holeManager;
+    private HoleInteractable holeInteractable;
     private Dictionary<GameObject, GameObject> holes = new();
     public Transform canvasTransform;
 
@@ -92,9 +93,8 @@ public class HoleMinigame : MonoBehaviour
         {
             if (holeManager.holeFilled == true)
             {
-
-                GameObject holeChildGameObject = hole.transform.GetChild(0).gameObject;
-                holeChildGameObject.tag = "FinishedHole"; //doesnt do anything special, just changes it from hole so it wont do damage anymore
+                holeInteractable = hole.GetComponent<HoleInteractable>();
+                holeInteractable.onFill();
                 Debug.Log("Worked");
             }
             holePanel.SetActive(false);

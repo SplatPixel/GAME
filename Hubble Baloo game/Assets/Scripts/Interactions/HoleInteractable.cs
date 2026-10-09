@@ -5,11 +5,18 @@ using UnityEngine;
 
 public class HoleInteractable : Interactable
 {
+
+    public Sprite filledSprite;
+    private GameObject child;
+    private SpriteRenderer spriteRenderer;
     public HoleMinigame holeMinigame;
 
     // private bool playerNearby = false;
 
     void Start() {
+        child = gameObject.transform.GetChild(0).gameObject; //gets child
+
+        spriteRenderer = child.GetComponent<SpriteRenderer>();
         type = "Hole";
     }
 
@@ -43,4 +50,11 @@ public class HoleInteractable : Interactable
     //         playerNearby = false;
     //     }
     // }
+    
+    public void onFill()
+    {
+        child.tag = "FinishedHole"; //doesnt do anything special, just changes it from hole so it wont do damage anymore
+        spriteRenderer.sprite = filledSprite;
+        this.enabled = false; //ends script
+    }
 }
