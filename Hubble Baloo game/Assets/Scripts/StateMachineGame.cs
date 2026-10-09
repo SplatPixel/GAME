@@ -11,7 +11,8 @@ public enum GameState
         JSRoom, // Still Image rooms
         Cutscene, // Final Ending -> checks whether all yarn has been collected, then plays extra scene after credits roll
         Dialogue, // includes journal entries, NPC interactions, locked doors interactions
-        MonsterDialogue, 
+        MonsterDialogue,
+        Chase, 
         Death // DEALT WITH IN PLAYEROXYGEN
     }
 
@@ -137,15 +138,19 @@ public class StateMachineGame : MonoBehaviour
     {
         //player movement
         Debug.Log("checking rules");
-        bool canMove = state == GameState.Hub || state == GameState.MainArea;
+        bool canMove = state == GameState.Hub || state == GameState.MainArea || state == GameState.Chase;
         PlayerStateMachine.Instance.MovementEnabled(canMove);
         //depleteOxygen();
+    }
+
+    public GameState getPrevState() {
+        return previousState;
     }
 
     public void depleteOxygen()
     {   
         // triggers oxygen depleting 
-        if (currentState == GameState.MainArea)
+        if (currentState == GameState.MainArea || currentState == GameState.Chase)
         {
             PlayerStateMachine.Instance.oxygen.changeOxygen(-5f);
         }

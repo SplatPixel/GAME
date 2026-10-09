@@ -55,6 +55,7 @@ public class DialogueHandler : MonoBehaviour
             dialogueComponent.text = "";
             dialogueRunning = false;
             firstLine = true;
+            StateMachineGame.Instance.RevertState();
         }
 
     }
@@ -72,6 +73,7 @@ public class DialogueHandler : MonoBehaviour
     }
 
     public void DisplayDialogue(List<string> dialogueList, List<string> nameList) {
+        StateMachineGame.Instance.ChangeState(GameState.Dialogue);
         foreach (string text in dialogueList) {
             dialogueQueue.Enqueue(text);
         }
