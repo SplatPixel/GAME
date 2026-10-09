@@ -27,52 +27,66 @@ public class wasd_movement : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+
+
+
+
         rb = GetComponent<Rigidbody2D>();
 
         movementSound = RuntimeManager.CreateInstance(FMODEvents.instance.moving);
-        movementSound.start();
+        RuntimeManager.AttachInstanceToGameObject(movementSound, gameObject);
+
+
+
     }
+
 
     // Update is called once per frame
     void Update()
     {
         running = 0;
-        // Zack instructed me that left turns set direction = 1,
-        // and right turns set direction = 2
-        if (Input.GetKey(KeyCode.A))
-        {
-            movementSound.setParameterByName("direction", 1f);
-        }
-        else if (Input.GetKey(KeyCode.D))
-        {
-            movementSound.setParameterByName("direction", 2f);
-        }
 
-        // Sprinting parameter
-        if (Input.GetKey(KeyCode.LeftShift))
-        {
-            movementSound.setParameterByName("sprinting", 1f);
-        }
-        else
-        {
-            movementSound.setParameterByName("sprinting", 0f);
-        }
+        // fmod parameters:
+        // left turns set direction = 1,
+        // and right turns set direction = 2
+        // sprinting: sprinting = 1
+        // not sprinting: sprinting = 0
+
+
+
+        
+              
+
 
         moveSpeed = walkSpeed;
 
         if (Input.GetKey(KeyCode.W))
         {
-            moveInput = 1f;
 
+
+            moveInput = 1f;
+            if (!AudioManager.IsEventPlaying(movementSound)){ // dont start the event if its already playing
+                movementSound.start(); // start the event
+            }
+            
+            movementSound.setParameterByName("direction", 0f); //audio to move forward
             if (Input.GetKey(KeyCode.LeftShift))
             {
                 running = 1;
                 moveSpeed = runSpeed;
+                movementSound.setParameterByName("sprinting", 1f); //change to sprinting param
+            }
+            else{
+                movementSound.setParameterByName("sprinting", 0f); //change to not sprinting param
             }
         }
         else if (Input.GetKey(KeyCode.S))
         {
             moveInput = -1f;
+            if (!AudioManager.IsEventPlaying(movementSound)){ // dont start the event if its already playing
+                movementSound.start(); // start the event
+            }
+            movementSound.setParameterByName("direction", 0f); //audio to move backward
         }
         else
         {
@@ -84,11 +98,22 @@ public class wasd_movement : MonoBehaviour
         if (Input.GetKey(KeyCode.A))
         {
             turnInput += 1f;
+            if (!AudioManager.IsEventPlaying(movementSound)){ // dont start the event if its already playing
+                movementSound.start(); // start the event
+            }
+            movementSound.setParameterByName("direction", 2f);
         }
 
         if (Input.GetKey(KeyCode.D))
         {
             turnInput -= 1f;
+            if (!AudioManager.IsEventPlaying(movementSound)){ // dont start the event if its already playing
+                movementSound.start(); // start the event
+            }
+            movementSound.setParameterByName("direction", 1f);
+        }
+        if (!(Input.GetKey(KeyCode.D)) && !(Input.GetKey(KeyCode.A)) && !(Input.GetKey(KeyCode.S)) && !(Input.GetKey(KeyCode.W))){
+            movementSound.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT); // stops event if nothing is pressed
         }
     }
 

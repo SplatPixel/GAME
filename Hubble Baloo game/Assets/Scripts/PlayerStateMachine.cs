@@ -93,14 +93,14 @@ public class PlayerStateMachine : MonoBehaviour
 
     public void ChangeState(PlayerState next)
     {
-        Debug.Log(current);
+        //Debug.Log(current);
         if (next == current)
         {
             return;
         }
 
         current = next;
-        Debug.Log(current);
+        //Debug.Log(current);
         EnterState(current);
     }
 
@@ -116,7 +116,7 @@ public class PlayerStateMachine : MonoBehaviour
         }
         else
         {
-            Debug.Log(state);
+            //Debug.Log(state);
             player.GetComponent<wasd_movement>().enabled = true;
             player.GetComponent<InteractionDetector>().enabled = true;
         }

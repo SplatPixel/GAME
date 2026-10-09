@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMOD.Studio;
+using FMODUnity;
 
 public class TitleMusic : MonoBehaviour
 {
@@ -21,5 +23,9 @@ public class TitleMusic : MonoBehaviour
     void Update()
     {
         
+    }
+    
+    private void OnDestroy(){
+        AudioManager.Instance.StopMusic();
     }
 }

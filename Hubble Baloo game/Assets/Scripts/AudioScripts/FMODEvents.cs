@@ -46,7 +46,7 @@ public class FMODEvents : MonoBehaviour
 
     // vent
     [field: SerializeField]
-    public EventReference Vent { get; private set; }  //bugged
+    public EventReference Vent { get; private set; } 
 
     // Sounds used for combat/player stuff
 
