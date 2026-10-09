@@ -21,8 +21,8 @@ public class BarUI : MonoBehaviour
     }
     public void SetValue(float value)
     {
-        Debug.Log("BarUI: " + gameObject.name);
-        Debug.Log("rectTransform: " + rectTransform);
+        //Debug.Log("BarUI: " + gameObject.name);
+        //Debug.Log("rectTransform: " + rectTransform);
 
         Value = value;
         float shiftAmount = (MaxValue - Value) * shiftPerUnit;
@@ -33,6 +33,6 @@ public class BarUI : MonoBehaviour
                 rectTransform.anchoredPosition.y
             );
 
-        Debug.Log("BarUI SetValue finished");
+        //Debug.Log("BarUI SetValue finished"); //commented these cause it was blowing up the console
     }
 }

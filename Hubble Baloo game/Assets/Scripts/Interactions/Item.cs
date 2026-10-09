@@ -29,16 +29,6 @@ public class Item : Interactable
     void Start()
     {
         type = "Item";
-
-        // Start nearby sound if this item has one
-        if (!nearbyEvent.IsNull)
-        {
-            nearbySound = RuntimeManager.CreateInstance(nearbyEvent);
-
-            RuntimeManager.AttachInstanceToGameObject(nearbySound,transform);
-
-            nearbySound.start();
-        }
     }
 
     void Update()

@@ -55,6 +55,12 @@ public class JSDoor : Door
         Debug.Log($"[JSDoor] SetPopup({show}) on {GetInstanceID()}, isShowing {isShowing} → {show}");
         isShowing = show;
         popupImage.SetActive(show);
+
+
+        AudioManager.Instance.PlayOneShot(
+            FMODEvents.instance.jumpscare,
+            transform.position
+        );
     }
 
 //     private void OnTriggerEnter2D(Collider2D other)

@@ -21,7 +21,7 @@ public class ChangeStateTrigger : MonoBehaviour
     {
         if (collider.CompareTag("Player"))
         {
-            Debug.Log("STATE CHANGED TO HUB");
+            //Debug.Log("STATE CHANGED TO HUB");
             StateMachineGame.Instance.ChangeState(ChangeStateTo);
         }
     }
@@ -30,7 +30,7 @@ public class ChangeStateTrigger : MonoBehaviour
     {
         if (collider.CompareTag("Player"))
         {
-            Debug.Log("STATE CHANGED TO MainArea");
+            //Debug.Log("STATE CHANGED TO MainArea");
             StateMachineGame.Instance.ChangeState(ChangeStateBackTo);
         }
     }
