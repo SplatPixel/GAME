@@ -17,6 +17,13 @@ public class JSDoor : Door
         popupImage.SetActive(false);
     }
 
+    void Update() {
+        if (isShowing && Input.GetKeyDown(KeyCode.E)) {
+            SetPopup(false);
+            StateMachineGame.Instance.RevertState();
+        }
+    }
+
     // Update is called once per frame
     // void Update()
     // {

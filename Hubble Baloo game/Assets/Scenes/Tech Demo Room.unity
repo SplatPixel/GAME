@@ -410,6 +410,91 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
+--- !u!1001 &226114778
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.78
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: words
+      value: There are many places to explore on this ship. Try this door.
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 4014391734367251554}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: textBox
+      value: 
+      objectReference: {fileID: 2144839727732712019}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: glowRange
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: journalPanel
+      value: 
+      objectReference: {fileID: 6786044861482758576}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: sprites.Array.data[0]
+      value: 
+      objectReference: {fileID: 1577634170, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: sprites.Array.data[1]
+      value: 
+      objectReference: {fileID: 1447539406, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+    - target: {fileID: 3713030473168389991, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_Name
+      value: Journal (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
 --- !u!1001 &239055769
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4847,6 +4932,262 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1001 &312479031
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: words
+      value: Yeah! The objects move! Cool, right?
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 4014391734367251554}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: textBox
+      value: 
+      objectReference: {fileID: 2144839727732712019}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: glowRange
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: journalPanel
+      value: 
+      objectReference: {fileID: 6786044861482758576}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: sprites.Array.data[0]
+      value: 
+      objectReference: {fileID: 1577634170, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: sprites.Array.data[1]
+      value: 
+      objectReference: {fileID: 1447539406, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+    - target: {fileID: 3713030473168389991, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_Name
+      value: Journal (7)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+--- !u!1001 &409832695
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: words
+      value: Interact with these larger holes, and use the mouse to begin filling
+        them with foam sealant.
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 4014391734367251554}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: textBox
+      value: 
+      objectReference: {fileID: 2144839727732712019}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: glowRange
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: journalPanel
+      value: 
+      objectReference: {fileID: 6786044861482758576}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: sprites.Array.data[0]
+      value: 
+      objectReference: {fileID: 1577634170, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: sprites.Array.data[1]
+      value: 
+      objectReference: {fileID: 1447539406, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+    - target: {fileID: 3713030473168389991, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_Name
+      value: Journal (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+--- !u!1001 &530665975
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.79
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: words
+      value: Try talking to Izzy. She's lovely.
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 4014391734367251554}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: textBox
+      value: 
+      objectReference: {fileID: 2144839727732712019}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: glowRange
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: journalPanel
+      value: 
+      objectReference: {fileID: 6786044861482758576}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: sprites.Array.data[0]
+      value: 
+      objectReference: {fileID: 1577634170, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: sprites.Array.data[1]
+      value: 
+      objectReference: {fileID: 1447539406, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+    - target: {fileID: 3713030473168389991, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_Name
+      value: Journal (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
 --- !u!1001 &558133795
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5072,11 +5413,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1684117702807019791, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.51
+      value: 9.8
       objectReference: {fileID: 0}
     - target: {fileID: 1684117702807019791, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.03
+      value: -2.1
       objectReference: {fileID: 0}
     - target: {fileID: 1684117702807019791, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -5686,6 +6027,92 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1001 &1078638865
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9.07
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: words
+      value: If you find yourself low on oxygen, these vents will slowly replenish
+        your oxygen.
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 4014391734367251554}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: textBox
+      value: 
+      objectReference: {fileID: 2144839727732712019}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: glowRange
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: journalPanel
+      value: 
+      objectReference: {fileID: 6786044861482758576}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: sprites.Array.data[0]
+      value: 
+      objectReference: {fileID: 1577634170, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: sprites.Array.data[1]
+      value: 
+      objectReference: {fileID: 1447539406, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+    - target: {fileID: 3713030473168389991, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_Name
+      value: Journal (8)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
 --- !u!1001 &1131536165
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7893,6 +8320,92 @@ TilemapCollider2D:
   m_MaximumTileChangeCount: 1000
   m_ExtrusionFactor: 0
   m_UseDelaunayMesh: 0
+--- !u!1001 &1465855411
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.26
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: words
+      value: Patching holes will allow for oaths to be less dangerous. You'll lose
+        no oxygen over the patched holes.
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 4014391734367251554}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: textBox
+      value: 
+      objectReference: {fileID: 2144839727732712019}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: glowRange
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: journalPanel
+      value: 
+      objectReference: {fileID: 6786044861482758576}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: sprites.Array.data[0]
+      value: 
+      objectReference: {fileID: 1577634170, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: sprites.Array.data[1]
+      value: 
+      objectReference: {fileID: 1447539406, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
+    - target: {fileID: 3713030473168389991, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: m_Name
+      value: Journal (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
 --- !u!1001 &1492064446
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8676,7 +9189,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
@@ -9698,8 +10211,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 15
+  m_fontSizeBase: 15
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -9734,7 +10247,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: -76.93007, y: -57.934998, z: -93.07594, w: -53.186214}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -11569,11 +12082,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.95
+      value: 0.77
       objectReference: {fileID: 0}
     - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.66
+      value: 9.65
       objectReference: {fileID: 0}
     - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -11606,6 +12119,10 @@ PrefabInstance:
     - target: {fileID: 262977671122912349, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
+      propertyPath: words
+      value: Hello! This is a journal. You'll find these tablets all around the ship.
       objectReference: {fileID: 0}
     - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
       propertyPath: player
@@ -11697,6 +12214,9 @@ SceneRoots:
   - {fileID: 569477913}
   - {fileID: 3559257159818711694}
   - {fileID: 9142460540209629911}
+  - {fileID: 530665975}
+  - {fileID: 226114778}
+  - {fileID: 409832695}
   - {fileID: 1159247574}
   - {fileID: 1499179245}
   - {fileID: 1685984407}
@@ -11709,3 +12229,6 @@ SceneRoots:
   - {fileID: 584608368}
   - {fileID: 1755158547}
   - {fileID: 1507925507}
+  - {fileID: 1465855411}
+  - {fileID: 312479031}
+  - {fileID: 1078638865}
