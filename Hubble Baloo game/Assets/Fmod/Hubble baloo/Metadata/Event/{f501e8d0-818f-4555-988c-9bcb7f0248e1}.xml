@@ -63,7 +63,11 @@
 			<destination>{2ca42417-df6c-4534-aa4e-daf058dcfc88}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{9fc83952-3dbf-42ac-9cfe-7f68fd11da25}" />
+	<object class="EventAutomatableProperties" id="{9fc83952-3dbf-42ac-9cfe-7f68fd11da25}">
+		<property name="dopplerScale">
+			<value>0</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{530e2e95-7d6c-41c3-a530-68b3bd790ecf}" />
 	<object class="GroupTrack" id="{2a0c59e6-d423-41e3-be3f-f698ae566ede}">
 		<relationship name="automationTracks">
