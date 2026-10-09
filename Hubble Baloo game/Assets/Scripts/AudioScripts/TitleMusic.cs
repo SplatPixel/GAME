@@ -7,7 +7,7 @@ public class TitleMusic : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        AudioManager.Instance.PlayMusic(FMODEvents.instance.Theme);
+        AudioManager.Instance.PlayMusic(FMODEvents.instance.Title);
     }
 
     //Play a sound when a title screen button is pressed

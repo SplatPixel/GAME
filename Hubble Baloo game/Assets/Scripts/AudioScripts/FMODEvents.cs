@@ -12,22 +12,41 @@ public class FMODEvents : MonoBehaviour
 
     [field: Header("Interaction")]
 
-    // Sound for opening/using a door
-    [field: SerializeField]
-    public EventReference door { get; private set; }
+    // journals
 
-    // Sound when player is near a key
     [field: SerializeField]
-    public EventReference keyNearby { get; private set; }
+    public EventReference journalClose { get; private set; } // bugged
 
-    // Sound for picking up the key
+    [field: SerializeField]
+    public EventReference journalOpen { get; private set; } // bugged
+
+    // keys
+
+    [field: SerializeField]
+    public EventReference keyNearby { get; private set; } // bugged
+
     [field: SerializeField]
     public EventReference keyPickup { get; private set; }
 
-    // Sound for clicking the title button
-    [field: SerializeField]
-    public EventReference titleButton { get; private set; }
+    // Yarn
 
+    [field: SerializeField]
+    public EventReference finalYarnObtain { get; private set; } // bugged
+
+    [field: SerializeField]
+    public EventReference yarnNearby { get; private set; } // bugged
+
+    [field: SerializeField]
+    public EventReference yarnObtain { get; private set; } // bugged
+
+    // UI
+
+    [field: SerializeField]
+    public EventReference titleButton { get; private set; } //bugged
+
+    // vent
+    [field: SerializeField]
+    public EventReference Vent { get; private set; }  //bugged
 
     // Sounds used for combat/player stuff
 
@@ -35,7 +54,7 @@ public class FMODEvents : MonoBehaviour
 
     // Sound for player movement
     [field: SerializeField]
-    public EventReference moving { get; private set; }
+    public EventReference moving { get; private set; }  //slightly bugged
 
     // Door sounds
     [field: SerializeField]
@@ -53,6 +72,13 @@ public class FMODEvents : MonoBehaviour
     [field: SerializeField]
     public EventReference keyDoorLocked { get; private set; }
 
+    // Foam
+    [field: SerializeField]
+    public EventReference foamRefill { get; private set; } // bugged
+
+    [field: SerializeField]
+    public EventReference foamUse { get; private set; }  // bugged
+
 
     // Music
 
@@ -60,8 +86,11 @@ public class FMODEvents : MonoBehaviour
 
     // Background music
     [field: SerializeField]
-    public EventReference Theme { get; private set; }
+    public EventReference Title { get; private set; } //bugged
 
+    // Scares
+    [field: SerializeField]
+    public EventReference jumpscare { get; private set; }  //bugged
 
     private void Awake()
     {
