@@ -105,8 +105,12 @@ public override void interactWith(GameObject interactor)
         if (inventory.search(keyNeeded) >= keyAmount)
         {
             isUnlocked = true;
-            doorOpen = true;
-
+            // doorOpen = true;
+            List<string> dialogue = new List<string>();
+            List<string> names = new List<string>();
+            dialogue.Add($"Used the {keyNeeded}.");
+            names.Add("");
+            DialogueHandler.Instance.DisplayDialogue(dialogue, names);
             // Key door successfully opens
             AudioManager.Instance.PlayOneShot(
                 FMODEvents.instance.keyDoorOpen,
@@ -115,6 +119,11 @@ public override void interactWith(GameObject interactor)
         }
         else
         {
+            List<string> dialogue = new List<string>();
+            List<string> names = new List<string>();
+            dialogue.Add($"It's locked. I need the {keyNeeded}");
+            names.Add("");
+            DialogueHandler.Instance.DisplayDialogue(dialogue, names);
             // Player tried key door without the needed key
             AudioManager.Instance.PlayOneShot(
                 FMODEvents.instance.keyDoorLocked,
@@ -126,6 +135,11 @@ public override void interactWith(GameObject interactor)
     // Locked door that does not use a key
     else
     {
+        List<string> dialogue = new List<string>();
+        List<string> names = new List<string>();
+        dialogue.Add("The lock is broken, I can't open it.");
+        names.Add("");
+        DialogueHandler.Instance.DisplayDialogue(dialogue, names);
         AudioManager.Instance.PlayOneShot(
             FMODEvents.instance.doorLocked,
             transform.position
