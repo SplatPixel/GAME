@@ -22,7 +22,7 @@ public class Item : Interactable
 
     public GameObject player;
 
-    public float glowRange = 3f;
+    public float glowRange = 1.5f;
 
     private EventInstance nearbySound;
 
