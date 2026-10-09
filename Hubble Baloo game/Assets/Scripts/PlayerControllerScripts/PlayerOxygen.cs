@@ -9,12 +9,16 @@ public class PlayerOxygen : MonoBehaviour
     public float oxygen =100, maxOxygen = 100;
     public BarUI oxygenBar;
     public float holeDamage = -15f;
+    public float monsterDamage = -50f;
 
     public float drainPerSecond = 1f;
 
     public bool timerOn = false;
     private float invincibilityTimer = 0f;
     public float maxTimer = 1f;
+    public bool timerOnMon = false;
+    private float invincibilityTimerMon = 0f;
+    public float maxTimerMon = 1f;
 
     //STATES THAT DONT DEPLETE OXYGEN:
     private List<GameState> noDeplete = new List<GameState>{
@@ -68,6 +72,14 @@ public class PlayerOxygen : MonoBehaviour
             invincibilityTimer = 0;
         }
 
+        if (timerOnMon) {
+            invincibilityTimerMon += Time.deltaTime;
+            if (invincibilityTimerMon >= maxTimerMon) {
+                changeOxygen(monsterDamage);
+                invincibilityTimerMon = 0;
+            }
+        }
+
         if (!noDeplete.Contains(StateMachineGame.Instance.ReturnCurrentState()) && Time.frameCount % 5000 == 0)
         {
             changeOxygen(MainAreaDamage);
@@ -83,12 +95,17 @@ public class PlayerOxygen : MonoBehaviour
             changeOxygen(holeDamage);
             timerOn = true;
         }
+        if (other.CompareTag("Monster")) {
+            changeOxygen(monsterDamage);
+            timerOnMon = true;
+        }
         
 
     }
 
     void OnTriggerExit2D(Collider2D other) {
         timerOn = false;
+        timerOnMon = false;
     }
 
     public void changeOxygen(float oxygenChange)
