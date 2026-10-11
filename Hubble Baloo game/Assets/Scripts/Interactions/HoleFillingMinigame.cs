@@ -56,6 +56,7 @@ public class HoleMinigame : MonoBehaviour
     // Open the minigame
     public void OpenHole(GameObject currentHole)
     {
+        PlayerStateMachine.Instance.ChangeState(PlayerState.Disabled);
         if (isOpen == false)
         {
             //creates new hole panel for this hole if there isnt one already
@@ -89,6 +90,7 @@ public class HoleMinigame : MonoBehaviour
     public void CloseHole()
     {
         isOpen = false;
+        PlayerStateMachine.Instance.ChangeState(PlayerState.Idle);
         if (holePanel != null)
         {
             if (holeManager.holeFilled == true)
