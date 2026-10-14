@@ -6,7 +6,8 @@ public enum PlayerState
     {
         Idle, 
         Walking, 
-        Running, 
+        Running,
+        Backwards,
         Disabled
     }
 public class PlayerStateMachine : MonoBehaviour
@@ -39,8 +40,10 @@ public class PlayerStateMachine : MonoBehaviour
     public PlayerState Current => current;
 
     // MOVEMENT STUFF
-    private bool MoveKeyHeld() => Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.S);
+    private bool ForwardKeyHeld() => Input.GetKey(KeyCode.W);
     private bool RunHeld() => Input.GetKey(KeyCode.W) && Input.GetKey(KeyCode.LeftShift);
+    private bool BackwardsKeyHeld() => Input.GetKey(KeyCode.S);
+
     void Start()
     {
         Instance = this;
@@ -58,19 +61,23 @@ public class PlayerStateMachine : MonoBehaviour
                 {
                     ChangeState(PlayerState.Running);
                 }
-                else if (MoveKeyHeld())
+                else if (ForwardKeyHeld())
                 {
                     ChangeState(PlayerState.Walking);
+                } else if (BackwardsKeyHeld()) {
+                    ChangeState(PlayerState.Backwards);
                 }
                 break;
 
             case PlayerState.Running:
-                if (!RunHeld())
+                if (!RunHeld() && ForwardKeyHeld())
                 {
                     ChangeState(PlayerState.Walking);
                 }
-                else if (!MoveKeyHeld())
+                else if (!ForwardKeyHeld() && BackwardsKeyHeld())
                 {
+                    ChangeState(PlayerState.Backwards);
+                } else if (!ForwardKeyHeld() && !BackwardsKeyHeld()) {
                     ChangeState(PlayerState.Idle);
                 }
                 break;
@@ -80,12 +87,22 @@ public class PlayerStateMachine : MonoBehaviour
                 {
                     ChangeState(PlayerState.Running);
                 }
-                else if (!MoveKeyHeld())
+                else if (!ForwardKeyHeld() && BackwardsKeyHeld())
                 {
+                    ChangeState(PlayerState.Backwards);
+                } else if (!ForwardKeyHeld() && !BackwardsKeyHeld()) {
                     ChangeState(PlayerState.Idle);
                 }
                 break;
-
+            case PlayerState.Backwards:
+                if (RunHeld()) {
+                    ChangeState(PlayerState.Running);
+                } else if (ForwardKeyHeld()) {
+                    ChangeState(PlayerState.Walking);
+                } else if (!BackwardsKeyHeld()) {
+                    ChangeState(PlayerState.Idle);
+                }
+                break;
             case PlayerState.Disabled:
                 break;
         }
