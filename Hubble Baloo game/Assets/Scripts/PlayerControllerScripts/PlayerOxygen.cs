@@ -8,7 +8,7 @@ public class PlayerOxygen : MonoBehaviour
     public GameOverScreen gameOverScreen;
     public float oxygen =100, maxOxygen = 100;
     public BarUI oxygenBar;
-    public float holeDamage = -15f;
+    public float holeDamage = -5f;
     public float monsterDamage = -50f;
 
     public float drainPerSecond = 1f;
@@ -62,25 +62,34 @@ public class PlayerOxygen : MonoBehaviour
             gameObject.SetActive(false);
         }
 
-        if (timerOn) {
-            invincibilityTimer += Time.deltaTime;
-            if (invincibilityTimer >= maxTimer) {
-                changeOxygen(holeDamage);
+        if (InMinigame())
+        {
+            invincibilityTimer = 0;
+            invincibilityTimerMon = 0;
+        }
+        else
+        {
+            if (timerOn) {
+                invincibilityTimer += Time.deltaTime;
+                if (invincibilityTimer >= maxTimer) {
+                    changeOxygen(holeDamage);
+                    invincibilityTimer = 0;
+                }
+            } else {
                 invincibilityTimer = 0;
             }
-        } else {
-            invincibilityTimer = 0;
-        }
 
-        if (timerOnMon) {
-            invincibilityTimerMon += Time.deltaTime;
-            if (invincibilityTimerMon >= maxTimerMon) {
-                changeOxygen(monsterDamage);
-                invincibilityTimerMon = 0;
+            if (timerOnMon) {
+                invincibilityTimerMon += Time.deltaTime;
+                if (invincibilityTimerMon >= maxTimerMon) {
+                    changeOxygen(monsterDamage);
+                    invincibilityTimerMon = 0;
+                }
             }
         }
+        
 
-        if (!noDeplete.Contains(StateMachineGame.Instance.ReturnCurrentState()) && Time.frameCount % 5000 == 0)
+        if (!noDeplete.Contains(StateMachineGame.Instance.ReturnCurrentState()) && Time.frameCount % 1000 == 0)
         {
             changeOxygen(MainAreaDamage);
         }
@@ -92,7 +101,10 @@ public class PlayerOxygen : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other) {
         if (other.CompareTag("Hole")) {
-            changeOxygen(holeDamage);
+            if (!InMinigame())
+            {
+                changeOxygen(holeDamage);
+            }
             timerOn = true;
         }
         if (other.CompareTag("Monster")) {
@@ -123,6 +135,11 @@ public class PlayerOxygen : MonoBehaviour
             changeOxygen(-drainPerSecond);
             
         }
+    }
+
+    bool InMinigame()
+    {
+        return PlayerStateMachine.Instance.Current == PlayerState.Disabled;
     }
 
 }
