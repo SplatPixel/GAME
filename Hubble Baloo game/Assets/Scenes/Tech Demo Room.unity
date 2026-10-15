@@ -20681,6 +20681,55 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1691348013634966619, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
   m_PrefabInstance: {fileID: 6806949648318365230}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &4014391734367251555 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7914771806078935421, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
+  m_PrefabInstance: {fileID: 6806949648318365230}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4014391734367251554}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52bc303759aff49df878805a27136b1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!212 &4014391734367251563 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 1394644677950750542, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
+  m_PrefabInstance: {fileID: 6806949648318365230}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4014391734367251564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4014391734367251554}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4cbb10eb5b80c34b848b71eb63e22ae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  AnimationCycle: []
+  Framerate: 12
+  sr: {fileID: 4014391734367251563}
+  idle:
+  - {fileID: 1927355613, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  - {fileID: 638264789, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  - {fileID: 1717333515, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  - {fileID: -879800251, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  running:
+  - {fileID: -1152053649, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  - {fileID: 871715143, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  - {fileID: -1317429295, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  - {fileID: -62095913, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  backwards:
+  - {fileID: -1754506102, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  - {fileID: 1709624569, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  - {fileID: 847247301, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  - {fileID: -1738787141, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  disabled:
+  - {fileID: 1927355613, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
+  player: {fileID: 4014391734367251555}
 --- !u!224 &4028402960153505640
 RectTransform:
   m_ObjectHideFlags: 0
@@ -21648,9 +21697,21 @@ PrefabInstance:
       propertyPath: foamBar
       value: 
       objectReference: {fileID: 2644037476023415769}
+    - target: {fileID: 1394644677950750542, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1927355613, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
     - target: {fileID: 1691348013634966619, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 5724972107816908034, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5724972107816908034, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5724972107816908034, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
       propertyPath: m_LocalPosition.x
@@ -21715,7 +21776,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1691348013634966619, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4014391734367251564}
   m_SourcePrefab: {fileID: 100100000, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
 --- !u!222 &6896817965246813070
 CanvasRenderer:
