@@ -44,6 +44,7 @@ public class wasd_movement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
         running = 0;
 
         // fmod parameters:
