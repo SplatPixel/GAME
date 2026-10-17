@@ -19025,15 +19025,15 @@ MonoBehaviour:
     Path: event:/Interaction/key nearby
   Event: 
   EventPlayTrigger: 1
-  EventStopTrigger: 2
+  EventStopTrigger: 12
   AllowFadeout: 1
   TriggerOnce: 0
   Preload: 0
   NonRigidbodyVelocity: 0
   Params: []
   OverrideAttenuation: 1
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 2.8
+  OverrideMinDistance: 1.0698729
+  OverrideMaxDistance: 7.5863028
 --- !u!1 &1685984404
 GameObject:
   m_ObjectHideFlags: 0
@@ -19097,21 +19097,21 @@ MonoBehaviour:
       Data2: 1168604327
       Data3: 1855371412
       Data4: -363418839
-    Path: event:/Yarn/final yarn obtain
+    Path: event:/Interaction/Yarn/final yarn obtain
   <yarnNearby>k__BackingField:
     Guid:
       Data1: -858886899
       Data2: 1301368659
       Data3: 252565673
       Data4: 143747137
-    Path: event:/Yarn/Yarn nearby
+    Path: event:/Interaction/Yarn/Yarn nearby
   <yarnObtain>k__BackingField:
     Guid:
       Data1: -1877814965
       Data2: 1237053618
       Data3: 759135141
       Data4: 1780443682
-    Path: event:/Yarn/Yarn obtain
+    Path: event:/Interaction/Yarn/Yarn obtain
   <titleButton>k__BackingField:
     Guid:
       Data1: -1746041837
@@ -19132,7 +19132,7 @@ MonoBehaviour:
       Data2: 1186973289
       Data3: 1213070526
       Data4: 1283723287
-    Path: event:/Combat/moving
+    Path: event:/Player/moving
   <doorOpen>k__BackingField:
     Guid:
       Data1: -146463047
@@ -19728,7 +19728,7 @@ MonoBehaviour:
   Params: []
   OverrideAttenuation: 1
   OverrideMinDistance: 1.28
-  OverrideMaxDistance: 19.42
+  OverrideMaxDistance: 12.423677
 --- !u!4 &2144319048 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1684117702807019791, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
