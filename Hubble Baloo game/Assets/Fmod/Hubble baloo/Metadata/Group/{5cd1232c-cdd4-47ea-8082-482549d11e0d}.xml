@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{5cd1232c-cdd4-47ea-8082-482549d11e0d}">
+		<property name="name">
+			<value>Scares</value>
+		</property>
+		<relationship name="masters">
+			<destination>{4486340c-b6db-4a16-a821-a449fa3caea2}</destination>
+		</relationship>
+		<relationship name="effectChain">
+			<destination>{fceb5a2a-4920-443c-ae67-504475bbd98f}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{503a3c17-fc10-4e8d-a015-828b14d602df}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{2ca42417-df6c-4534-aa4e-daf058dcfc88}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{fceb5a2a-4920-443c-ae67-504475bbd98f}">
+		<relationship name="effects">
+			<destination>{b8f62c5e-5ef7-4cf7-9dba-779637db7d51}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{503a3c17-fc10-4e8d-a015-828b14d602df}" />
+	<object class="MixerBusFader" id="{b8f62c5e-5ef7-4cf7-9dba-779637db7d51}" />
+</objects>
