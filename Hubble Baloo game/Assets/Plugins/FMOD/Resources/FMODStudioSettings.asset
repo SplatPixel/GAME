@@ -260,9 +260,9 @@ MonoBehaviour:
   MasterBanks:
   - Master
   Banks:
+  - Combat
   - Interaction
   - Music
-  - Player
   - Scares
   BanksToLoad: []
   LiveUpdatePort: 9264
