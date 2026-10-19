@@ -27,6 +27,7 @@ public class InteractableDialogue : Interactable
             if (string.IsNullOrWhiteSpace(lines[i])) continue;
 
             string[] rowData = lines[i].Split(',');
+            rowData[2] = rowData[2].Replace(";",",");
             nameList.Add(rowData[1]);
             dialogueList.Add(rowData[2]);
         }
