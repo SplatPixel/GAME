@@ -20,6 +20,7 @@ public class PlayerOxygen : MonoBehaviour
     private float invincibilityTimerMon = 0f;
     public float maxTimerMon = 1f;
 
+
     //STATES THAT DONT DEPLETE OXYGEN:
     private List<GameState> noDeplete = new List<GameState>{
         GameState.TitleScreen,
@@ -31,7 +32,6 @@ public class PlayerOxygen : MonoBehaviour
     
     private float MainAreaDamage = -1f;
 
-    private Coroutine drainEverySecond;
     // Start is called before the first frame update
     void Start()
     {
@@ -41,19 +41,6 @@ public class PlayerOxygen : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown("o"))
-        {
-            if (drainEverySecond == null)
-            {
-                drainEverySecond = StartCoroutine(DrainEverySecond());
-            }
-            else
-            {
-                StopCoroutine(drainEverySecond);
-                drainEverySecond = null;
-                Debug.Log("Stopped draining");
-            }
-        }
 
         if(oxygen <= 0)
         {
@@ -91,11 +78,19 @@ public class PlayerOxygen : MonoBehaviour
 
         if (!noDeplete.Contains(StateMachineGame.Instance.ReturnCurrentState()) && Time.frameCount % 1000 == 0)
         {
+            if (!oxygenBar.particlesPlaying())
+            {
+                oxygenBar.activateParticles();
+            }
             changeOxygen(MainAreaDamage);
         }
         else if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Hub)
         {
             changeOxygen(maxOxygen);
+            if (oxygenBar.particlesPlaying())
+            {
+                oxygenBar.deactivateParticles();
+            }
         }
     }
 
@@ -104,11 +99,13 @@ public class PlayerOxygen : MonoBehaviour
             if (!InMinigame())
             {
                 changeOxygen(holeDamage);
+                oxygenBar.damageParticles(holeDamage);
             }
             timerOn = true;
         }
         if (other.CompareTag("Monster")) {
             changeOxygen(monsterDamage);
+            oxygenBar.damageParticles(monsterDamage);
             timerOnMon = true;
         }
         
@@ -126,15 +123,6 @@ public class PlayerOxygen : MonoBehaviour
         oxygen = Mathf.Clamp(oxygen, 0, maxOxygen); //just incase it goes over
 
         oxygenBar.SetValue(oxygen);
-    }
-    IEnumerator DrainEverySecond()
-    {
-        while (oxygen > 0)
-        {
-            yield return new WaitForSeconds(1f); // Wait exactly 1 second
-            changeOxygen(-drainPerSecond);
-            
-        }
     }
 
     bool InMinigame()
