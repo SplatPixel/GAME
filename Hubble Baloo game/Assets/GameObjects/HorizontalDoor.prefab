@@ -75,7 +75,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 2
-  m_Sprite: {fileID: -727254011, guid: c946256a6447cfb458649971b67ddab9, type: 3}
+  m_Sprite: {fileID: -653145729, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -103,12 +103,12 @@ MonoBehaviour:
   keyAmount: 0
   openTimer: 5
   sprites:
-  - {fileID: -727254011, guid: c946256a6447cfb458649971b67ddab9, type: 3}
-  - {fileID: -1231094035, guid: c946256a6447cfb458649971b67ddab9, type: 3}
-  - {fileID: 84433412, guid: c946256a6447cfb458649971b67ddab9, type: 3}
-  - {fileID: 1645325050, guid: c946256a6447cfb458649971b67ddab9, type: 3}
-  - {fileID: 500340274, guid: c946256a6447cfb458649971b67ddab9, type: 3}
-  - {fileID: 1229094296, guid: c946256a6447cfb458649971b67ddab9, type: 3}
+  - {fileID: -653145729, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
+  - {fileID: -1209193754, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
+  - {fileID: 1899400176, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
+  - {fileID: 519786876, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
+  - {fileID: 690318690, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
+  - {fileID: 710529028, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
   spriteRenderer: {fileID: 3189318050935803226}
   frameRate: 12
   spriteWhereCollisionTurnsOff: 2
@@ -150,7 +150,7 @@ BoxCollider2D:
   m_Offset: {x: -0.116615176, y: -0.203125}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.171875, y: 0.703125}
+    pivot: {x: 0.171875, y: 0.765625}
     oldSize: {x: 1, y: 1}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
