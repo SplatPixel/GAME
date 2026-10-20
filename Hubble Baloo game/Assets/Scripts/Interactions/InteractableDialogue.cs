@@ -9,6 +9,8 @@ public class InteractableDialogue : Interactable
     private List<string> nameList = new List<string>();
     private List<string> dialogueList = new List<string>();
 
+    [SerializeField] private Sprite monsterImage;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -35,6 +37,11 @@ public class InteractableDialogue : Interactable
 
     public override void interactWith(GameObject interactor) {
         DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
+        // if (monsterImage != null && CutsceneDisplay.Instance != null)
+        // {
+        //     CutsceneDisplay.Instance.Show(cutsceneImage);
+        // }
+        
     }
 
     // Update is called once per frame
