@@ -8,6 +8,11 @@ public class InteractableDialogue : Interactable
     [SerializeField] private TextAsset csvFile;
     private List<string> nameList = new List<string>();
     private List<string> dialogueList = new List<string>();
+    [SerializeField] private TextAsset exhaustedDialogueCsv;
+    private List<string> eNameList = new List<string>();
+    private List<string> eDialogueList = new List<string>();
+    private bool dialogueExhausted = false;
+    
 
     [SerializeField] private Sprite monsterImage;
 
@@ -16,13 +21,16 @@ public class InteractableDialogue : Interactable
     {
         type = "Dialogue";
         if (csvFile != null) {
-            ReadCSV();
+            ReadCSV(csvFile, nameList, dialogueList);
         } else {
             Debug.Log("Please put a csv file in the dialogue");
         }
+        if (exhaustedDialogueCsv != null) {
+            ReadCSV(exhaustedDialogueCsv, eNameList, eDialogueList);
+        }
     }
 
-    void ReadCSV() {
+    void ReadCSV(TextAsset csvFile, List<string> nameList, List<string> dialogueList) {
         string[] lines = csvFile.text.Split(new string[] {"\r\n", "\n"}, StringSplitOptions.None);
 
         for (int i = 1; i < lines.Length; i++) {
@@ -41,6 +49,12 @@ public class InteractableDialogue : Interactable
         // {
         //     CutsceneDisplay.Instance.Show(cutsceneImage);
         // }
+        if (!dialogueExhausted) {
+            DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
+            dialogueExhausted = true;
+        } else {
+            DialogueHandler.Instance.DisplayDialogue(eDialogueList, eNameList);
+        }
         
     }
 
