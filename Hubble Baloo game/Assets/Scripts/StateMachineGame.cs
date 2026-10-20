@@ -58,7 +58,7 @@ public class StateMachineGame : MonoBehaviour
 
     public static StateMachineGame Instance {get; private set;}
 
-    private GameState currentState = GameState.MainArea;
+    [SerializeField] private GameState currentState = GameState.Hub;
     private Act currentAct = Act.Tutorial;
     private GameState previousState;
     public GameState CurrentState => currentState;
