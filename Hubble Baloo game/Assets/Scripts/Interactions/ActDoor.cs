@@ -25,9 +25,11 @@ public class ActDoor : Door
         {
             List<string> dialogue = new List<string>();
             List<string> names = new List<string>();
+            List<string> emotions = new List<string>();
             dialogue.Add("I can't open this right now"); // specialize dialogue to the different acts i.e act one the other locked doors should say "I should head to the mechanics bay"
             names.Add("");
-            DialogueHandler.Instance.DisplayDialogue(dialogue, names);
+            emotions.Add("");
+            DialogueHandler.Instance.DisplayDialogue(dialogue, names, emotions);
             AudioManager.Instance.PlayOneShot(
                 FMODEvents.instance.doorLocked,
                 transform.position
@@ -43,9 +45,10 @@ public class ActDoor : Door
             {
                 List<string> dialogue = new List<string>();
                 List<string> names = new List<string>();
+                List<string> emotions = new List<string>();
                 dialogue.Add("I can't open this right now"); // specialize dialogue to the different acts i.e act one the other locked doors should say "I should head to the mechanics bay"
                 names.Add("");
-                DialogueHandler.Instance.DisplayDialogue(dialogue, names);
+                DialogueHandler.Instance.DisplayDialogue(dialogue, names, emotions);
                 AudioManager.Instance.PlayOneShot(
                     FMODEvents.instance.doorLocked,
                     transform.position

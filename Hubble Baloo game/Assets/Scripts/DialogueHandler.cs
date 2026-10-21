@@ -12,7 +12,7 @@ public struct DialogueHead
 {
     public string name;
     public string emotion;
-    public Image head;
+    public Sprite head;
 }
 
 public class DialogueHandler : MonoBehaviour
@@ -23,11 +23,13 @@ public class DialogueHandler : MonoBehaviour
     [SerializeField] private TextMeshProUGUI dialogueComponent;
     private Queue<string> dialogueQueue = new Queue<string>();
     private Queue<string> namesQueue = new Queue<string>();
+    private Queue<string> emotionsQueue = new Queue<string>();
     private string currentLine;
     private bool dialogueRunning = false;
     private bool firstLine = true;
     [SerializeField] private float textSpeed = 0.06f;
     [SerializeField] private KeyCode interactKey = KeyCode.E;
+    [SerializeField] private Image dialogueImage;
 
     private void Awake() {
         if (Instance != null && Instance != this) {
@@ -35,6 +37,7 @@ public class DialogueHandler : MonoBehaviour
             return;
         }
         Instance = this;
+        dialogueImage.gameObject.SetActive(false);
     }
 
     void Update() {
@@ -55,12 +58,23 @@ public class DialogueHandler : MonoBehaviour
     }
 
     void NextLine() {
+        dialogueImage.gameObject.SetActive(false);
         if (dialogueQueue.Count > 0)
         {
             dialogueComponent.text = string.Empty;
             currentLine = dialogueQueue.Dequeue();
             StartCoroutine(TypeLine(currentLine));
-            nameComponent.text = namesQueue.Dequeue();
+            string currName = namesQueue.Dequeue();
+            nameComponent.text = currName;
+            string currEmotion = emotionsQueue.Dequeue();
+            for (int i = 0; i < dialogueHeads.Count; i++) {
+                if (dialogueHeads[i].name == currName && dialogueHeads[i].emotion == currEmotion) {
+                    dialogueImage.sprite = dialogueHeads[i].head;
+                    dialogueImage.gameObject.SetActive(true);
+                    break;
+                }
+            }
+
         }
         else
         {
@@ -68,6 +82,7 @@ public class DialogueHandler : MonoBehaviour
             dialogueComponent.text = "";
             dialogueRunning = false;
             firstLine = true;
+            dialogueImage.gameObject.SetActive(false);
             StateMachineGame.Instance.RevertState();
         }
 
@@ -85,16 +100,18 @@ public class DialogueHandler : MonoBehaviour
         }
     }
 
-    public void DisplayDialogue(List<string> dialogueList, List<string> nameList) {
+    public void DisplayDialogue(List<string> dialogueList, List<string> nameList, List<string> emotionList) {
         StateMachineGame.Instance.ChangeState(GameState.Dialogue);
         foreach (string text in dialogueList) {
             dialogueQueue.Enqueue(text);
         }
-        Debug.Log($"in handler: {dialogueQueue.Count}");
         foreach (string text in nameList) {
             namesQueue.Enqueue(text);
         }
-
+        foreach (string text in emotionList) {
+            emotionsQueue.Enqueue(text);
+        }
+        Debug.Log(dialogueQueue.Count);
         dialogueRunning = true;
     }
 
