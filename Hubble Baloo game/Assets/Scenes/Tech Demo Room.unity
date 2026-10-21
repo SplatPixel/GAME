@@ -47197,11 +47197,6 @@ Mesh:
     offset: 0
     size: 0
     path: 
---- !u!1 &835496702 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1467913428576947593, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
-  m_PrefabInstance: {fileID: 1843055108}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &837128270
 GameObject:
   m_ObjectHideFlags: 0
@@ -56667,7 +56662,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.42358398, y: 0.23828125}
+  m_AnchoredPosition: {x: -0.4234619, y: 0.23828125}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1144699143
@@ -87157,42 +87152,13 @@ PrefabInstance:
     m_RemovedComponents: [{fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}]
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: [{targetCorrespondingSourceObject: {fileID: 1467913428576947593, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}, insertIndex: -1, addedObject: {fileID: 1843055112}}]
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
 --- !u!4 &1843055109 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7585422024083407948, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
   m_PrefabInstance: {fileID: 1843055108}
   m_PrefabAsset: {fileID: 0}
---- !u!212 &1843055111 stripped
-SpriteRenderer:
-  m_CorrespondingSourceObject: {fileID: 3189318050935803226, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
-  m_PrefabInstance: {fileID: 1843055108}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1843055112
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 835496702}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cf4befdf6c699441aa292624ed65760a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  isUnlocked: 1
-  keyNeeded: 
-  keyAmount: 0
-  openTimer: 5
-  sprites: []
-  spriteRenderer: {fileID: 1843055111}
-  frameRate: 12
-  spriteWhereCollisionTurnsOff: 2
-  player: {fileID: 4014391734367251554}
-  playerTimerExtension: 3
-  keepOpenProx: 1
-  ActsToChange: 02000000
 --- !u!43 &1844490632
 Mesh:
   m_ObjectHideFlags: 0
