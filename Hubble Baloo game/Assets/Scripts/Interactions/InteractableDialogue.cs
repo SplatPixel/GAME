@@ -14,6 +14,8 @@ public class InteractableDialogue : Interactable
     private bool dialogueExhausted = false;
     
 
+    [SerializeField] private Sprite monsterImage;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -42,6 +44,11 @@ public class InteractableDialogue : Interactable
     }
 
     public override void interactWith(GameObject interactor) {
+        DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
+        // if (monsterImage != null && CutsceneDisplay.Instance != null)
+        // {
+        //     CutsceneDisplay.Instance.Show(cutsceneImage);
+        // }
         if (!dialogueExhausted) {
             DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
             dialogueExhausted = true;

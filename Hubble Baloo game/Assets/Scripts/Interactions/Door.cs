@@ -2,14 +2,16 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+
+
 public class Door : Interactable
 {
 
-    [SerializeField] private bool isUnlocked = true;
-    [SerializeField] private string keyNeeded = "";
-    [SerializeField] private int keyAmount = 0;
+    [SerializeField] protected bool isUnlocked = true;
+    [SerializeField] protected string keyNeeded = "";
+    [SerializeField] protected int keyAmount = 0;
 
-    private bool doorOpen = false;
+    protected bool doorOpen = false;
 
     [SerializeField] private float openTimer = 5f;
     private float currTimer = 0f;
@@ -29,7 +31,7 @@ public class Door : Interactable
     public float keepOpenProx = 1f;
 
     // Start is called before the first frame update
-    void Start()
+    protected virtual void Start()
     {
         type = "Door";
         boxCol = GetComponent<BoxCollider2D>();
@@ -37,8 +39,9 @@ public class Door : Interactable
     }
 
     // Update is called once per frame
-    void Update()
+    protected virtual void Update()
     {
+
         if (doorOpen) {
             currTimer += Time.deltaTime;
             if (currTimer >= openTimer - playerTimerExtension && Vector2.Distance(transform.position, player.transform.position) < keepOpenProx) {
@@ -48,10 +51,10 @@ public class Door : Interactable
             {
                 currTimer = 0f;
                 doorOpen = false;
-                    // Play door closing sound
-            AudioManager.Instance.PlayOneShot(
-            FMODEvents.instance.doorClose,
-            transform.position);
+            // Play door closing sound
+                AudioManager.Instance.PlayOneShot(
+                FMODEvents.instance.doorClose,
+                transform.position);
             }
             if (currSprite > spriteWhereCollisionTurnsOff) {
                 boxCol.enabled = false;
@@ -63,7 +66,7 @@ public class Door : Interactable
         }
     }
 
-    void FixedUpdate() {
+    protected virtual void FixedUpdate() {
         frameTimer += Time.fixedDeltaTime;
         if (frameTimer >= timePerFrame) {
             frameTimer = 0;
@@ -86,6 +89,29 @@ public override void interactWith(GameObject interactor)
     // Door is already unlocked
     if (isUnlocked)
     {
+        OpenDoor();
+    }
+    else if (keyNeeded != "" )
+    {
+        TryUseKey(interactor);
+    }
+    else {
+        List<string> dialogue = new List<string>();
+        List<string> names = new List<string>();
+        dialogue.Add("I can't open this right now"); // specialize dialogue to the different acts i.e act one the other locked doors should say "I should head to the mechanics bay"
+        names.Add("");
+        DialogueHandler.Instance.DisplayDialogue(dialogue, names);
+        AudioManager.Instance.PlayOneShot(
+            FMODEvents.instance.doorLocked,
+            transform.position
+        );
+    }
+}
+
+//SHARED FUNCTIONS FOR CHILDREN
+
+protected void OpenDoor()
+    {
         if (!doorOpen)
         {
             doorOpen = true;
@@ -98,11 +124,9 @@ public override void interactWith(GameObject interactor)
         }
     }
 
-    // Door is locked and needs a key
-    else if (keyNeeded != "" && interactor.TryGetComponent<Inventory>(out Inventory inventory))
+protected void TryUseKey(GameObject interactor)
     {
-        // Player has enough of the needed key
-        if (inventory.search(keyNeeded) >= keyAmount)
+        if (interactor.TryGetComponent<Inventory>(out Inventory inventory) && inventory.search(keyNeeded) >= keyAmount)
         {
             isUnlocked = true;
             // doorOpen = true;
@@ -132,18 +156,4 @@ public override void interactWith(GameObject interactor)
         }
     }
 
-    // Locked door that does not use a key
-    else
-    {
-        List<string> dialogue = new List<string>();
-        List<string> names = new List<string>();
-        dialogue.Add("The lock is broken, I can't open it.");
-        names.Add("");
-        DialogueHandler.Instance.DisplayDialogue(dialogue, names);
-        AudioManager.Instance.PlayOneShot(
-            FMODEvents.instance.doorLocked,
-            transform.position
-        );
-    }
-}
 }
