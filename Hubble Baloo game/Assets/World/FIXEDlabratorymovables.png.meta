@@ -1,0 +1,476 @@
+fileFormatVersion: 2
+guid: bf048ebe3e3bff74e88fe21b1fa967fc
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FIXEDlabratorymovables_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 131
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: 7.5, y: 15}
+        - {x: 3.5, y: 13}
+        - {x: 0.5, y: 11}
+        - {x: -2.5, y: 10}
+        - {x: -4.5, y: 8}
+        - {x: -5.5, y: 4}
+        - {x: -7.5, y: -1}
+        - {x: -9.499998, y: -3.5}
+        - {x: -11.5, y: -7}
+        - {x: -12.866459, y: -9.701874}
+        - {x: -12.5, y: -13}
+        - {x: -11.5, y: -15}
+        - {x: -9.5, y: -16}
+        - {x: -5.5, y: -15}
+        - {x: -4.5, y: -12}
+        - {x: -2.5, y: -8}
+        - {x: -0.5, y: -4}
+        - {x: 1.5, y: 1}
+        - {x: 4.5, y: 4}
+        - {x: 6.5, y: 10}
+        - {x: 9.5, y: 13}
+        - {x: 13.5, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c88ad5d9f649ae34f942a2ac39c3781f
+      internalID: -1481396805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIXEDlabratorymovables_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 149
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -4}
+        - {x: -3, y: -1}
+        - {x: -2, y: 0}
+        - {x: -1, y: 2}
+        - {x: 0, y: 3}
+        - {x: 1, y: 4}
+        - {x: 3, y: 4}
+        - {x: 3, y: 0}
+        - {x: 2, y: 0}
+        - {x: 2, y: -1}
+        - {x: 1, y: -1}
+        - {x: 1, y: -2}
+        - {x: 0, y: -2}
+        - {x: 0, y: -3}
+        - {x: -1, y: -4}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 408ff28ed86296c41b52b5da8f233d28
+      internalID: -971830340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIXEDlabratorymovables_2
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 137
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: 0, y: -2.5}
+        - {x: -1, y: -1.5}
+        - {x: -2, y: -0.5}
+        - {x: -3, y: 0.5}
+        - {x: -3, y: 1.5}
+        - {x: -2, y: 2.5}
+        - {x: 2, y: 2.5}
+        - {x: 2, y: 1.5}
+        - {x: 3, y: 1.5}
+        - {x: 3, y: -2.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0a5e2450bc827547966fd5d020d3e5e
+      internalID: -790804896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIXEDlabratorymovables_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 106
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -3.5, y: 8}
+        - {x: -3.5, y: 1}
+        - {x: -4.5, y: 0}
+        - {x: -5.5, y: -1}
+        - {x: -5.5, y: -5}
+        - {x: -2.5, y: -8}
+        - {x: 2.5, y: -8}
+        - {x: 5.5, y: -5}
+        - {x: 5.5, y: -1}
+        - {x: 3.5, y: 1}
+        - {x: 3.5, y: 8}
+      - - {x: -0.5, y: -1}
+        - {x: 0.5, y: -1}
+        - {x: 1.5, y: -4}
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7960a540d5c7004387af7e5a4898b24
+      internalID: 396427375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIXEDlabratorymovables_4
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 118
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: 9.5, y: -4.5}
+        - {x: 4.5, y: -4.5}
+        - {x: 0.5, y: -4.5}
+        - {x: 0.5, y: -5.5}
+        - {x: -3.5, y: -5.5}
+        - {x: -3.5, y: -6.5}
+        - {x: -9.5, y: -6.5}
+        - {x: -9.5, y: -4.5}
+        - {x: -7.5, y: -2.5}
+        - {x: -3.5, y: 1.5}
+        - {x: -0.5, y: 4.5}
+        - {x: 0.5, y: 5.5}
+        - {x: 3.5, y: 6.5}
+        - {x: 9.5, y: -2.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e2a9bdeedc240943b548265795328a1
+      internalID: -2042165861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIXEDlabratorymovables_5
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 77
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -4, y: 15}
+        - {x: -14, y: 12}
+        - {x: -16, y: 9}
+        - {x: -13, y: -4}
+        - {x: -7, y: -18}
+        - {x: 3, y: -15}
+        - {x: 9, y: -13}
+        - {x: 16, y: -9}
+        - {x: 11, y: 9}
+        - {x: 8, y: 18}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8837ac215dc6b3e4d8d3ece2cae237f4
+      internalID: 940062632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIXEDlabratorymovables_6
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 82
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: 4, y: 7}
+        - {x: 4, y: 6}
+        - {x: -4, y: 6}
+        - {x: -4, y: 7}
+        - {x: -6, y: 7}
+        - {x: -8, y: 5}
+        - {x: -12, y: 0}
+        - {x: -12, y: -4}
+        - {x: -11, y: -5}
+        - {x: -9, y: -7}
+        - {x: -4, y: -7}
+        - {x: -2, y: -6}
+        - {x: -1, y: -5}
+        - {x: 1, y: -5}
+        - {x: 2, y: -6}
+        - {x: 4, y: -7}
+        - {x: 9, y: -7}
+        - {x: 11, y: -5}
+        - {x: 12, y: -4}
+        - {x: 12, y: 0}
+        - {x: 10, y: 2}
+        - {x: 9, y: 4}
+        - {x: 7, y: 6}
+        - {x: 6, y: 7}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b8b20cbb0e7f3b48bf9b77403161539
+      internalID: 2107425320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIXEDlabratorymovables_7
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 2
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -24, y: 21}
+        - {x: -24, y: -17}
+        - {x: -21, y: -17}
+        - {x: -19, y: -14}
+        - {x: -3, y: -20}
+        - {x: 1, y: -23}
+        - {x: 1, y: -27}
+        - {x: 5, y: -28}
+        - {x: 9, y: -22}
+        - {x: 18, y: -18}
+        - {x: 24, y: -18}
+        - {x: 23, y: 15}
+        - {x: -6, y: 28}
+      - - {x: 15, y: -8}
+        - {x: 8, y: -5}
+        - {x: 8, y: 1}
+        - {x: 13, y: 4}
+        - {x: 21, y: 8}
+        - {x: 21, y: -10}
+        - {x: 17, y: -9}
+      - - {x: -21, y: 11}
+        - {x: -9, y: 7}
+        - {x: -9, y: -1}
+        - {x: -21, y: -6}
+      - - {x: -5, y: 5}
+        - {x: -5, y: -1}
+        - {x: 1, y: -3}
+        - {x: 4, y: -4}
+        - {x: 4, y: 1}
+      tessellationDetail: 0
+      bones: []
+      spriteID: e927497787424274da6c95088c218a3f
+      internalID: -643441657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FIXEDlabratorymovables_8
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 24
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -2, y: 17}
+        - {x: -4, y: 16}
+        - {x: -16, y: -7}
+        - {x: -15, y: -10}
+        - {x: -4, y: -16}
+        - {x: 3, y: -17}
+        - {x: 8, y: -8}
+        - {x: 13, y: 1}
+        - {x: 16, y: 6}
+        - {x: 16, y: 10}
+        - {x: 13, y: 12}
+        - {x: 8, y: 14}
+        - {x: 4, y: 17}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c79d435bf136be34487cbfe79d16ad08
+      internalID: 455214542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      FIXEDlabratorymovables_0: -1481396805
+      FIXEDlabratorymovables_1: -971830340
+      FIXEDlabratorymovables_2: -790804896
+      FIXEDlabratorymovables_3: 396427375
+      FIXEDlabratorymovables_4: -2042165861
+      FIXEDlabratorymovables_5: 940062632
+      FIXEDlabratorymovables_6: 2107425320
+      FIXEDlabratorymovables_7: -643441657
+      FIXEDlabratorymovables_8: 455214542
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
