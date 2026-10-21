@@ -56,7 +56,7 @@
 			<destination>{344326b2-8784-4730-ace5-ac781043a272}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{2ca42417-df6c-4534-aa4e-daf058dcfc88}</destination>
+			<destination>{188774c9-ebdd-4c51-85d0-d51ba8b5fe00}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{35ae6bef-f4bd-47db-9e2e-48cdbf40a6d1}" />
@@ -72,6 +72,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{3c371081-9943-405c-bdf6-60a4b0dbdc2a}">
+		<property name="volume">
+			<value>4</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{f1c32af6-8950-4b71-90c9-eda66d7b6844}</destination>
 		</relationship>

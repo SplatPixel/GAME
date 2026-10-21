@@ -31,6 +31,8 @@ public class PlayerOxygen : MonoBehaviour
         GameState.MonsterDialogue};
     
     private float MainAreaDamage = -1f;
+    public SpriteBlink spriteBlink;
+    private float replenishPerSec = 2f;
 
     // Start is called before the first frame update
     void Start()
@@ -59,7 +61,7 @@ public class PlayerOxygen : MonoBehaviour
             if (timerOn) {
                 invincibilityTimer += Time.deltaTime;
                 if (invincibilityTimer >= maxTimer) {
-                    changeOxygen(holeDamage);
+                    changeOxygen(holeDamage, true);
                     invincibilityTimer = 0;
                 }
             } else {
@@ -69,7 +71,7 @@ public class PlayerOxygen : MonoBehaviour
             if (timerOnMon) {
                 invincibilityTimerMon += Time.deltaTime;
                 if (invincibilityTimerMon >= maxTimerMon) {
-                    changeOxygen(monsterDamage);
+                    changeOxygen(monsterDamage, true);
                     invincibilityTimerMon = 0;
                 }
             }
@@ -84,13 +86,14 @@ public class PlayerOxygen : MonoBehaviour
             }
             changeOxygen(MainAreaDamage);
         }
-        else if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Hub)
+        else if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Hub && Time.frameCount % 50 == 0)
         {
             changeOxygen(maxOxygen);
             if (oxygenBar.particlesPlaying())
             {
                 oxygenBar.deactivateParticles();
             }
+            changeOxygen(replenishPerSec);
         }
     }
 
@@ -100,12 +103,14 @@ public class PlayerOxygen : MonoBehaviour
             {
                 changeOxygen(holeDamage);
                 oxygenBar.damageParticles(holeDamage);
+                changeOxygen(holeDamage, true);
             }
             timerOn = true;
         }
         if (other.CompareTag("Monster")) {
             changeOxygen(monsterDamage);
             oxygenBar.damageParticles(monsterDamage);
+            changeOxygen(monsterDamage, true);
             timerOnMon = true;
         }
         
@@ -117,12 +122,17 @@ public class PlayerOxygen : MonoBehaviour
         timerOnMon = false;
     }
 
-    public void changeOxygen(float oxygenChange)
+    public void changeOxygen(float oxygenChange, bool showHurt = false)
     {
         oxygen += oxygenChange;
         oxygen = Mathf.Clamp(oxygen, 0, maxOxygen); //just incase it goes over
 
         oxygenBar.SetValue(oxygen);
+
+        if (showHurt && spriteBlink != null)
+        {
+            spriteBlink.Blink();
+        }
     }
 
     bool InMinigame()

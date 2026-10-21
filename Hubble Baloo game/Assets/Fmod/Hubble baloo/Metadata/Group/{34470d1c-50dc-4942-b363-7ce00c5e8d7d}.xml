@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{34470d1c-50dc-4942-b363-7ce00c5e8d7d}">
+		<property name="name">
+			<value>Music</value>
+		</property>
+		<relationship name="automators">
+			<destination>{70b1b34f-3739-440f-9aea-9670a8540c92}</destination>
+		</relationship>
+		<relationship name="masters">
+			<destination>{fd38c2c3-31f9-4087-8cd9-80b087305f88}</destination>
+		</relationship>
+		<relationship name="effectChain">
+			<destination>{5e472e2f-f697-4bae-b3a2-ec9b328d709c}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{37d8ebc0-4933-4b58-a552-910e9800cac1}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{2ca42417-df6c-4534-aa4e-daf058dcfc88}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{70b1b34f-3739-440f-9aea-9670a8540c92}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>volume</value>
+		</property>
+	</object>
+	<object class="MixerBusEffectChain" id="{5e472e2f-f697-4bae-b3a2-ec9b328d709c}">
+		<relationship name="effects">
+			<destination>{77c0fbcb-c794-4123-b87c-c067c1f0ac9b}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{37d8ebc0-4933-4b58-a552-910e9800cac1}" />
+	<object class="MixerBusFader" id="{77c0fbcb-c794-4123-b87c-c067c1f0ac9b}" />
+</objects>

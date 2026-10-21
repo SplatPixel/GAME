@@ -17,21 +17,21 @@ public class ChangeStateTrigger : MonoBehaviour
         
     }
 
-    private void OnTriggerEnter2D(Collider2D collider)
-    {
-        if (collider.CompareTag("Player"))
-        {
-            //Debug.Log("STATE CHANGED TO HUB");
-            StateMachineGame.Instance.ChangeState(ChangeStateTo);
-        }
-    }
+    // private void OnTriggerEnter2D(Collider2D collider)
+    // {
+    //     if (collider.CompareTag("Player"))
+    //     {
+    //         //Debug.Log("STATE CHANGED TO HUB");
+    //         StateMachineGame.Instance.ChangeState(ChangeStateTo);
+    //     }
+    // }
 
     private void OnTriggerExit2D(Collider2D collider)
     {
         if (collider.CompareTag("Player"))
         {
             //Debug.Log("STATE CHANGED TO MainArea");
-            StateMachineGame.Instance.ChangeState(ChangeStateBackTo);
+            StateMachineGame.Instance.ChangeState(ChangeStateTo);
         }
     }
 }
