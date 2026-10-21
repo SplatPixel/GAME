@@ -108,9 +108,7 @@ public class HolePanelManager : MonoBehaviour
         Debug.Log(foamBarUI);
         GameObject playerObject = GameObject.FindWithTag("Player");
         playerFoam = playerObject.GetComponent<PlayerFoam>();
-        childTransform = transform.GetChild(0);
-        holeChild = childTransform.gameObject;
-        holeImage = holeChild.GetComponent<RawImage>();
+        holeImage = transform.GetChild(0).GetComponent<RawImage>();
 
         if (playerObject != null)
         {
