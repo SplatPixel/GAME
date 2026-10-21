@@ -13,7 +13,7 @@ public class BarUI : MonoBehaviour
     public float particleSpeed = -0.1f; //negative makes it appear in front of bar
     public float particleSize = 0.25f;
 
-    public float particleLifetime = 5f;
+    public float particleLifetime = 0.5f;
     
     private float Value = 100, MaxValue = 100;
     
@@ -63,9 +63,19 @@ public class BarUI : MonoBehaviour
         return particles.isPlaying;
     }
 
+    public void clearParticles()
+    {
+        particles.Clear();
+    }
+
+    public void emitParticles(int amount)
+    {
+        particles.Emit(amount);
+    }
+
     public void damageParticles(float amount)
     {
-        var main = particles.main;;
+        var main = particles.main;
         main.startSize = particleSize + 0.01f*(-amount);
 
         //parameters for a burst of particles
@@ -76,9 +86,10 @@ public class BarUI : MonoBehaviour
         main.startSpeed = speedBoost;
 
         emitParams.startSize = particleSize + (0.03f * -amount);
+        emitParams.velocity = new Vector3(0.6f, 0.30f, 0f);
 
-        main.startLifetime = 0.8f;
-        particles.Emit(emitParams, 30);
+        main.startLifetime = 0.7f;
+        particles.Emit(emitParams, 5);
         main.startSpeed = particleSpeed;
 
 

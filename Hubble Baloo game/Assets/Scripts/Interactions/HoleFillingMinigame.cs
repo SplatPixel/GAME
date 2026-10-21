@@ -14,6 +14,8 @@ public class HoleMinigame : MonoBehaviour
     private Dictionary<GameObject, GameObject> holes = new();
     public Transform canvasTransform;
 
+    public CursorParticles cursorParticles;
+
     private GameObject hole;
 
     // Debug flag
@@ -80,7 +82,7 @@ public class HoleMinigame : MonoBehaviour
             //only activates if we didnt fill it already and that another panel isnt open
             if (holeManager.holeFilled == false)
             {
-
+                cursorParticles.activate();
                 isOpen = true;
                 holePanel.SetActive(true);
             }
@@ -101,6 +103,7 @@ public class HoleMinigame : MonoBehaviour
                 Debug.Log("Worked");
             }
             holePanel.SetActive(false);
+            cursorParticles.deactivate();
         }
         debugFlag = false;
         
