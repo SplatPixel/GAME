@@ -1,87 +1,152 @@
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-
 public class HoleMinigame : MonoBehaviour
 {
-
+    // Default prefab used to display the hole minigame.
     public GameObject holePanelPrefab;
-    private GameObject holePanel;
-    private HolePanelManager holeManager;
-    private HoleInteractable holeInteractable;
-    private Dictionary<GameObject, GameObject> holes = new();
-    public Transform canvasTransform;
 
+    // Optional alternative panel prefabs.
+    // If this array contains prefabs, one is chosen randomly.
+    // Otherwise, holePanelPrefab is used.
+    public GameObject[] holePanelVariants;
+
+    // NEW: The separate UI gun used during the minigame.
+    // Assign MinigameGun from the Canvas in the Inspector.
+    [Header("Minigame Gun")]
+    public GameObject minigameGun;
+
+    // The currently active hole's UI panel.
+    private GameObject holePanel;
+
+    // Controls the hole pixels, foam filling, and completion.
+    private HolePanelManager holeManager;
+
+    // Reference to the world object that the player interacted with.
+    private HoleInteractable holeInteractable;
+
+    // Stores a UI panel for each hole in the world.
+    // This preserves unfinished foam progress.
+    private Dictionary<GameObject, GameObject> holes = new();
+
+    // Parent Canvas transform where panels are created.
+    public Transform canvasTransform;
     public CursorParticles cursorParticles;
 
     private GameObject hole;
 
-    // Debug flag
+    // Optional debugging flag.
     public bool debugFlag = false;
 
-    // 0 = outside the hole
-    // 1 = empty part of the hole
-    // 2 = foam
+    // Tracks whether the minigame is open.
     private bool isOpen = false;
 
-    
+    // NEW: Hide the gun when the game begins.
     void Start()
     {
-
-        holePanel.SetActive(false);
-
+        if (minigameGun != null)
+        {
+            minigameGun.SetActive(false);
         }
+    }
 
     void Update()
     {
-        // Do nothing if the minigame is closed
-        if (isOpen == false)
-        {
+        // Do nothing if the minigame is closed.
+        if (!isOpen)
             return;
-        }
 
-        // Press Escape to close the minigame
+        // Press Escape to close the minigame.
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             CloseHole();
+            return;
         }
 
-        if (holeManager.holeFilled == true)
+        // Automatically close when the hole is filled.
+        if (holeManager != null && holeManager.holeFilled)
         {
             CloseHole();
             return;
         }
     }
 
-    // Open the minigame
+    // Called when the player interacts with a hole.
     public void OpenHole(GameObject currentHole)
     {
+
         PlayerStateMachine.Instance.ChangeState(PlayerState.Disabled);
         
-        if (isOpen == false)
+        if (isOpen == false && !holes.ContainsKey(currentHole))
         {
-            //creates new hole panel for this hole if there isnt one already
-            if (!holes.ContainsKey(currentHole))
+            // Use the default panel prefab.
+            GameObject chosenPrefab = holePanelPrefab;
+
+            // Optionally select a random prefab variant.
+            if (holePanelVariants != null &&
+                holePanelVariants.Length > 0)
             {
-                GameObject tempHolePanel = Instantiate(holePanelPrefab, canvasTransform);
+                int index = Random.Range(
+                    0,
+                    holePanelVariants.Length
+                );
 
-                RectTransform rect = tempHolePanel.GetComponent<RectTransform>();
-
-                holes.Add(currentHole, tempHolePanel);
-
+                chosenPrefab = holePanelVariants[index];
             }
 
-            //sets holePanel to be the one of whatever hole was opened
-            holePanel = holes[currentHole];
-            hole = currentHole;
-            holeManager = holePanel.GetComponent<HolePanelManager>();
+            // Instantiate the panel under the Canvas.
+            GameObject tempHolePanel = Instantiate(
+                chosenPrefab,
+                canvasTransform
+            );
 
+            // Hide the panel until the minigame opens.
+            tempHolePanel.SetActive(false);
 
-            //only activates if we didnt fill it already and that another panel isnt open
-            if (holeManager.holeFilled == false)
+            // Store it for future interactions with this hole.
+            holes.Add(currentHole, tempHolePanel);
+        }
+
+        // Retrieve this hole's saved panel.
+        holePanel = holes[currentHole];
+
+        // Remember which world hole is being repaired.
+        hole = currentHole;
+
+        // Get the manager responsible for the hole grid.
+        holeManager = holePanel.GetComponent<HolePanelManager>();
+
+        // Make sure the manager exists.
+        if (holeManager == null)
+        {
+            Debug.LogError("HolePanelManager missing!");
+            return;
+        }
+
+        // Only open holes that haven't been repaired.
+        if (!holeManager.holeFilled)
+        {
+            isOpen = true;
+
+            // Disable regular player movement.
+            PlayerStateMachine.Instance.ChangeState(
+                PlayerState.Disabled
+            );
+
+            // Activate the minigame UI.
+            holePanel.SetActive(true);
+
+            // NEW: Show the gun when the minigame opens.
+            if (minigameGun != null)
             {
+                minigameGun.SetActive(true);
+
+                // Ensure the gun renders in front of
+                // the dynamically created hole panel.
+                minigameGun.transform.SetAsLastSibling();
                 cursorParticles.activate();
                 isOpen = true;
                 holePanel.SetActive(true);
@@ -89,24 +154,45 @@ public class HoleMinigame : MonoBehaviour
         }
     }
 
-    // Close the minigame
+    // Closes the minigame.
     public void CloseHole()
     {
+        // Ignore calls if the minigame is already closed.
+        if (!isOpen)
+            return;
+
         isOpen = false;
-        PlayerStateMachine.Instance.ChangeState(PlayerState.Idle);
+
+        // NEW: Hide the gun when the minigame closes.
+        if (minigameGun != null)
+        {
+            minigameGun.SetActive(false);
+        }
+
+        // Restore normal player controls.
+        PlayerStateMachine.Instance.ChangeState(
+            PlayerState.Idle
+        );
+
         if (holePanel != null)
         {
-            if (holeManager.holeFilled == true)
+            // If the hole is completely filled,
+            // update the corresponding world object.
+            if (holeManager != null && holeManager.holeFilled)
             {
-                holeInteractable = hole.GetComponent<HoleInteractable>();
-                holeInteractable.onFill();
-                Debug.Log("Worked");
+                holeInteractable =
+                    hole.GetComponent<HoleInteractable>();
+
+                if (holeInteractable != null)
+                    holeInteractable.onFill();
             }
+
+            // Hide the panel without destroying it.
             holePanel.SetActive(false);
             cursorParticles.deactivate();
         }
-        debugFlag = false;
-        
-    }
 
+        // Reset debugging flag.
+        debugFlag = false;
+    }
 }

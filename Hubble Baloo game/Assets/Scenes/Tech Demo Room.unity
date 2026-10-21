@@ -198,8 +198,8 @@ MonoBehaviour:
   - {x: 2, y: -1.3125, z: 0}
   - {x: 6, y: -1.3125, z: 0}
   m_ShapePathHash: -15441385
-  m_Mesh: {fileID: 942361593}
-  m_InstanceId: 588430
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 4, y: 1.84375, z: 0}
     m_Extent: {x: 2, y: 3.15625, z: 0}
@@ -261,8 +261,8 @@ MonoBehaviour:
   - {x: 6.2812366, y: 2.8749585, z: 0}
   - {x: 6.2656083, y: 2.8281226, z: 0}
   m_ShapePathHash: 1061571106
-  m_Mesh: {fileID: 862144188}
-  m_InstanceId: 588436
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 6.2188206, y: 2.843761, z: 0}
     m_Extent: {x: 0.06241584, y: 0.031239033, z: 0}
@@ -324,8 +324,8 @@ MonoBehaviour:
   - {x: 15.281236, y: -2.1250417, z: 0}
   - {x: 15.26561, y: -2.1718774, z: 0}
   m_ShapePathHash: 366572546
-  m_Mesh: {fileID: 1010164047}
-  m_InstanceId: 588446
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 15.218821, y: -2.156239, z: 0}
     m_Extent: {x: 0.062415123, y: 0.031239033, z: 0}
@@ -435,8 +435,8 @@ MonoBehaviour:
   - {x: 12.416699, y: -1.7829428, z: 0}
   - {x: 12.446453, y: -1.743328, z: 0}
   m_ShapePathHash: 1264346774
-  m_Mesh: {fileID: 1177981271}
-  m_InstanceId: 588462
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 12.458307, y: -1.7700591, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731193, z: 0}
@@ -667,8 +667,8 @@ MonoBehaviour:
   - {x: -1.8125079, y: 1.1875, z: 0}
   - {x: -1.8437576, y: 1.1874924, z: 0}
   m_ShapePathHash: -1376311967
-  m_Mesh: {fileID: 316741034}
-  m_InstanceId: 588474
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -1.8281636, y: 1.2005365, z: 0}
     m_Extent: {x: 0.06244719, y: 0.04946357, z: 0}
@@ -753,8 +753,8 @@ MonoBehaviour:
   - {x: 22.09376, y: 2.0156174, z: 0}
   - {x: 22.109386, y: 2, z: 0}
   m_ShapePathHash: 736512636
-  m_Mesh: {fileID: 2052469217}
-  m_InstanceId: 588480
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.046875, y: 2.5, z: 0}
     m_Extent: {x: 0.953125, y: 0.5, z: 0}
@@ -814,8 +814,8 @@ MonoBehaviour:
   - {x: 23.4167, y: 6.217057, z: 0}
   - {x: 23.446453, y: 6.256672, z: 0}
   m_ShapePathHash: 834345388
-  m_Mesh: {fileID: 680114527}
-  m_InstanceId: 588486
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.45831, y: 6.2299404, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731253, z: 0}
@@ -1046,8 +1046,8 @@ MonoBehaviour:
   - {x: 0.609375, y: -0.6718858, z: 0}
   - {x: 0.6093708, y: -0.7031313, z: 0}
   m_ShapePathHash: -86855748
-  m_Mesh: {fileID: 406573142}
-  m_InstanceId: 588502
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 0.53906953, y: -0.67483294, z: 0}
     m_Extent: {x: 0.07030545, y: 0.07515514, z: 0}
@@ -1216,6 +1216,66 @@ Mesh:
     offset: 0
     size: 0
     path: 
+--- !u!1 &39428220
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 39428221}
+  - component: {fileID: 39428222}
+  m_Layer: 5
+  m_Name: OxygenUIEffects
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &39428221
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 39428220}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8780190130865380929}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &39428222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 39428220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 246831d220f3b7342942433cb4661adf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  oxygenBar: {fileID: 8780190130865380929}
+  particleSprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  particleCount: 6
+  particleLifetime: 1.2
+  particleSpeed: 22
+  particleSize: 4
+  particleColor: {r: 0.39, g: 0.78, b: 1, a: 0.5}
+  sizeVariation: 2
+  speedVariation: 8
+  horizontalDrift: 10
+  glowSizeMultiplier: 3
+  glowOpacity: 0.15
 --- !u!1 &75456927
 GameObject:
   m_ObjectHideFlags: 0
@@ -2767,8 +2827,8 @@ MonoBehaviour:
   - {x: -7.3125544, y: 6.4842114, z: 0}
   - {x: -7.328125, y: 6.437501, z: 0}
   m_ShapePathHash: 61978890
-  m_Mesh: {fileID: 1674853975}
-  m_InstanceId: 588552
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -7.4843545, y: 6.4374943, z: 0}
     m_Extent: {x: 0.17180014, y: 0.12494326, z: 0}
@@ -8232,14 +8292,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
+    m_RemovedComponents: [{fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}]
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1467913428576947593, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 579811053}
+    m_AddedComponents: [{targetCorrespondingSourceObject: {fileID: 1467913428576947593, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}, insertIndex: -1, addedObject: {fileID: 579811053}}]
   m_SourcePrefab: {fileID: 100100000, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
 --- !u!4 &205560306 stripped
 Transform:
@@ -8803,8 +8859,8 @@ MonoBehaviour:
   - {x: -6.812508, y: 6.1875, z: 0}
   - {x: -6.8437586, y: 6.1874924, z: 0}
   m_ShapePathHash: -504792988
-  m_Mesh: {fileID: 440184818}
-  m_InstanceId: 588596
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -6.828163, y: 6.2005367, z: 0}
     m_Extent: {x: 0.06244731, y: 0.04946351, z: 0}
@@ -8868,8 +8924,8 @@ MonoBehaviour:
   - {x: 1.0624894, y: 4.3906035, z: 0}
   - {x: 1, y: 4.265619, z: 0}
   m_ShapePathHash: -207119076
-  m_Mesh: {fileID: 796933171}
-  m_InstanceId: 588606
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.0078132, y: 4.3047104, z: 0}
     m_Extent: {x: 0.054676145, y: 0.13274813, z: 0}
@@ -8934,8 +8990,8 @@ MonoBehaviour:
   - {x: 21.828117, y: 0.64061743, z: 0}
   - {x: 21.78125, y: 0.5937494, z: 0}
   m_ShapePathHash: -771478312
-  m_Mesh: {fileID: 915952639}
-  m_InstanceId: 588612
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 21.85939, y: 0.62045956, z: 0}
     m_Extent: {x: 0.1406107, y: 0.082612455, z: 0}
@@ -9284,8 +9340,8 @@ MonoBehaviour:
   - {x: -7.812508, y: -0.8125, z: 0}
   - {x: -7.8437586, y: -0.8125076, z: 0}
   m_ShapePathHash: -1154502279
-  m_Mesh: {fileID: 330615671}
-  m_InstanceId: 588646
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -7.828163, y: -0.7994636, z: 0}
     m_Extent: {x: 0.06244731, y: 0.0494636, z: 0}
@@ -19913,8 +19969,8 @@ MonoBehaviour:
   - {x: -15.645104, y: 4.7454267, z: 0}
   - {x: -15.656267, y: 4.6562457, z: 0}
   m_ShapePathHash: 1213693514
-  m_Mesh: {fileID: 934132999}
-  m_InstanceId: 588680
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -15.713131, y: 4.6930275, z: 0}
     m_Extent: {x: 0.06802702, y: 0.05239916, z: 0}
@@ -20141,8 +20197,8 @@ MonoBehaviour:
   - {x: 23.281235, y: 6.8749585, z: 0}
   - {x: 23.26561, y: 6.8281226, z: 0}
   m_ShapePathHash: -391303500
-  m_Mesh: {fileID: 384516335}
-  m_InstanceId: 588688
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.218819, y: 6.8437614, z: 0}
     m_Extent: {x: 0.062415123, y: 0.031238794, z: 0}
@@ -20367,8 +20423,8 @@ MonoBehaviour:
   - {x: 8.812672, y: 4.4375, z: 0}
   - {x: 8.828132, y: 4.437485, z: 0}
   m_ShapePathHash: -733474691
-  m_Mesh: {fileID: 478503542}
-  m_InstanceId: 588696
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 8.822977, y: 4.4323425, z: 0}
     m_Extent: {x: 0.010305405, y: 0.0051572323, z: 0}
@@ -20457,8 +20513,8 @@ MonoBehaviour:
   - {x: -20.999992, y: 10.031241, z: 0}
   - {x: -20.968739, y: 10, z: 0}
   m_ShapePathHash: 581668718
-  m_Mesh: {fileID: 616431841}
-  m_InstanceId: 588704
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -20, y: 10.5, z: 0}
     m_Extent: {x: 1, y: 0.5, z: 0}
@@ -20686,8 +20742,8 @@ MonoBehaviour:
   - {x: -8.6451025, y: 6.745427, z: 0}
   - {x: -8.656268, y: 6.6562457, z: 0}
   m_ShapePathHash: 1926433985
-  m_Mesh: {fileID: 653950671}
-  m_InstanceId: 588712
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -8.713131, y: 6.6930275, z: 0}
     m_Extent: {x: 0.06802797, y: 0.052399397, z: 0}
@@ -20753,8 +20809,8 @@ MonoBehaviour:
   - {x: -1.3125544, y: 1.4842116, z: 0}
   - {x: -1.3281246, y: 1.437501, z: 0}
   m_ShapePathHash: 988929583
-  m_Mesh: {fileID: 1301115369}
-  m_InstanceId: 588720
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -1.4843547, y: 1.4374943, z: 0}
     m_Extent: {x: 0.17180032, y: 0.124943554, z: 0}
@@ -20979,8 +21035,8 @@ MonoBehaviour:
   - {x: -19.187328, y: 10.4375, z: 0}
   - {x: -19.171867, y: 10.437485, z: 0}
   m_ShapePathHash: -1715743181
-  m_Mesh: {fileID: 742910928}
-  m_InstanceId: 588726
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -19.177025, y: 10.432343, z: 0}
     m_Extent: {x: 0.010304451, y: 0.005156994, z: 0}
@@ -21126,8 +21182,8 @@ MonoBehaviour:
   - {x: 8, y: -3.28125, z: 0}
   - {x: 12, y: -3.28125, z: 0}
   m_ShapePathHash: 447847717
-  m_Mesh: {fileID: 1214692992}
-  m_InstanceId: 588742
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 10, y: -3.109375, z: 0}
     m_Extent: {x: 2, y: 0.171875, z: 0}
@@ -21579,8 +21635,8 @@ MonoBehaviour:
   - {x: -8.187328, y: 6.4375, z: 0}
   - {x: -8.171868, y: 6.437485, z: 0}
   m_ShapePathHash: 1276512556
-  m_Mesh: {fileID: 854904971}
-  m_InstanceId: 588758
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -8.177023, y: 6.4323425, z: 0}
     m_Extent: {x: 0.010305405, y: 0.0051572323, z: 0}
@@ -22140,8 +22196,8 @@ MonoBehaviour:
   - {x: -15.583301, y: 4.217057, z: 0}
   - {x: -15.553547, y: 4.256672, z: 0}
   m_ShapePathHash: -529198660
-  m_Mesh: {fileID: 2083895497}
-  m_InstanceId: 588782
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -15.541693, y: 4.2299404, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731253, z: 0}
@@ -23022,8 +23078,8 @@ MonoBehaviour:
   - {x: 8.687446, y: 4.4842114, z: 0}
   - {x: 8.671875, y: 4.437501, z: 0}
   m_ShapePathHash: 1610635949
-  m_Mesh: {fileID: 843752561}
-  m_InstanceId: 588814
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 8.515646, y: 4.4374943, z: 0}
     m_Extent: {x: 0.17180014, y: 0.12494326, z: 0}
@@ -23254,8 +23310,8 @@ MonoBehaviour:
   - {x: 1.1874923, y: 4.1875, z: 0}
   - {x: 1.1562424, y: 4.1874924, z: 0}
   m_ShapePathHash: -148248381
-  m_Mesh: {fileID: 1057639099}
-  m_InstanceId: 588820
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.1718364, y: 4.2005367, z: 0}
     m_Extent: {x: 0.06244725, y: 0.04946351, z: 0}
@@ -23318,8 +23374,8 @@ MonoBehaviour:
   - {x: 7.3548975, y: 0.745427, z: 0}
   - {x: 7.343732, y: 0.6562454, z: 0}
   m_ShapePathHash: -1897107095
-  m_Mesh: {fileID: 438678970}
-  m_InstanceId: 588828
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 7.2868695, y: 0.69302785, z: 0}
     m_Extent: {x: 0.06802797, y: 0.05239916, z: 0}
@@ -23382,8 +23438,8 @@ MonoBehaviour:
   - {x: -19.645103, y: 10.745427, z: 0}
   - {x: -19.656267, y: 10.656245, z: 0}
   m_ShapePathHash: -1126567488
-  m_Mesh: {fileID: 1550975397}
-  m_InstanceId: 588834
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -19.71313, y: 10.6930275, z: 0}
     m_Extent: {x: 0.0680275, y: 0.05239916, z: 0}
@@ -23890,9 +23946,9 @@ PrefabInstance:
         integrity of the ship is still beyond me. Izzy and I took a break together,
         and she showed me her poems. I only see them smile when they spend time with
         me when we aren\u2019t mining, but when they look at each other, it\u2019s
-        like the room drops five degrees. She isn\u2019t mad at him I don\u2019t
-        think. Not at all like Captain, who makes a game out of barking orders at
-        him. I worry about him a lot. I don\u2019t want him thinking Izzy hates him\u2014I
+        like the room drops five degrees. She isn\u2019t mad at him I don\u2019t think.
+        Not at all like Captain, who makes a game out of barking orders at him. I
+        worry about him a lot. I don\u2019t want him thinking Izzy hates him\u2014I
         know she doesn\u2019t. I wish he\u2019d say something."
       objectReference: {fileID: 0}
     - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
@@ -24840,8 +24896,8 @@ MonoBehaviour:
   - {x: -9, y: -8.140625, z: 0}
   - {x: -8.90625, y: -8.140625, z: 0}
   m_ShapePathHash: -1310474329
-  m_Mesh: {fileID: 1073835531}
-  m_InstanceId: 588880
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -0.5, y: 4.9296875, z: 0}
     m_Extent: {x: 24.5, y: 13.0703125, z: 0}
@@ -26109,8 +26165,8 @@ MonoBehaviour:
   - {x: -1.645103, y: 1.7454264, z: 0}
   - {x: -1.6562684, y: 1.6562455, z: 0}
   m_ShapePathHash: 229803129
-  m_Mesh: {fileID: 1465606583}
-  m_InstanceId: 588900
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -1.713131, y: 1.6930275, z: 0}
     m_Extent: {x: 0.06802791, y: 0.05239886, z: 0}
@@ -26439,8 +26495,8 @@ MonoBehaviour:
   - {x: -12.812509, y: 3.1875, z: 0}
   - {x: -12.843759, y: 3.1874924, z: 0}
   m_ShapePathHash: -527227212
-  m_Mesh: {fileID: 609427023}
-  m_InstanceId: 588930
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -12.828163, y: 3.2005363, z: 0}
     m_Extent: {x: 0.06244707, y: 0.04946363, z: 0}
@@ -26503,8 +26559,8 @@ MonoBehaviour:
   - {x: 6.3548975, y: 2.745427, z: 0}
   - {x: 6.343732, y: 2.6562455, z: 0}
   m_ShapePathHash: 1071736479
-  m_Mesh: {fileID: 211730053}
-  m_InstanceId: 588936
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 6.286869, y: 2.693028, z: 0}
     m_Extent: {x: 0.06802821, y: 0.05239904, z: 0}
@@ -26894,8 +26950,8 @@ MonoBehaviour:
   - {x: -15.187328, y: 4.4375, z: 0}
   - {x: -15.171867, y: 4.437485, z: 0}
   m_ShapePathHash: 294676657
-  m_Mesh: {fileID: 1117744239}
-  m_InstanceId: 588944
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -15.177023, y: 4.4323425, z: 0}
     m_Extent: {x: 0.010304928, y: 0.0051572323, z: 0}
@@ -26966,8 +27022,8 @@ MonoBehaviour:
   - {x: 6.6874456, y: 2.4842117, z: 0}
   - {x: 6.6718755, y: 2.4375007, z: 0}
   m_ShapePathHash: 1696151718
-  m_Mesh: {fileID: 994186474}
-  m_InstanceId: 588960
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 6.515645, y: 2.4374943, z: 0}
     m_Extent: {x: 0.17180037, y: 0.124943376, z: 0}
@@ -27434,8 +27490,8 @@ MonoBehaviour:
   - {x: -20.812508, y: 10.1875, z: 0}
   - {x: -20.84376, y: 10.187493, z: 0}
   m_ShapePathHash: -32142951
-  m_Mesh: {fileID: 1135801764}
-  m_InstanceId: 588986
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -20.828163, y: 10.200537, z: 0}
     m_Extent: {x: 0.062447548, y: 0.04946375, z: 0}
@@ -27495,8 +27551,8 @@ MonoBehaviour:
   - {x: -20.187328, y: 10.4375, z: 0}
   - {x: -20.171867, y: 10.437485, z: 0}
   m_ShapePathHash: 893056319
-  m_Mesh: {fileID: 128309131}
-  m_InstanceId: 588996
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -20.177025, y: 10.432343, z: 0}
     m_Extent: {x: 0.010304451, y: 0.005156994, z: 0}
@@ -27585,8 +27641,8 @@ MonoBehaviour:
   - {x: 21.000008, y: 0.0312424, z: 0}
   - {x: 21.031261, y: 0, z: 0}
   m_ShapePathHash: -1715239338
-  m_Mesh: {fileID: 444703249}
-  m_InstanceId: 589002
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22, y: 0.5, z: 0}
     m_Extent: {x: 1, y: 0.5, z: 0}
@@ -27780,8 +27836,8 @@ MonoBehaviour:
   - {x: 6.4166994, y: 2.2170572, z: 0}
   - {x: 6.446453, y: 2.256672, z: 0}
   m_ShapePathHash: 1174552634
-  m_Mesh: {fileID: 272235878}
-  m_InstanceId: 589016
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 6.4583073, y: 2.229941, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731133, z: 0}
@@ -28191,14 +28247,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
+    m_RemovedComponents: [{fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}]
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1467913428576947593, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1933871478}
+    m_AddedComponents: [{targetCorrespondingSourceObject: {fileID: 1467913428576947593, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}, insertIndex: -1, addedObject: {fileID: 1933871478}}]
   m_SourcePrefab: {fileID: 100100000, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
 --- !u!4 &558133796 stripped
 Transform:
@@ -28336,8 +28388,8 @@ MonoBehaviour:
   - {x: -7.9999447, y: -0.5625414, z: 0}
   - {x: -7.9375105, y: -0.6093962, z: 0}
   m_ShapePathHash: 327761157
-  m_Mesh: {fileID: 1918188733}
-  m_InstanceId: 589042
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -7.9687276, y: -0.6483812, z: 0}
     m_Extent: {x: 0.031217098, y: 0.08583975, z: 0}
@@ -28691,8 +28743,8 @@ MonoBehaviour:
   - {x: 23.062489, y: 2.3906038, z: 0}
   - {x: 23, y: 2.2656193, z: 0}
   m_ShapePathHash: 350916552
-  m_Mesh: {fileID: 1149438380}
-  m_InstanceId: 589054
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.007812, y: 2.3047104, z: 0}
     m_Extent: {x: 0.054675102, y: 0.13274801, z: 0}
@@ -28760,20 +28812,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 5892686943008074445, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}
+    m_RemovedComponents: [{fileID: 5892686943008074445, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}]
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 7026333599933679367, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1692860594}
-    - targetCorrespondingSourceObject: {fileID: 7026333599933679367, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 684291846}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3492067785152188413, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1505203468}
+    m_AddedGameObjects: [{targetCorrespondingSourceObject: {fileID: 7026333599933679367, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}, insertIndex: -1, addedObject: {fileID: 1692860594}},
+      {targetCorrespondingSourceObject: {fileID: 7026333599933679367, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}, insertIndex: -1, addedObject: {fileID: 684291846}}]
+    m_AddedComponents: [{targetCorrespondingSourceObject: {fileID: 3492067785152188413, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}, insertIndex: -1, addedObject: {fileID: 1505203468}}]
   m_SourcePrefab: {fileID: 100100000, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}
 --- !u!4 &569477914 stripped
 Transform:
@@ -28839,8 +28882,8 @@ MonoBehaviour:
   - {x: 23.354897, y: 2.745427, z: 0}
   - {x: 23.343733, y: 2.6562455, z: 0}
   m_ShapePathHash: -1302096390
-  m_Mesh: {fileID: 405664791}
-  m_InstanceId: 589066
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.28687, y: 2.693028, z: 0}
     m_Extent: {x: 0.0680275, y: 0.05239904, z: 0}
@@ -28900,8 +28943,8 @@ MonoBehaviour:
   - {x: -6.187328, y: 6.4375, z: 0}
   - {x: -6.171868, y: 6.437485, z: 0}
   m_ShapePathHash: 221648799
-  m_Mesh: {fileID: 2113728017}
-  m_InstanceId: 589072
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -6.177023, y: 6.4323425, z: 0}
     m_Extent: {x: 0.010304928, y: 0.0051572323, z: 0}
@@ -28963,8 +29006,8 @@ MonoBehaviour:
   - {x: 23.281235, y: 2.8749585, z: 0}
   - {x: 23.26561, y: 2.8281226, z: 0}
   m_ShapePathHash: -971414829
-  m_Mesh: {fileID: 63294858}
-  m_InstanceId: 589084
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.218819, y: 2.843761, z: 0}
     m_Extent: {x: 0.062415123, y: 0.031239033, z: 0}
@@ -29424,8 +29467,8 @@ MonoBehaviour:
   - {x: 23.812672, y: 6.4375, z: 0}
   - {x: 23.828133, y: 6.437485, z: 0}
   m_ShapePathHash: 92891621
-  m_Mesh: {fileID: 1831222975}
-  m_InstanceId: 589120
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.822977, y: 6.4323425, z: 0}
     m_Extent: {x: 0.010305405, y: 0.0051572323, z: 0}
@@ -29880,8 +29923,8 @@ MonoBehaviour:
   - {x: 1.2812363, y: 4.8749585, z: 0}
   - {x: 1.2656087, y: 4.8281226, z: 0}
   m_ShapePathHash: 1038186818
-  m_Mesh: {fileID: 1789779973}
-  m_InstanceId: 589152
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.2188206, y: 4.843761, z: 0}
     m_Extent: {x: 0.06241578, y: 0.031239033, z: 0}
@@ -30290,8 +30333,8 @@ MonoBehaviour:
   - {x: -12.999992, y: 3.0312424, z: 0}
   - {x: -12.9687395, y: 3, z: 0}
   m_ShapePathHash: -825194678
-  m_Mesh: {fileID: 611333153}
-  m_InstanceId: 589162
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -12.5, y: 3.5, z: 0}
     m_Extent: {x: 0.5, y: 0.5, z: 0}
@@ -30535,8 +30578,8 @@ MonoBehaviour:
   - {x: 0.40625, y: 4.624989, z: 0}
   - {x: 0.40624252, y: 4.578118, z: 0}
   m_ShapePathHash: -361913768
-  m_Mesh: {fileID: 2078257419}
-  m_InstanceId: 589168
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 0.5155388, y: 4.695337, z: 0}
     m_Extent: {x: 0.20303884, y: 0.1327753, z: 0}
@@ -30598,8 +30641,8 @@ MonoBehaviour:
   - {x: -4.718764, y: -2.1250417, z: 0}
   - {x: -4.7343917, y: -2.1718774, z: 0}
   m_ShapePathHash: 1721011639
-  m_Mesh: {fileID: 1528547121}
-  m_InstanceId: 589174
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -4.7811794, y: -2.156239, z: 0}
     m_Extent: {x: 0.0624156, y: 0.031239033, z: 0}
@@ -30830,8 +30873,8 @@ MonoBehaviour:
   - {x: 23.187492, y: 2.1875, z: 0}
   - {x: 23.156242, y: 2.1874924, z: 0}
   m_ShapePathHash: 742235280
-  m_Mesh: {fileID: 1572479345}
-  m_InstanceId: 589180
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.171837, y: 2.2005365, z: 0}
     m_Extent: {x: 0.062447548, y: 0.04946351, z: 0}
@@ -30894,8 +30937,8 @@ MonoBehaviour:
   - {x: 22.354898, y: 6.745427, z: 0}
   - {x: 22.343733, y: 6.6562457, z: 0}
   m_ShapePathHash: 267178192
-  m_Mesh: {fileID: 1229303089}
-  m_InstanceId: 589188
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.28687, y: 6.6930275, z: 0}
     m_Extent: {x: 0.06802845, y: 0.052399397, z: 0}
@@ -31120,8 +31163,8 @@ MonoBehaviour:
   - {x: -7.187328, y: -0.5625, z: 0}
   - {x: -7.171868, y: -0.5625149, z: 0}
   m_ShapePathHash: -38724300
-  m_Mesh: {fileID: 287429280}
-  m_InstanceId: 589196
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -7.177023, y: -0.56765723, z: 0}
     m_Extent: {x: 0.010305166, y: 0.005157262, z: 0}
@@ -31373,8 +31416,8 @@ MonoBehaviour:
   - {x: -15.999992, y: 4.0312424, z: 0}
   - {x: -15.9687395, y: 4, z: 0}
   m_ShapePathHash: 2135063998
-  m_Mesh: {fileID: 2004544188}
-  m_InstanceId: 589218
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -15.5, y: 4.5, z: 0}
     m_Extent: {x: 0.5, y: 0.5, z: 0}
@@ -31599,8 +31642,8 @@ MonoBehaviour:
   - {x: 8.416699, y: 4.217057, z: 0}
   - {x: 8.446453, y: 4.2566714, z: 0}
   m_ShapePathHash: 1884000460
-  m_Mesh: {fileID: 327356348}
-  m_InstanceId: 589224
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 8.458307, y: 4.2299404, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731014, z: 0}
@@ -37087,14 +37130,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
+    m_RemovedComponents: [{fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}]
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1467913428576947593, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1500409279}
+    m_AddedComponents: [{targetCorrespondingSourceObject: {fileID: 1467913428576947593, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}, insertIndex: -1, addedObject: {fileID: 1500409279}}]
   m_SourcePrefab: {fileID: 100100000, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
 --- !u!4 &668276609 stripped
 Transform:
@@ -37158,8 +37197,8 @@ MonoBehaviour:
   - {x: -6, y: 9.28122, z: 0}
   - {x: -5.999971, y: 8, z: 0}
   m_ShapePathHash: -1172573355
-  m_Mesh: {fileID: 1464869555}
-  m_InstanceId: 589254
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -5.0000143, y: 8.640625, z: 0}
     m_Extent: {x: 0.99998546, y: 0.640625, z: 0}
@@ -37727,8 +37766,8 @@ MonoBehaviour:
   - {x: 7.000008, y: 0.0312424, z: 0}
   - {x: 7.031261, y: 0, z: 0}
   m_ShapePathHash: -181762435
-  m_Mesh: {fileID: 1155294058}
-  m_InstanceId: 589276
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 7.5, y: 0.5, z: 0}
     m_Extent: {x: 0.5, y: 0.5, z: 0}
@@ -37795,8 +37834,8 @@ MonoBehaviour:
   - {x: 22.281235, y: 0.8749584, z: 0}
   - {x: 22.26561, y: 0.8281226, z: 0}
   m_ShapePathHash: 1047013157
-  m_Mesh: {fileID: 1935900889}
-  m_InstanceId: 589284
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.218819, y: 0.8437611, z: 0}
     m_Extent: {x: 0.062415123, y: 0.031238943, z: 0}
@@ -37875,8 +37914,8 @@ MonoBehaviour:
   - {x: 23.40625, y: -1.3750108, z: 0}
   - {x: 23.406242, y: -1.4218823, z: 0}
   m_ShapePathHash: 647228743
-  m_Mesh: {fileID: 1753342849}
-  m_InstanceId: 589290
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.51554, y: -1.3046631, z: 0}
     m_Extent: {x: 0.20303917, y: 0.13277519, z: 0}
@@ -37939,8 +37978,8 @@ MonoBehaviour:
   - {x: -12.6451025, y: 3.7454271, z: 0}
   - {x: -12.656268, y: 3.6562457, z: 0}
   m_ShapePathHash: -1132729151
-  m_Mesh: {fileID: 341916097}
-  m_InstanceId: 589298
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -12.713131, y: 3.6930277, z: 0}
     m_Extent: {x: 0.06802797, y: 0.052399397, z: 0}
@@ -38005,8 +38044,8 @@ MonoBehaviour:
   - {x: 22.828117, y: 6.6406174, z: 0}
   - {x: 22.78125, y: 6.5937495, z: 0}
   m_ShapePathHash: -915096425
-  m_Mesh: {fileID: 183750401}
-  m_InstanceId: 589304
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.85939, y: 6.6204596, z: 0}
     m_Extent: {x: 0.1406107, y: 0.082612514, z: 0}
@@ -38077,8 +38116,8 @@ MonoBehaviour:
   - {x: -15.812508, y: 4.1875, z: 0}
   - {x: -15.843759, y: 4.1874924, z: 0}
   m_ShapePathHash: 1531501338
-  m_Mesh: {fileID: 444507369}
-  m_InstanceId: 589312
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -15.828164, y: 4.2005367, z: 0}
     m_Extent: {x: 0.062447548, y: 0.04946351, z: 0}
@@ -38168,8 +38207,8 @@ MonoBehaviour:
   - {x: 23.609375, y: -1.6718858, z: 0}
   - {x: 23.60937, y: -1.7031312, z: 0}
   m_ShapePathHash: -1682462221
-  m_Mesh: {fileID: 1500807701}
-  m_InstanceId: 589334
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.53907, y: -1.674833, z: 0}
     m_Extent: {x: 0.07030487, y: 0.07515502, z: 0}
@@ -38895,8 +38934,8 @@ MonoBehaviour:
   - {x: 1.1874923, y: -0.8125, z: 0}
   - {x: 1.1562424, y: -0.8125076, z: 0}
   m_ShapePathHash: 1427046730
-  m_Mesh: {fileID: 1816859808}
-  m_InstanceId: 589348
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.1718364, y: -0.7994636, z: 0}
     m_Extent: {x: 0.06244725, y: 0.0494636, z: 0}
@@ -39458,8 +39497,8 @@ MonoBehaviour:
   - {x: -19.718765, y: 10.874959, z: 0}
   - {x: -19.73439, y: 10.828122, z: 0}
   m_ShapePathHash: -1858825330
-  m_Mesh: {fileID: 1754090364}
-  m_InstanceId: 589356
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -19.781181, y: 10.843761, z: 0}
     m_Extent: {x: 0.062415123, y: 0.031238556, z: 0}
@@ -39684,8 +39723,8 @@ MonoBehaviour:
   - {x: 22.4167, y: 6.217057, z: 0}
   - {x: 22.446453, y: 6.256672, z: 0}
   m_ShapePathHash: 1953113370
-  m_Mesh: {fileID: 444245947}
-  m_InstanceId: 589362
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.45831, y: 6.2299404, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731253, z: 0}
@@ -39745,8 +39784,8 @@ MonoBehaviour:
   - {x: 22.812672, y: 0.4375, z: 0}
   - {x: 22.828133, y: 0.4374851, z: 0}
   m_ShapePathHash: -290471546
-  m_Mesh: {fileID: 1649502161}
-  m_InstanceId: 589372
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.822977, y: 0.43234265, z: 0}
     m_Extent: {x: 0.010305405, y: 0.0051573515, z: 0}
@@ -39808,8 +39847,8 @@ MonoBehaviour:
   - {x: 7.281236, y: 0.8749584, z: 0}
   - {x: 7.2656083, y: 0.8281226, z: 0}
   m_ShapePathHash: -1345059968
-  m_Mesh: {fileID: 1851136682}
-  m_InstanceId: 589380
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 7.21882, y: 0.8437611, z: 0}
     m_Extent: {x: 0.062416077, y: 0.031238943, z: 0}
@@ -39869,8 +39908,8 @@ MonoBehaviour:
   - {x: 22.812672, y: 6.4375, z: 0}
   - {x: 22.828133, y: 6.437485, z: 0}
   m_ShapePathHash: 54630164
-  m_Mesh: {fileID: 754359022}
-  m_InstanceId: 589386
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.822977, y: 6.4323425, z: 0}
     m_Extent: {x: 0.010305405, y: 0.0051572323, z: 0}
@@ -39949,8 +39988,8 @@ MonoBehaviour:
   - {x: 0.40625, y: -0.37501082, z: 0}
   - {x: 0.40624252, y: -0.4218823, z: 0}
   m_ShapePathHash: -1639349610
-  m_Mesh: {fileID: 1094431408}
-  m_InstanceId: 589392
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 0.5155388, y: -0.30466306, z: 0}
     m_Extent: {x: 0.20303884, y: 0.13277516, z: 0}
@@ -40019,8 +40058,8 @@ MonoBehaviour:
   - {x: 5.90625, y: 8.890625, z: 0}
   - {x: 6, y: 8.890625, z: 0}
   m_ShapePathHash: -2002082248
-  m_Mesh: {fileID: 1007636565}
-  m_InstanceId: 589400
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 9.9375, y: 10.015625, z: 0}
     m_Extent: {x: 4.0625, y: 1.125, z: 0}
@@ -40290,8 +40329,8 @@ MonoBehaviour:
   - {x: 21.187492, y: 0.1875, z: 0}
   - {x: 21.156242, y: 0.1874924, z: 0}
   m_ShapePathHash: 315400131
-  m_Mesh: {fileID: 211902653}
-  m_InstanceId: 589414
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 21.171837, y: 0.2005365, z: 0}
     m_Extent: {x: 0.062447548, y: 0.049463496, z: 0}
@@ -40687,8 +40726,8 @@ MonoBehaviour:
   - {x: 22.187492, y: 6.1875, z: 0}
   - {x: 22.156242, y: 6.1874924, z: 0}
   m_ShapePathHash: 393414169
-  m_Mesh: {fileID: 984844547}
-  m_InstanceId: 589424
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.171837, y: 6.2005367, z: 0}
     m_Extent: {x: 0.062447548, y: 0.04946351, z: 0}
@@ -40841,179 +40880,49 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 293127746}
-  - {fileID: 757250748}
-  - {fileID: 1513395013}
-  - {fileID: 967872618}
-  - {fileID: 402042110}
-  - {fileID: 1094218381}
-  - {fileID: 1029382095}
-  - {fileID: 1697382006}
-  - {fileID: 303453446}
-  - {fileID: 534004785}
-  - {fileID: 1692056682}
-  - {fileID: 522124512}
-  - {fileID: 1252082645}
-  - {fileID: 1256438764}
-  - {fileID: 282317484}
-  - {fileID: 1956794433}
-  - {fileID: 1498918370}
-  - {fileID: 1327167823}
-  - {fileID: 297177685}
-  - {fileID: 1781368113}
-  - {fileID: 619730996}
-  - {fileID: 1088443992}
-  - {fileID: 863545831}
-  - {fileID: 83148556}
-  - {fileID: 1680267360}
-  - {fileID: 694654418}
-  - {fileID: 1224414195}
-  - {fileID: 1588363089}
-  - {fileID: 952231212}
-  - {fileID: 173174410}
-  - {fileID: 1586887951}
-  - {fileID: 590823985}
-  - {fileID: 775239824}
-  - {fileID: 572803036}
-  - {fileID: 319552997}
-  - {fileID: 1757998181}
-  - {fileID: 1309598907}
-  - {fileID: 766093132}
-  - {fileID: 62812305}
-  - {fileID: 1144436287}
-  - {fileID: 1523668984}
-  - {fileID: 1814798640}
-  - {fileID: 1222929225}
-  - {fileID: 802320211}
-  - {fileID: 221588067}
-  - {fileID: 887053703}
-  - {fileID: 845330352}
-  - {fileID: 639138475}
-  - {fileID: 857406131}
-  - {fileID: 2131548384}
-  - {fileID: 1623829606}
-  - {fileID: 607192903}
-  - {fileID: 1244656810}
-  - {fileID: 612284118}
-  - {fileID: 1947369666}
-  - {fileID: 1190482224}
-  - {fileID: 270965607}
-  - {fileID: 1792539209}
-  - {fileID: 1129204709}
-  - {fileID: 848460219}
-  - {fileID: 387970209}
-  - {fileID: 287737411}
-  - {fileID: 921075133}
-  - {fileID: 488793378}
-  - {fileID: 223641083}
-  - {fileID: 1221594793}
-  - {fileID: 1963605992}
-  - {fileID: 1225829101}
-  - {fileID: 1189343521}
-  - {fileID: 1872555606}
-  - {fileID: 339422476}
-  - {fileID: 640799666}
-  - {fileID: 1721159274}
-  - {fileID: 390704088}
-  - {fileID: 698219735}
-  - {fileID: 1381396177}
-  - {fileID: 1328904807}
-  - {fileID: 611045686}
-  - {fileID: 692683904}
-  - {fileID: 1859219108}
-  - {fileID: 2128624789}
-  - {fileID: 1008655123}
-  - {fileID: 475514657}
-  - {fileID: 1796917320}
-  - {fileID: 60704049}
-  - {fileID: 579484774}
-  - {fileID: 7916832}
-  - {fileID: 570607749}
-  - {fileID: 476909180}
-  - {fileID: 1800547526}
-  - {fileID: 507035560}
-  - {fileID: 1710343702}
-  - {fileID: 569156047}
-  - {fileID: 1031762376}
-  - {fileID: 1765687627}
-  - {fileID: 1208658451}
-  - {fileID: 549838648}
-  - {fileID: 616512109}
-  - {fileID: 861513096}
-  - {fileID: 1657073794}
-  - {fileID: 1722401492}
-  - {fileID: 462980317}
-  - {fileID: 300378632}
-  - {fileID: 1665126177}
-  - {fileID: 1113339522}
-  - {fileID: 55415774}
-  - {fileID: 535798251}
-  - {fileID: 682739964}
-  - {fileID: 689374083}
-  - {fileID: 2080239890}
-  - {fileID: 773382010}
-  - {fileID: 398510187}
-  - {fileID: 2094079550}
-  - {fileID: 1211411420}
-  - {fileID: 225025763}
-  - {fileID: 1758396437}
-  - {fileID: 1285844447}
-  - {fileID: 771205944}
-  - {fileID: 1613467067}
-  - {fileID: 1172892259}
-  - {fileID: 1400450443}
-  - {fileID: 1926275079}
-  - {fileID: 1424853203}
-  - {fileID: 1655295049}
-  - {fileID: 1503814326}
-  - {fileID: 785373732}
-  - {fileID: 1717671450}
-  - {fileID: 820631526}
-  - {fileID: 1520919170}
-  - {fileID: 1798635285}
-  - {fileID: 777831286}
-  - {fileID: 1054313235}
-  - {fileID: 2085030896}
-  - {fileID: 1910945551}
-  - {fileID: 1787853397}
-  - {fileID: 877157938}
-  - {fileID: 1082919797}
-  - {fileID: 622872238}
-  - {fileID: 1979317560}
-  - {fileID: 561050507}
-  - {fileID: 907992403}
-  - {fileID: 2059356854}
-  - {fileID: 68980048}
-  - {fileID: 830894811}
-  - {fileID: 2097625694}
-  - {fileID: 746269380}
-  - {fileID: 248342971}
-  - {fileID: 888278947}
-  - {fileID: 2098245697}
-  - {fileID: 1895944893}
-  - {fileID: 1724358665}
-  - {fileID: 837128271}
-  - {fileID: 692197800}
-  - {fileID: 1634561178}
-  - {fileID: 1607644528}
-  - {fileID: 1868862433}
-  - {fileID: 725321400}
-  - {fileID: 38734877}
-  - {fileID: 913945271}
-  - {fileID: 1891058743}
-  - {fileID: 837382392}
-  - {fileID: 25857303}
-  - {fileID: 615199278}
-  - {fileID: 1697913899}
-  - {fileID: 1133816131}
-  - {fileID: 1752706951}
-  - {fileID: 1017671304}
-  - {fileID: 1628873233}
-  - {fileID: 1256669594}
-  - {fileID: 2085579848}
-  - {fileID: 1942104810}
-  - {fileID: 1077292936}
+  m_Children: [{fileID: 293127746}, {fileID: 757250748}, {fileID: 1513395013}, {fileID: 967872618},
+    {fileID: 402042110}, {fileID: 1094218381}, {fileID: 1029382095}, {fileID: 1697382006},
+    {fileID: 303453446}, {fileID: 534004785}, {fileID: 1692056682}, {fileID: 522124512},
+    {fileID: 1252082645}, {fileID: 1256438764}, {fileID: 282317484}, {fileID: 1956794433},
+    {fileID: 1498918370}, {fileID: 1327167823}, {fileID: 297177685}, {fileID: 1781368113},
+    {fileID: 619730996}, {fileID: 1088443992}, {fileID: 863545831}, {fileID: 83148556},
+    {fileID: 1680267360}, {fileID: 694654418}, {fileID: 1224414195}, {fileID: 1588363089},
+    {fileID: 952231212}, {fileID: 173174410}, {fileID: 1586887951}, {fileID: 590823985},
+    {fileID: 775239824}, {fileID: 572803036}, {fileID: 319552997}, {fileID: 1757998181},
+    {fileID: 1309598907}, {fileID: 766093132}, {fileID: 62812305}, {fileID: 1144436287},
+    {fileID: 1523668984}, {fileID: 1814798640}, {fileID: 1222929225}, {fileID: 802320211},
+    {fileID: 221588067}, {fileID: 887053703}, {fileID: 845330352}, {fileID: 639138475},
+    {fileID: 857406131}, {fileID: 2131548384}, {fileID: 1623829606}, {fileID: 607192903},
+    {fileID: 1244656810}, {fileID: 612284118}, {fileID: 1947369666}, {fileID: 1190482224},
+    {fileID: 270965607}, {fileID: 1792539209}, {fileID: 1129204709}, {fileID: 848460219},
+    {fileID: 387970209}, {fileID: 287737411}, {fileID: 921075133}, {fileID: 488793378},
+    {fileID: 223641083}, {fileID: 1221594793}, {fileID: 1963605992}, {fileID: 1225829101},
+    {fileID: 1189343521}, {fileID: 1872555606}, {fileID: 339422476}, {fileID: 640799666},
+    {fileID: 1721159274}, {fileID: 390704088}, {fileID: 698219735}, {fileID: 1381396177},
+    {fileID: 1328904807}, {fileID: 611045686}, {fileID: 692683904}, {fileID: 1859219108},
+    {fileID: 2128624789}, {fileID: 1008655123}, {fileID: 475514657}, {fileID: 1796917320},
+    {fileID: 60704049}, {fileID: 579484774}, {fileID: 7916832}, {fileID: 570607749},
+    {fileID: 476909180}, {fileID: 1800547526}, {fileID: 507035560}, {fileID: 1710343702},
+    {fileID: 569156047}, {fileID: 1031762376}, {fileID: 1765687627}, {fileID: 1208658451},
+    {fileID: 549838648}, {fileID: 616512109}, {fileID: 861513096}, {fileID: 1657073794},
+    {fileID: 1722401492}, {fileID: 462980317}, {fileID: 300378632}, {fileID: 1665126177},
+    {fileID: 1113339522}, {fileID: 55415774}, {fileID: 535798251}, {fileID: 682739964},
+    {fileID: 689374083}, {fileID: 2080239890}, {fileID: 773382010}, {fileID: 398510187},
+    {fileID: 2094079550}, {fileID: 1211411420}, {fileID: 225025763}, {fileID: 1758396437},
+    {fileID: 1285844447}, {fileID: 771205944}, {fileID: 1613467067}, {fileID: 1172892259},
+    {fileID: 1400450443}, {fileID: 1926275079}, {fileID: 1424853203}, {fileID: 1655295049},
+    {fileID: 1503814326}, {fileID: 785373732}, {fileID: 1717671450}, {fileID: 820631526},
+    {fileID: 1520919170}, {fileID: 1798635285}, {fileID: 777831286}, {fileID: 1054313235},
+    {fileID: 2085030896}, {fileID: 1910945551}, {fileID: 1787853397}, {fileID: 877157938},
+    {fileID: 1082919797}, {fileID: 622872238}, {fileID: 1979317560}, {fileID: 561050507},
+    {fileID: 907992403}, {fileID: 2059356854}, {fileID: 68980048}, {fileID: 830894811},
+    {fileID: 2097625694}, {fileID: 746269380}, {fileID: 248342971}, {fileID: 888278947},
+    {fileID: 2098245697}, {fileID: 1895944893}, {fileID: 1724358665}, {fileID: 837128271},
+    {fileID: 692197800}, {fileID: 1634561178}, {fileID: 1607644528}, {fileID: 1868862433},
+    {fileID: 725321400}, {fileID: 38734877}, {fileID: 913945271}, {fileID: 1891058743},
+    {fileID: 837382392}, {fileID: 25857303}, {fileID: 615199278}, {fileID: 1697913899},
+    {fileID: 1133816131}, {fileID: 1752706951}, {fileID: 1017671304}, {fileID: 1628873233},
+    {fileID: 1256669594}, {fileID: 2085579848}, {fileID: 1942104810}, {fileID: 1077292936}]
   m_Father: {fileID: 807784136}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!19719996 &820397594
@@ -47057,8 +46966,8 @@ MonoBehaviour:
   - {x: 0.0937576, y: -0.9843826, z: 0}
   - {x: 0.1093858, y: -1, z: 0}
   m_ShapePathHash: 336194981
-  m_Mesh: {fileID: 833126671}
-  m_InstanceId: 589470
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.046875, y: -0.5, z: 0}
     m_Extent: {x: 0.953125, y: 0.5, z: 0}
@@ -47118,8 +47027,8 @@ MonoBehaviour:
   - {x: -8.583301, y: -0.78294283, z: 0}
   - {x: -8.553547, y: -0.7433281, z: 0}
   m_ShapePathHash: 543806710
-  m_Mesh: {fileID: 761350654}
-  m_InstanceId: 589480
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -8.541693, y: -0.7700593, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731193, z: 0}
@@ -47346,8 +47255,8 @@ MonoBehaviour:
   - {x: 12.281236, y: -1.1250416, z: 0}
   - {x: 12.265608, y: -1.1718774, z: 0}
   m_ShapePathHash: 35422394
-  m_Mesh: {fileID: 74128519}
-  m_InstanceId: 589490
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 12.218821, y: -1.156239, z: 0}
     m_Extent: {x: 0.0624156, y: 0.031238973, z: 0}
@@ -47426,8 +47335,8 @@ MonoBehaviour:
   - {x: 15.000009, y: -2.9687576, z: 0}
   - {x: 15.031261, y: -3, z: 0}
   m_ShapePathHash: -45191534
-  m_Mesh: {fileID: 1173051074}
-  m_InstanceId: 589498
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 15.5, y: -2.5, z: 0}
     m_Extent: {x: 0.5, y: 0.5, z: 0}
@@ -47491,8 +47400,8 @@ MonoBehaviour:
   - {x: -7, y: -3.3125, z: 0}
   - {x: -0.890625, y: -3.3125, z: 0}
   m_ShapePathHash: -533831095
-  m_Mesh: {fileID: 480869553}
-  m_InstanceId: 589504
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -4.4296875, y: -3.15625, z: 0}
     m_Extent: {x: 3.5703125, y: 0.15625, z: 0}
@@ -47723,8 +47632,8 @@ MonoBehaviour:
   - {x: -2.09375, y: 3.8593752, z: 0}
   - {x: -2, y: 3.8593752, z: 0}
   m_ShapePathHash: -1563258709
-  m_Mesh: {fileID: 556488944}
-  m_InstanceId: 589512
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -3.5, y: 4.4296875, z: 0}
     m_Extent: {x: 1.5, y: 0.5703124, z: 0}
@@ -47790,8 +47699,8 @@ MonoBehaviour:
   - {x: -8.812508, y: 6.1875, z: 0}
   - {x: -8.843759, y: 6.1874924, z: 0}
   m_ShapePathHash: 1880026728
-  m_Mesh: {fileID: 314170578}
-  m_InstanceId: 589518
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -8.828163, y: 6.2005367, z: 0}
     m_Extent: {x: 0.06244707, y: 0.04946351, z: 0}
@@ -47857,8 +47766,8 @@ MonoBehaviour:
   - {x: 1.6874454, y: 4.4842114, z: 0}
   - {x: 1.6718755, y: 4.437501, z: 0}
   m_ShapePathHash: 332841907
-  m_Mesh: {fileID: 193944131}
-  m_InstanceId: 589526
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.5156453, y: 4.4374943, z: 0}
     m_Extent: {x: 0.1718002, y: 0.12494326, z: 0}
@@ -48403,8 +48312,8 @@ MonoBehaviour:
   - {x: 7.0937586, y: 4.0156174, z: 0}
   - {x: 7.1093855, y: 4, z: 0}
   m_ShapePathHash: 1430392938
-  m_Mesh: {fileID: 1918013755}
-  m_InstanceId: 589546
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 8.046875, y: 4.5, z: 0}
     m_Extent: {x: 0.95312476, y: 0.5, z: 0}
@@ -48470,8 +48379,8 @@ MonoBehaviour:
   - {x: 6.1874924, y: 2.1875, z: 0}
   - {x: 6.1562424, y: 2.1874924, z: 0}
   m_ShapePathHash: 1467348837
-  m_Mesh: {fileID: 1365287987}
-  m_InstanceId: 589558
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 6.1718364, y: 2.2005363, z: 0}
     m_Extent: {x: 0.06244707, y: 0.04946363, z: 0}
@@ -48699,8 +48608,8 @@ MonoBehaviour:
   - {x: -6.645103, y: 6.7454267, z: 0}
   - {x: -6.6562686, y: 6.6562457, z: 0}
   m_ShapePathHash: 883708076
-  m_Mesh: {fileID: 780708025}
-  m_InstanceId: 589566
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -6.713131, y: 6.6930275, z: 0}
     m_Extent: {x: 0.068027735, y: 0.05239916, z: 0}
@@ -49145,8 +49054,8 @@ MonoBehaviour:
   - {x: 1.6874456, y: -0.5157884, z: 0}
   - {x: 1.6718755, y: -0.5624991, z: 0}
   m_ShapePathHash: -109516915
-  m_Mesh: {fileID: 2058149805}
-  m_InstanceId: 589582
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.5156453, y: -0.56250584, z: 0}
     m_Extent: {x: 0.17180032, y: 0.12494351, z: 0}
@@ -49707,8 +49616,8 @@ MonoBehaviour:
   - {x: -7.812508, y: 6.1875, z: 0}
   - {x: -7.8437586, y: 6.1874924, z: 0}
   m_ShapePathHash: -1895726335
-  m_Mesh: {fileID: 2088841744}
-  m_InstanceId: 589596
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -7.828163, y: 6.2005367, z: 0}
     m_Extent: {x: 0.06244731, y: 0.04946351, z: 0}
@@ -49774,8 +49683,8 @@ MonoBehaviour:
   - {x: -8.812508, y: -0.8125, z: 0}
   - {x: -8.843759, y: -0.8125076, z: 0}
   m_ShapePathHash: 623221850
-  m_Mesh: {fileID: 969305290}
-  m_InstanceId: 589602
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -8.828163, y: -0.7994636, z: 0}
     m_Extent: {x: 0.06244707, y: 0.0494636, z: 0}
@@ -49944,8 +49853,8 @@ MonoBehaviour:
   - {x: -6, y: -1.3125, z: 0}
   - {x: -2, y: -1.3125, z: 0}
   m_ShapePathHash: 988287411
-  m_Mesh: {fileID: 787982794}
-  m_InstanceId: 589622
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -4, y: 1.84375, z: 0}
     m_Extent: {x: 2, y: 3.15625, z: 0}
@@ -50070,8 +49979,8 @@ MonoBehaviour:
   - {x: 1.0624894, y: -0.6093962, z: 0}
   - {x: 1, y: -0.7343809, z: 0}
   m_ShapePathHash: -1121779310
-  m_Mesh: {fileID: 1432133969}
-  m_InstanceId: 589632
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.0078132, y: -0.6952895, z: 0}
     m_Extent: {x: 0.054676145, y: 0.1327481, z: 0}
@@ -50134,8 +50043,8 @@ MonoBehaviour:
   - {x: 23.421886, y: -1.875, z: 0}
   - {x: 23.43751, y: -1.8750148, z: 0}
   m_ShapePathHash: 1934626267
-  m_Mesh: {fileID: 1427782946}
-  m_InstanceId: 589640
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.406364, y: -1.8594992, z: 0}
     m_Extent: {x: 0.04673481, y: 0.046743095, z: 0}
@@ -50615,8 +50524,8 @@ MonoBehaviour:
   - {x: 1.8126724, y: 4.4375, z: 0}
   - {x: 1.8281324, y: 4.437485, z: 0}
   m_ShapePathHash: 880733910
-  m_Mesh: {fileID: 1851805736}
-  m_InstanceId: 589660
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.8229773, y: 4.4323425, z: 0}
     m_Extent: {x: 0.010304928, y: 0.0051572323, z: 0}
@@ -51108,8 +51017,8 @@ MonoBehaviour:
   - {x: -8.312554, y: 6.4842114, z: 0}
   - {x: -8.328125, y: 6.437501, z: 0}
   m_ShapePathHash: -271769504
-  m_Mesh: {fileID: 2079193385}
-  m_InstanceId: 589680
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -8.484354, y: 6.4374943, z: 0}
     m_Extent: {x: 0.17180014, y: 0.12494326, z: 0}
@@ -51247,8 +51156,8 @@ MonoBehaviour:
   - {x: -20.645103, y: 10.745427, z: 0}
   - {x: -20.656267, y: 10.656245, z: 0}
   m_ShapePathHash: 1123534351
-  m_Mesh: {fileID: 1162271598}
-  m_InstanceId: 589696
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -20.71313, y: 10.6930275, z: 0}
     m_Extent: {x: 0.0680275, y: 0.05239916, z: 0}
@@ -52076,8 +51985,8 @@ MonoBehaviour:
   - {x: -0.78125, y: 15, z: 0}
   - {x: 0.78125, y: 15, z: 0}
   m_ShapePathHash: 625386312
-  m_Mesh: {fileID: 113904511}
-  m_InstanceId: 589730
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 0, y: 15.34375, z: 0}
     m_Extent: {x: 0.78125, y: 0.34375048, z: 0}
@@ -52363,8 +52272,8 @@ MonoBehaviour:
   - {x: -12.583301, y: 3.2170572, z: 0}
   - {x: -12.553547, y: 3.2566721, z: 0}
   m_ShapePathHash: 57528316
-  m_Mesh: {fileID: 165097170}
-  m_InstanceId: 589738
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -12.541693, y: 3.229941, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731253, z: 0}
@@ -52589,8 +52498,8 @@ MonoBehaviour:
   - {x: 15.812673, y: -2.5625, z: 0}
   - {x: 15.828133, y: -2.5625148, z: 0}
   m_ShapePathHash: -1034967881
-  m_Mesh: {fileID: 1061349820}
-  m_InstanceId: 589748
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 15.822977, y: -2.5676575, z: 0}
     m_Extent: {x: 0.010304451, y: 0.0051574707, z: 0}
@@ -52863,8 +52772,8 @@ MonoBehaviour:
   - {x: -20.312553, y: 10.484212, z: 0}
   - {x: -20.328125, y: 10.437501, z: 0}
   m_ShapePathHash: 379848228
-  m_Mesh: {fileID: 1716052028}
-  m_InstanceId: 589774
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -20.484354, y: 10.437494, z: 0}
     m_Extent: {x: 0.17180061, y: 0.12494373, z: 0}
@@ -52928,8 +52837,8 @@ MonoBehaviour:
   - {x: 22.765633, y: 2.3437443, z: 0}
   - {x: 22.875004, y: 2.2343733, z: 0}
   m_ShapePathHash: 941246971
-  m_Mesh: {fileID: 462292342}
-  m_InstanceId: 589780
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.8517, y: 2.3113222, z: 0}
     m_Extent: {x: 0.101304054, y: 0.12380922, z: 0}
@@ -53174,8 +53083,8 @@ MonoBehaviour:
   - {x: -8.6451025, y: -0.25457302, z: 0}
   - {x: -8.656268, y: -0.3437546, z: 0}
   m_ShapePathHash: -1485814745
-  m_Mesh: {fileID: 116990130}
-  m_InstanceId: 589800
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -8.713131, y: -0.30697215, z: 0}
     m_Extent: {x: 0.06802797, y: 0.052399144, z: 0}
@@ -53839,8 +53748,8 @@ MonoBehaviour:
   - {x: -4.8125076, y: -2.8125, z: 0}
   - {x: -4.8437576, y: -2.8125076, z: 0}
   m_ShapePathHash: -472099268
-  m_Mesh: {fileID: 1141043828}
-  m_InstanceId: 589822
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -4.8281636, y: -2.7994637, z: 0}
     m_Extent: {x: 0.06244707, y: 0.04946363, z: 0}
@@ -54098,8 +54007,8 @@ MonoBehaviour:
   - {x: 1.8126724, y: -0.5625, z: 0}
   - {x: 1.8281324, y: -0.5625149, z: 0}
   m_ShapePathHash: -1135457588
-  m_Mesh: {fileID: 566738940}
-  m_InstanceId: 589840
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.8229774, y: -0.56765735, z: 0}
     m_Extent: {x: 0.010305047, y: 0.0051573515, z: 0}
@@ -54162,8 +54071,8 @@ MonoBehaviour:
   - {x: 23.354898, y: 6.745427, z: 0}
   - {x: 23.343733, y: 6.6562457, z: 0}
   m_ShapePathHash: 1584659111
-  m_Mesh: {fileID: 1566239324}
-  m_InstanceId: 589850
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.28687, y: 6.6930275, z: 0}
     m_Extent: {x: 0.06802845, y: 0.052399397, z: 0}
@@ -54486,8 +54395,8 @@ MonoBehaviour:
   - {x: -20.171883, y: 10.640617, z: 0}
   - {x: -20.21875, y: 10.59375, z: 0}
   m_ShapePathHash: 163888438
-  m_Mesh: {fileID: 1333291761}
-  m_InstanceId: 589880
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -20.14061, y: 10.6204605, z: 0}
     m_Extent: {x: 0.1406107, y: 0.082612514, z: 0}
@@ -54977,8 +54886,8 @@ MonoBehaviour:
   - {x: -1.5833008, y: 1.2170572, z: 0}
   - {x: -1.5535469, y: 1.2566717, z: 0}
   m_ShapePathHash: -1266680101
-  m_Mesh: {fileID: 2112563815}
-  m_InstanceId: 589890
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -1.5416927, y: 1.2299407, z: 0}
     m_Extent: {x: 0.041608036, y: 0.026731074, z: 0}
@@ -55506,8 +55415,8 @@ MonoBehaviour:
   - {x: 2, y: 3.8593752, z: 0}
   - {x: 2.09375, y: 3.8593752, z: 0}
   m_ShapePathHash: 448091817
-  m_Mesh: {fileID: 729877711}
-  m_InstanceId: 589898
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 2.4921875, y: 4.4296875, z: 0}
     m_Extent: {x: 0.4921875, y: 0.5703124, z: 0}
@@ -55911,11 +55820,83 @@ MonoBehaviour:
   - {x: -15.312553, y: 4.484212, z: 0}
   - {x: -15.328125, y: 4.437501, z: 0}
   m_ShapePathHash: 1371939328
-  m_Mesh: {fileID: 1736620554}
-  m_InstanceId: 589916
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -15.484354, y: 4.4374943, z: 0}
     m_Extent: {x: 0.17180109, y: 0.12494326, z: 0}
+--- !u!1 &1073759085
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1073759086}
+  - component: {fileID: 1073759088}
+  - component: {fileID: 1073759087}
+  m_Layer: 5
+  m_Name: HoleImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &1073759086
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1073759085}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8786207622962591923}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1073759087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1073759085}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Texture: {fileID: 0}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+--- !u!222 &1073759088
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1073759085}
+  m_CullTransparentMesh: 1
 --- !u!1001 &1131536165
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -56010,10 +55991,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 522554215678280259, guid: 2f01ba65a2e4ff247a14e283b369a08c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1519109507}
+    m_AddedGameObjects: [{targetCorrespondingSourceObject: {fileID: 522554215678280259, guid: 2f01ba65a2e4ff247a14e283b369a08c, type: 3}, insertIndex: -1, addedObject: {fileID: 1519109507}}]
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2f01ba65a2e4ff247a14e283b369a08c, type: 3}
 --- !u!4 &1131536166 stripped
@@ -56083,8 +56061,8 @@ MonoBehaviour:
   - {x: 15.687447, y: -2.5157883, z: 0}
   - {x: 15.671875, y: -2.5624993, z: 0}
   m_ShapePathHash: 360306328
-  m_Mesh: {fileID: 639362956}
-  m_InstanceId: 589928
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 15.515646, y: -2.5625057, z: 0}
     m_Extent: {x: 0.17180061, y: 0.124943376, z: 0}
@@ -56639,8 +56617,8 @@ MonoBehaviour:
   - {x: -8.583301, y: 6.217057, z: 0}
   - {x: -8.553547, y: 6.256672, z: 0}
   m_ShapePathHash: -231506127
-  m_Mesh: {fileID: 1244998407}
-  m_InstanceId: 589938
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -8.541693, y: 6.2299404, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731253, z: 0}
@@ -57540,14 +57518,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
+    m_RemovedComponents: [{fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}]
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1467913428576947593, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2036101996}
+    m_AddedComponents: [{targetCorrespondingSourceObject: {fileID: 1467913428576947593, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}, insertIndex: -1, addedObject: {fileID: 2036101996}}]
   m_SourcePrefab: {fileID: 100100000, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
 --- !u!4 &1159247575 stripped
 Transform:
@@ -57775,8 +57749,8 @@ MonoBehaviour:
   - {x: 7.812672, y: 0.4375, z: 0}
   - {x: 7.828132, y: 0.4374851, z: 0}
   m_ShapePathHash: -1185708976
-  m_Mesh: {fileID: 2083120774}
-  m_InstanceId: 589972
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 7.822977, y: 0.43234277, z: 0}
     m_Extent: {x: 0.010305166, y: 0.005157247, z: 0}
@@ -58337,8 +58311,8 @@ MonoBehaviour:
   - {x: 0.609375, y: 4.328114, z: 0}
   - {x: 0.6093708, y: 4.296869, z: 0}
   m_ShapePathHash: -101384222
-  m_Mesh: {fileID: 301726967}
-  m_InstanceId: 589984
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 0.53906953, y: 4.325167, z: 0}
     m_Extent: {x: 0.07030545, y: 0.07515526, z: 0}
@@ -58401,8 +58375,8 @@ MonoBehaviour:
   - {x: 8.3548975, y: 4.745427, z: 0}
   - {x: 8.343732, y: 4.6562457, z: 0}
   m_ShapePathHash: 530299170
-  m_Mesh: {fileID: 1174516979}
-  m_InstanceId: 589994
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 8.286869, y: 4.6930275, z: 0}
     m_Extent: {x: 0.06802797, y: 0.052399397, z: 0}
@@ -59678,8 +59652,8 @@ MonoBehaviour:
   - {x: 23.4167, y: 2.2170572, z: 0}
   - {x: 23.446453, y: 2.2566724, z: 0}
   m_ShapePathHash: -2041177097
-  m_Mesh: {fileID: 1126591011}
-  m_InstanceId: 590036
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.45831, y: 2.229941, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731372, z: 0}
@@ -60170,8 +60144,8 @@ MonoBehaviour:
   - {x: 22.354897, y: 0.7454269, z: 0}
   - {x: 22.343733, y: 0.6562454, z: 0}
   m_ShapePathHash: 1564736755
-  m_Mesh: {fileID: 1604240658}
-  m_InstanceId: 590050
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.28687, y: 0.6930278, z: 0}
     m_Extent: {x: 0.0680275, y: 0.0523991, z: 0}
@@ -60565,8 +60539,8 @@ MonoBehaviour:
   - {x: 8.0624895, y: 4.3906035, z: 0}
   - {x: 8, y: 4.265619, z: 0}
   m_ShapePathHash: -411524883
-  m_Mesh: {fileID: 1632790698}
-  m_InstanceId: 590058
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 8.007813, y: 4.3047104, z: 0}
     m_Extent: {x: 0.054676294, y: 0.13274813, z: 0}
@@ -60632,8 +60606,8 @@ MonoBehaviour:
   - {x: 23.187492, y: 6.1875, z: 0}
   - {x: 23.156242, y: 6.1874924, z: 0}
   m_ShapePathHash: -28298219
-  m_Mesh: {fileID: 1714458059}
-  m_InstanceId: 590064
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.171837, y: 6.2005367, z: 0}
     m_Extent: {x: 0.062447548, y: 0.04946351, z: 0}
@@ -60699,8 +60673,8 @@ MonoBehaviour:
   - {x: 22.687447, y: 6.484212, z: 0}
   - {x: 22.671875, y: 6.437501, z: 0}
   m_ShapePathHash: 529247269
-  m_Mesh: {fileID: 1209497298}
-  m_InstanceId: 590070
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.515646, y: 6.4374943, z: 0}
     m_Extent: {x: 0.17180061, y: 0.12494326, z: 0}
@@ -60764,8 +60738,8 @@ MonoBehaviour:
   - {x: 7.7656307, y: 4.3437443, z: 0}
   - {x: 7.8750033, y: 4.234373, z: 0}
   m_ShapePathHash: -1225471139
-  m_Mesh: {fileID: 437186459}
-  m_InstanceId: 590076
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 7.851699, y: 4.311322, z: 0}
     m_Extent: {x: 0.10130358, y: 0.12380934, z: 0}
@@ -60992,8 +60966,8 @@ MonoBehaviour:
   - {x: -15.718765, y: 4.8749585, z: 0}
   - {x: -15.73439, y: 4.8281226, z: 0}
   m_ShapePathHash: -119148588
-  m_Mesh: {fileID: 557874930}
-  m_InstanceId: 590088
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -15.78118, y: 4.843761, z: 0}
     m_Extent: {x: 0.062415123, y: 0.031239033, z: 0}
@@ -61257,8 +61231,8 @@ MonoBehaviour:
   - {x: -8.999992, y: 6.0312424, z: 0}
   - {x: -8.9687395, y: 6, z: 0}
   m_ShapePathHash: 110515502
-  m_Mesh: {fileID: 853747034}
-  m_InstanceId: 590098
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -7.5, y: 6.5, z: 0}
     m_Extent: {x: 1.5, y: 0.5, z: 0}
@@ -61380,8 +61354,8 @@ MonoBehaviour:
   - {x: 22.000008, y: 6.0312424, z: 0}
   - {x: 22.031261, y: 6, z: 0}
   m_ShapePathHash: 1397013613
-  m_Mesh: {fileID: 2034118700}
-  m_InstanceId: 590112
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23, y: 6.5, z: 0}
     m_Extent: {x: 1, y: 0.5, z: 0}
@@ -61441,8 +61415,8 @@ MonoBehaviour:
   - {x: 15.416699, y: -2.7829428, z: 0}
   - {x: 15.446453, y: -2.7433276, z: 0}
   m_ShapePathHash: -1540437912
-  m_Mesh: {fileID: 138615884}
-  m_InstanceId: 590118
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 15.458307, y: -2.770059, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731372, z: 0}
@@ -61673,8 +61647,8 @@ MonoBehaviour:
   - {x: 7.6874456, y: 0.4842116, z: 0}
   - {x: 7.6718755, y: 0.4375009, z: 0}
   m_ShapePathHash: -1648473083
-  m_Mesh: {fileID: 172357346}
-  m_InstanceId: 590124
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 7.515646, y: 0.43749422, z: 0}
     m_Extent: {x: 0.1717999, y: 0.12494351, z: 0}
@@ -62069,8 +62043,8 @@ MonoBehaviour:
   - {x: -6.9999447, y: 6.4374585, z: 0}
   - {x: -6.9375105, y: 6.3906035, z: 0}
   m_ShapePathHash: -19418223
-  m_Mesh: {fileID: 886874336}
-  m_InstanceId: 590142
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -6.9687276, y: 6.351619, z: 0}
     m_Extent: {x: 0.031217098, y: 0.08583975, z: 0}
@@ -62132,8 +62106,8 @@ MonoBehaviour:
   - {x: -7.7187643, y: 6.8749585, z: 0}
   - {x: -7.734392, y: 6.8281226, z: 0}
   m_ShapePathHash: -126069686
-  m_Mesh: {fileID: 746088518}
-  m_InstanceId: 590154
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -7.7811804, y: 6.8437614, z: 0}
     m_Extent: {x: 0.06241584, y: 0.031238794, z: 0}
@@ -62196,8 +62170,8 @@ MonoBehaviour:
   - {x: 7.4218864, y: 4.125, z: 0}
   - {x: 7.437507, y: 4.124985, z: 0}
   m_ShapePathHash: -158918999
-  m_Mesh: {fileID: 1210074064}
-  m_InstanceId: 590160
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 7.406366, y: 4.140501, z: 0}
     m_Extent: {x: 0.04673481, y: 0.046743155, z: 0}
@@ -63091,8 +63065,8 @@ MonoBehaviour:
   - {x: 2, y: 0.859375, z: 0}
   - {x: 2.09375, y: 0.859375, z: 0}
   m_ShapePathHash: 1355893638
-  m_Mesh: {fileID: 878232362}
-  m_InstanceId: 590172
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 2.4921875, y: 2.015625, z: 0}
     m_Extent: {x: 0.4921875, y: 1.15625, z: 0}
@@ -63325,8 +63299,8 @@ MonoBehaviour:
   - {x: 0.42188582, y: 4.125, z: 0}
   - {x: 0.4375074, y: 4.124985, z: 0}
   m_ShapePathHash: -2040716655
-  m_Mesh: {fileID: 122432240}
-  m_InstanceId: 590180
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 0.4063662, y: 4.140501, z: 0}
     m_Extent: {x: 0.046735108, y: 0.046743155, z: 0}
@@ -64416,8 +64390,8 @@ MonoBehaviour:
   - {x: 22.000055, y: 0.4374586, z: 0}
   - {x: 22.062489, y: 0.3906038, z: 0}
   m_ShapePathHash: 1449277723
-  m_Mesh: {fileID: 1844490632}
-  m_InstanceId: 590206
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.031273, y: 0.35161886, z: 0}
     m_Extent: {x: 0.031216621, y: 0.08583975, z: 0}
@@ -64482,8 +64456,8 @@ MonoBehaviour:
   - {x: 22.4167, y: 0.2170572, z: 0}
   - {x: 22.446453, y: 0.2566723, z: 0}
   m_ShapePathHash: 1029997565
-  m_Mesh: {fileID: 610501994}
-  m_InstanceId: 590228
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.45831, y: 0.22994089, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731394, z: 0}
@@ -64861,21 +64835,10 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 437933432}
-  - {fileID: 1007090615}
-  - {fileID: 1862397512}
-  - {fileID: 1656317477}
-  - {fileID: 778795160}
-  - {fileID: 1121592642}
-  - {fileID: 6620731}
-  - {fileID: 844708978}
-  - {fileID: 1786246512}
-  - {fileID: 901726249}
-  - {fileID: 1892045124}
-  - {fileID: 1354589016}
-  - {fileID: 310666497}
-  - {fileID: 839018999}
+  m_Children: [{fileID: 437933432}, {fileID: 1007090615}, {fileID: 1862397512}, {fileID: 1656317477},
+    {fileID: 778795160}, {fileID: 1121592642}, {fileID: 6620731}, {fileID: 844708978},
+    {fileID: 1786246512}, {fileID: 901726249}, {fileID: 1892045124}, {fileID: 1354589016},
+    {fileID: 310666497}, {fileID: 839018999}]
   m_Father: {fileID: 807784136}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!483693784 &1446901938
@@ -77041,8 +77004,8 @@ MonoBehaviour:
   - {x: -6.7187643, y: 6.8749585, z: 0}
   - {x: -6.734392, y: 6.8281226, z: 0}
   m_ShapePathHash: 237844022
-  m_Mesh: {fileID: 1219519709}
-  m_InstanceId: 590314
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -6.7811804, y: 6.8437614, z: 0}
     m_Extent: {x: 0.06241584, y: 0.031238794, z: 0}
@@ -77558,8 +77521,8 @@ MonoBehaviour:
   - {x: 22.187492, y: 0.1875, z: 0}
   - {x: 22.156242, y: 0.1874924, z: 0}
   m_ShapePathHash: 1608362473
-  m_Mesh: {fileID: 739003973}
-  m_InstanceId: 590338
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.171837, y: 0.2005365, z: 0}
     m_Extent: {x: 0.062447548, y: 0.049463496, z: 0}
@@ -77699,8 +77662,8 @@ MonoBehaviour:
   - {x: -20.718765, y: 10.874959, z: 0}
   - {x: -20.73439, y: 10.828122, z: 0}
   m_ShapePathHash: 504376831
-  m_Mesh: {fileID: 1689164538}
-  m_InstanceId: 590360
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -20.781181, y: 10.843761, z: 0}
     m_Extent: {x: 0.062415123, y: 0.031238556, z: 0}
@@ -78084,8 +78047,8 @@ MonoBehaviour:
   - {x: -8.999992, y: -0.9687576, z: 0}
   - {x: -8.9687395, y: -1, z: 0}
   m_ShapePathHash: 648645676
-  m_Mesh: {fileID: 2115752654}
-  m_InstanceId: 590374
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -8, y: -0.5, z: 0}
     m_Extent: {x: 1, y: 0.5, z: 0}
@@ -78206,8 +78169,8 @@ MonoBehaviour:
   - {x: -7.583301, y: 6.217057, z: 0}
   - {x: -7.5535474, y: 6.256672, z: 0}
   m_ShapePathHash: 849909907
-  m_Mesh: {fileID: 1827167240}
-  m_InstanceId: 590382
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -7.5416927, y: 6.2299404, z: 0}
     m_Extent: {x: 0.041608095, y: 0.026731253, z: 0}
@@ -79718,8 +79681,8 @@ MonoBehaviour:
   - {x: -6.3125544, y: 6.4842114, z: 0}
   - {x: -6.3281245, y: 6.437501, z: 0}
   m_ShapePathHash: -1046886435
-  m_Mesh: {fileID: 2042809112}
-  m_InstanceId: 590458
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -6.484355, y: 6.4374943, z: 0}
     m_Extent: {x: 0.17180037, y: 0.12494326, z: 0}
@@ -79821,8 +79784,8 @@ MonoBehaviour:
   - {x: 23.687447, y: 6.484212, z: 0}
   - {x: 23.671875, y: 6.437501, z: 0}
   m_ShapePathHash: 2030549625
-  m_Mesh: {fileID: 660792109}
-  m_InstanceId: 590470
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.515646, y: 6.4374943, z: 0}
     m_Extent: {x: 0.17180061, y: 0.12494326, z: 0}
@@ -80223,8 +80186,8 @@ MonoBehaviour:
   - {x: 12.687446, y: -1.5157884, z: 0}
   - {x: 12.671875, y: -1.5624992, z: 0}
   m_ShapePathHash: 1988417508
-  m_Mesh: {fileID: 1733699209}
-  m_InstanceId: 590498
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 12.515646, y: -1.5625057, z: 0}
     m_Extent: {x: 0.17180014, y: 0.124943435, z: 0}
@@ -80284,8 +80247,8 @@ MonoBehaviour:
   - {x: 21.812672, y: 0.4375, z: 0}
   - {x: 21.828133, y: 0.4374851, z: 0}
   m_ShapePathHash: -1574224733
-  m_Mesh: {fileID: 1155097788}
-  m_InstanceId: 590506
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 21.822977, y: 0.43234265, z: 0}
     m_Extent: {x: 0.010305405, y: 0.0051573515, z: 0}
@@ -80538,8 +80501,8 @@ MonoBehaviour:
   - {x: 8.281236, y: 4.8749585, z: 0}
   - {x: 8.265608, y: 4.8281226, z: 0}
   m_ShapePathHash: -777891515
-  m_Mesh: {fileID: 1452697119}
-  m_InstanceId: 590518
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 8.218821, y: 4.843761, z: 0}
     m_Extent: {x: 0.0624156, y: 0.031239033, z: 0}
@@ -80766,8 +80729,8 @@ MonoBehaviour:
   - {x: -4.187328, y: -2.5625, z: 0}
   - {x: -4.171868, y: -2.5625148, z: 0}
   m_ShapePathHash: -4711407
-  m_Mesh: {fileID: 1526849122}
-  m_InstanceId: 590540
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -4.177023, y: -2.5676575, z: 0}
     m_Extent: {x: 0.010305166, y: 0.0051573515, z: 0}
@@ -81125,8 +81088,8 @@ MonoBehaviour:
   - {x: 12.3548975, y: -1.254573, z: 0}
   - {x: 12.343732, y: -1.3437546, z: 0}
   m_ShapePathHash: -316939077
-  m_Mesh: {fileID: 353943325}
-  m_InstanceId: 590558
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 12.286869, y: -1.3069721, z: 0}
     m_Extent: {x: 0.06802797, y: 0.05239916, z: 0}
@@ -81616,8 +81579,8 @@ MonoBehaviour:
   - {x: 7.4166994, y: 0.2170572, z: 0}
   - {x: 7.446453, y: 0.2566719, z: 0}
   m_ShapePathHash: -1733238523
-  m_Mesh: {fileID: 1499009586}
-  m_InstanceId: 590584
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 7.4583073, y: 0.22994071, z: 0}
     m_Extent: {x: 0.041607857, y: 0.0267312, z: 0}
@@ -81678,8 +81641,8 @@ MonoBehaviour:
   - {x: -21.09375, y: 4.890625, z: 0}
   - {x: -21, y: 4.890625, z: 0}
   m_ShapePathHash: -1533527157
-  m_Mesh: {fileID: 1192780796}
-  m_InstanceId: 590592
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -21.046875, y: 8.015625, z: 0}
     m_Extent: {x: 0.046875, y: 3.125, z: 0}
@@ -81742,8 +81705,8 @@ MonoBehaviour:
   - {x: 22.421886, y: 2.125, z: 0}
   - {x: 22.43751, y: 2.1249852, z: 0}
   m_ShapePathHash: -515192865
-  m_Mesh: {fileID: 2009366811}
-  m_InstanceId: 590598
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.406364, y: 2.1405008, z: 0}
     m_Extent: {x: 0.04673481, y: 0.046743155, z: 0}
@@ -81968,8 +81931,8 @@ MonoBehaviour:
   - {x: -1.1873277, y: 1.4375, z: 0}
   - {x: -1.1718676, y: 1.4374851, z: 0}
   m_ShapePathHash: 1710304917
-  m_Mesh: {fileID: 1519108483}
-  m_InstanceId: 590604
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -1.1770227, y: 1.4323426, z: 0}
     m_Extent: {x: 0.010304987, y: 0.0051573515, z: 0}
@@ -82686,8 +82649,8 @@ MonoBehaviour:
   - {x: -7.171883, y: 6.6406174, z: 0}
   - {x: -7.2187514, y: 6.5937495, z: 0}
   m_ShapePathHash: -2003576352
-  m_Mesh: {fileID: 516119495}
-  m_InstanceId: 590636
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -7.1406107, y: 6.6204605, z: 0}
     m_Extent: {x: 0.14061046, y: 0.0826118, z: 0}
@@ -83089,8 +83052,8 @@ MonoBehaviour:
   - {x: -20.583302, y: 10.217058, z: 0}
   - {x: -20.553547, y: 10.256672, z: 0}
   m_ShapePathHash: -1837285155
-  m_Mesh: {fileID: 261236997}
-  m_InstanceId: 590652
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -20.541695, y: 10.22994, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731014, z: 0}
@@ -83161,8 +83124,8 @@ MonoBehaviour:
   - {x: -19.312553, y: 10.484212, z: 0}
   - {x: -19.328125, y: 10.437501, z: 0}
   m_ShapePathHash: 1780444481
-  m_Mesh: {fileID: 2022450217}
-  m_InstanceId: 590660
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -19.484354, y: 10.437494, z: 0}
     m_Extent: {x: 0.17180061, y: 0.12494373, z: 0}
@@ -83225,8 +83188,8 @@ MonoBehaviour:
   - {x: 15.354897, y: -2.2545733, z: 0}
   - {x: 15.343733, y: -2.3437545, z: 0}
   m_ShapePathHash: 1164578388
-  m_Mesh: {fileID: 1933369315}
-  m_InstanceId: 590666
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 15.286869, y: -2.3069723, z: 0}
     m_Extent: {x: 0.0680275, y: 0.05239892, z: 0}
@@ -83451,8 +83414,8 @@ MonoBehaviour:
   - {x: 23.812672, y: 2.4375, z: 0}
   - {x: 23.828133, y: 2.4374852, z: 0}
   m_ShapePathHash: 1274785210
-  m_Mesh: {fileID: 872678509}
-  m_InstanceId: 590672
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.822977, y: 2.4323425, z: 0}
     m_Extent: {x: 0.010305405, y: 0.0051573515, z: 0}
@@ -83930,8 +83893,8 @@ MonoBehaviour:
   - {x: 7.187492, y: 0.1875, z: 0}
   - {x: 7.156242, y: 0.1874924, z: 0}
   m_ShapePathHash: -1959879412
-  m_Mesh: {fileID: 756681656}
-  m_InstanceId: 590680
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 7.171837, y: 0.2005364, z: 0}
     m_Extent: {x: 0.06244707, y: 0.0494636, z: 0}
@@ -83997,8 +83960,8 @@ MonoBehaviour:
   - {x: 8.187492, y: 4.1875, z: 0}
   - {x: 8.156241, y: 4.1874924, z: 0}
   m_ShapePathHash: 1058666093
-  m_Mesh: {fileID: 1971232841}
-  m_InstanceId: 590686
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 8.171837, y: 4.2005367, z: 0}
     m_Extent: {x: 0.062447548, y: 0.04946351, z: 0}
@@ -84060,8 +84023,8 @@ MonoBehaviour:
   - {x: -1.7187636, y: 1.8749584, z: 0}
   - {x: -1.7343915, y: 1.8281226, z: 0}
   m_ShapePathHash: 1963232099
-  m_Mesh: {fileID: 1934082345}
-  m_InstanceId: 590692
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -1.7811794, y: 1.843761, z: 0}
     m_Extent: {x: 0.06241584, y: 0.031238973, z: 0}
@@ -84132,8 +84095,8 @@ MonoBehaviour:
   - {x: 23.09376, y: -1.9843826, z: 0}
   - {x: 23.109386, y: -2, z: 0}
   m_ShapePathHash: -1957557562
-  m_Mesh: {fileID: 1390346477}
-  m_InstanceId: 590698
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.546875, y: -1.5, z: 0}
     m_Extent: {x: 0.453125, y: 0.5, z: 0}
@@ -84756,8 +84719,8 @@ MonoBehaviour:
   - {x: -6, y: 11.28122, z: 0}
   - {x: -5.999971, y: 10, z: 0}
   m_ShapePathHash: 1751316347
-  m_Mesh: {fileID: 1203309545}
-  m_InstanceId: 590722
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -5.0000143, y: 10.640625, z: 0}
     m_Extent: {x: 0.99998546, y: 0.640625, z: 0}
@@ -84931,8 +84894,8 @@ MonoBehaviour:
   - {x: -4.3125544, y: -2.5157883, z: 0}
   - {x: -4.3281245, y: -2.5624993, z: 0}
   m_ShapePathHash: 1472334005
-  m_Mesh: {fileID: 917126249}
-  m_InstanceId: 590746
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -4.484355, y: -2.5625057, z: 0}
     m_Extent: {x: 0.17180037, y: 0.124943376, z: 0}
@@ -85322,8 +85285,8 @@ MonoBehaviour:
   - {x: -7.9999447, y: 6.4374585, z: 0}
   - {x: -7.9375105, y: 6.3906035, z: 0}
   m_ShapePathHash: -1017061747
-  m_Mesh: {fileID: 1473435759}
-  m_InstanceId: 590754
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -7.9687276, y: 6.351619, z: 0}
     m_Extent: {x: 0.031217098, y: 0.08583975, z: 0}
@@ -85389,8 +85352,8 @@ MonoBehaviour:
   - {x: 21.687447, y: 0.4842116, z: 0}
   - {x: 21.671875, y: 0.4375009, z: 0}
   m_ShapePathHash: -1089570616
-  m_Mesh: {fileID: 971713786}
-  m_InstanceId: 590760
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 21.515646, y: 0.43749422, z: 0}
     m_Extent: {x: 0.17180061, y: 0.12494351, z: 0}
@@ -85456,8 +85419,8 @@ MonoBehaviour:
   - {x: 22.609375, y: 2.3281143, z: 0}
   - {x: 22.60937, y: 2.2968688, z: 0}
   m_ShapePathHash: 781890879
-  m_Mesh: {fileID: 389222216}
-  m_InstanceId: 590768
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.53907, y: 2.325167, z: 0}
     m_Extent: {x: 0.07030487, y: 0.07515502, z: 0}
@@ -85662,8 +85625,8 @@ MonoBehaviour:
   - {x: -7.6451025, y: 6.745427, z: 0}
   - {x: -7.656268, y: 6.6562457, z: 0}
   m_ShapePathHash: -1784149973
-  m_Mesh: {fileID: 1297926845}
-  m_InstanceId: 590788
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -7.7131305, y: 6.6930275, z: 0}
     m_Extent: {x: 0.06802797, y: 0.052399397, z: 0}
@@ -85748,8 +85711,8 @@ MonoBehaviour:
   - {x: 9, y: -1.28125, z: 0}
   - {x: 19.109375, y: -1.28125, z: 0}
   m_ShapePathHash: 181935711
-  m_Mesh: {fileID: 1394118698}
-  m_InstanceId: 590796
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 15, y: 1.859375, z: 0}
     m_Extent: {x: 6, y: 3.140625, z: 0}
@@ -85815,8 +85778,8 @@ MonoBehaviour:
   - {x: -8.312554, y: -0.5157884, z: 0}
   - {x: -8.328125, y: -0.5624991, z: 0}
   m_ShapePathHash: 1983312512
-  m_Mesh: {fileID: 423352282}
-  m_InstanceId: 590804
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -8.484354, y: -0.56250584, z: 0}
     m_Extent: {x: 0.17180014, y: 0.12494351, z: 0}
@@ -86044,8 +86007,8 @@ MonoBehaviour:
   - {x: 1.3548971, y: 4.7454267, z: 0}
   - {x: 1.3437318, y: 4.6562457, z: 0}
   m_ShapePathHash: 1328511610
-  m_Mesh: {fileID: 1344533086}
-  m_InstanceId: 590814
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.2868692, y: 4.6930275, z: 0}
     m_Extent: {x: 0.06802797, y: 0.05239916, z: 0}
@@ -86157,8 +86120,8 @@ MonoBehaviour:
   - {x: 6.0000076, y: 2.0312424, z: 0}
   - {x: 6.031261, y: 2, z: 0}
   m_ShapePathHash: -1360568496
-  m_Mesh: {fileID: 221048816}
-  m_InstanceId: 590830
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 6.5, y: 2.5, z: 0}
     m_Extent: {x: 0.5, y: 0.5, z: 0}
@@ -86220,8 +86183,8 @@ MonoBehaviour:
   - {x: 1.2812363, y: -0.1250416, z: 0}
   - {x: 1.2656087, y: -0.1718774, z: 0}
   m_ShapePathHash: -798151235
-  m_Mesh: {fileID: 1119646914}
-  m_InstanceId: 590836
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.2188206, y: -0.15623894, z: 0}
     m_Extent: {x: 0.06241578, y: 0.03123895, z: 0}
@@ -86287,8 +86250,8 @@ MonoBehaviour:
   - {x: 23.687447, y: 2.4842117, z: 0}
   - {x: 23.671875, y: 2.4375007, z: 0}
   m_ShapePathHash: -1300546533
-  m_Mesh: {fileID: 1342968641}
-  m_InstanceId: 590842
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.515646, y: 2.4374943, z: 0}
     m_Extent: {x: 0.17180061, y: 0.124943376, z: 0}
@@ -86521,8 +86484,8 @@ MonoBehaviour:
   - {x: -6.583301, y: 6.217057, z: 0}
   - {x: -6.5535474, y: 6.256672, z: 0}
   m_ShapePathHash: -1756415703
-  m_Mesh: {fileID: 324281007}
-  m_InstanceId: 590864
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -6.5416927, y: 6.2299404, z: 0}
     m_Extent: {x: 0.041608095, y: 0.026731253, z: 0}
@@ -87021,6 +86984,99 @@ Mesh:
     offset: 0
     size: 0
     path: 
+--- !u!1 &1723336244
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1723336245}
+  - component: {fileID: 1723336247}
+  - component: {fileID: 1723336246}
+  - component: {fileID: 1723336248}
+  m_Layer: 5
+  m_Name: MinigameGun
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1723336245
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1723336244}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8786207622962591923}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: -150, y: 100}
+  m_SizeDelta: {x: 160, y: 500}
+  m_Pivot: {x: 0.5, y: 0}
+--- !u!114 &1723336246
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1723336244}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.7196765, g: 0.0960215, b: 0.0960215, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -9095717837082945937, guid: a062a24ff00cd6845be50db185149b29, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1723336247
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1723336244}
+  m_CullTransparentMesh: 1
+--- !u!114 &1723336248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1723336244}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3092ef8271a137f4097ac11de4ae576c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  movementAmount: 40
+  rotateGun: 1
+  rotationOffset: 0
+  snapRotation: 1
+  rotationStep: 5
 --- !u!1001 &1843055108
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -87093,8 +87149,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
+    m_RemovedComponents: [{fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}]
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -87748,8 +87803,8 @@ MonoBehaviour:
   - {x: -12.312554, y: 3.4842117, z: 0}
   - {x: -12.328125, y: 3.437501, z: 0}
   m_ShapePathHash: -234387527
-  m_Mesh: {fileID: 679279591}
-  m_InstanceId: 590890
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -12.484354, y: 3.4374943, z: 0}
     m_Extent: {x: 0.17180014, y: 0.124943376, z: 0}
@@ -87826,8 +87881,8 @@ MonoBehaviour:
   - {x: -19, y: 7.890625, z: 0}
   - {x: -18.90625, y: 7.890625, z: 0}
   m_ShapePathHash: 628421807
-  m_Mesh: {fileID: 621710437}
-  m_InstanceId: 590898
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -15.5, y: 9.515625, z: 0}
     m_Extent: {x: 3.5, y: 1.625, z: 0}
@@ -87891,8 +87946,8 @@ MonoBehaviour:
   - {x: 23.765633, y: -1.6562558, z: 0}
   - {x: 23.875004, y: -1.7656268, z: 0}
   m_ShapePathHash: 691781203
-  m_Mesh: {fileID: 1663165666}
-  m_InstanceId: 590910
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 23.8517, y: -1.6886778, z: 0}
     m_Extent: {x: 0.101304054, y: 0.12380928, z: 0}
@@ -87958,8 +88013,8 @@ MonoBehaviour:
   - {x: 7.6093755, y: 4.328114, z: 0}
   - {x: 7.609371, y: 4.2968683, z: 0}
   m_ShapePathHash: 1529432057
-  m_Mesh: {fileID: 294087270}
-  m_InstanceId: 590920
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 7.53907, y: 4.325167, z: 0}
     m_Extent: {x: 0.07030535, y: 0.07515526, z: 0}
@@ -88188,8 +88243,8 @@ MonoBehaviour:
   - {x: -4.9999924, y: -2.9687576, z: 0}
   - {x: -4.968739, y: -3, z: 0}
   m_ShapePathHash: -720446861
-  m_Mesh: {fileID: 1346198107}
-  m_InstanceId: 590934
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -4.5, y: -2.5, z: 0}
     m_Extent: {x: 0.5, y: 0.5, z: 0}
@@ -88260,8 +88315,8 @@ MonoBehaviour:
   - {x: -2.09375, y: 0.859375, z: 0}
   - {x: -2, y: 0.859375, z: 0}
   m_ShapePathHash: -433006557
-  m_Mesh: {fileID: 2045513394}
-  m_InstanceId: 590940
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -3.5, y: 2.015625, z: 0}
     m_Extent: {x: 1.5, y: 1.15625, z: 0}
@@ -88340,8 +88395,8 @@ MonoBehaviour:
   - {x: 12.000009, y: -1.9687576, z: 0}
   - {x: 12.0312605, y: -2, z: 0}
   m_ShapePathHash: -844046736
-  m_Mesh: {fileID: 40877564}
-  m_InstanceId: 590946
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 12.5, y: -1.5, z: 0}
     m_Extent: {x: 0.5, y: 0.5, z: 0}
@@ -88406,8 +88461,8 @@ MonoBehaviour:
   - {x: -8.171884, y: -0.3593826, z: 0}
   - {x: -8.218751, y: -0.4062506, z: 0}
   m_ShapePathHash: -742206045
-  m_Mesh: {fileID: 101753487}
-  m_InstanceId: 590954
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -8.14061, y: -0.3795399, z: 0}
     m_Extent: {x: 0.14061022, y: 0.08261189, z: 0}
@@ -88891,8 +88946,8 @@ MonoBehaviour:
   - {x: 21.4167, y: 0.2170572, z: 0}
   - {x: 21.446453, y: 0.2566723, z: 0}
   m_ShapePathHash: 1188131232
-  m_Mesh: {fileID: 599834067}
-  m_InstanceId: 590970
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 21.45831, y: 0.22994089, z: 0}
     m_Extent: {x: 0.041607857, y: 0.026731394, z: 0}
@@ -89666,8 +89721,8 @@ MonoBehaviour:
   - {x: 15.187493, y: -2.8125, z: 0}
   - {x: 15.156241, y: -2.8125076, z: 0}
   m_ShapePathHash: 1547403582
-  m_Mesh: {fileID: 364782389}
-  m_InstanceId: 591002
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 15.171837, y: -2.7994635, z: 0}
     m_Extent: {x: 0.06244707, y: 0.04946351, z: 0}
@@ -89876,8 +89931,8 @@ MonoBehaviour:
   - {x: 7.4062495, y: 4.624989, z: 0}
   - {x: 7.4062424, y: 4.578118, z: 0}
   m_ShapePathHash: -1459159511
-  m_Mesh: {fileID: 874579155}
-  m_InstanceId: 591018
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 7.515539, y: 4.695337, z: 0}
     m_Extent: {x: 0.20303917, y: 0.1327753, z: 0}
@@ -89939,8 +89994,8 @@ MonoBehaviour:
   - {x: 22.281235, y: 6.8749585, z: 0}
   - {x: 22.26561, y: 6.8281226, z: 0}
   m_ShapePathHash: 975584121
-  m_Mesh: {fileID: 1670534740}
-  m_InstanceId: 591026
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 22.218819, y: 6.8437614, z: 0}
     m_Extent: {x: 0.062415123, y: 0.031238794, z: 0}
@@ -90004,8 +90059,8 @@ MonoBehaviour:
   - {x: 0.7656308, y: 4.3437443, z: 0}
   - {x: 0.8750029, y: 4.234373, z: 0}
   m_ShapePathHash: -1540097398
-  m_Mesh: {fileID: 1269624803}
-  m_InstanceId: 591036
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 0.8516988, y: 4.311322, z: 0}
     m_Extent: {x: 0.101303995, y: 0.12380934, z: 0}
@@ -90382,8 +90437,8 @@ MonoBehaviour:
   - {x: -8.187328, y: -0.5625, z: 0}
   - {x: -8.171868, y: -0.5625149, z: 0}
   m_ShapePathHash: -1384909911
-  m_Mesh: {fileID: 883616705}
-  m_InstanceId: 591066
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -8.177023, y: -0.56765723, z: 0}
     m_Extent: {x: 0.010305405, y: 0.005157262, z: 0}
@@ -92787,8 +92842,8 @@ MonoBehaviour:
   - {x: 0.7656308, y: -0.6562558, z: 0}
   - {x: 0.8750028, y: -0.7656268, z: 0}
   m_ShapePathHash: 1217323967
-  m_Mesh: {fileID: 752957925}
-  m_InstanceId: 591168
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 0.8516988, y: -0.6886778, z: 0}
     m_Extent: {x: 0.101303995, y: 0.12380925, z: 0}
@@ -93519,8 +93574,8 @@ MonoBehaviour:
   - {x: 21.281235, y: 0.8749584, z: 0}
   - {x: 21.26561, y: 0.8281226, z: 0}
   m_ShapePathHash: -1440693852
-  m_Mesh: {fileID: 1204417575}
-  m_InstanceId: 591200
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 21.218819, y: 0.8437611, z: 0}
     m_Extent: {x: 0.062415123, y: 0.031238943, z: 0}
@@ -93913,8 +93968,8 @@ MonoBehaviour:
   - {x: 1.3548971, y: -0.2545735, z: 0}
   - {x: 1.3437318, y: -0.3437546, z: 0}
   m_ShapePathHash: -2117223874
-  m_Mesh: {fileID: 439666158}
-  m_InstanceId: 591206
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.2868692, y: -0.30697238, z: 0}
     m_Extent: {x: 0.06802797, y: 0.052398905, z: 0}
@@ -93974,8 +94029,8 @@ MonoBehaviour:
   - {x: -4.583301, y: -2.7829428, z: 0}
   - {x: -4.5535474, y: -2.7433283, z: 0}
   m_ShapePathHash: 1668213752
-  m_Mesh: {fileID: 1140409102}
-  m_InstanceId: 591212
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -4.5416927, y: -2.7700593, z: 0}
     m_Extent: {x: 0.041608095, y: 0.026731014, z: 0}
@@ -94203,8 +94258,8 @@ MonoBehaviour:
   - {x: 21.354897, y: 0.7454269, z: 0}
   - {x: 21.343733, y: 0.6562454, z: 0}
   m_ShapePathHash: 1900162718
-  m_Mesh: {fileID: 2060045029}
-  m_InstanceId: 591222
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 21.28687, y: 0.6930278, z: 0}
     m_Extent: {x: 0.0680275, y: 0.0523991, z: 0}
@@ -95027,8 +95082,8 @@ MonoBehaviour:
   - {x: -7.583301, y: -0.78294283, z: 0}
   - {x: -7.5535474, y: -0.7433281, z: 0}
   m_ShapePathHash: 90406648
-  m_Mesh: {fileID: 659276257}
-  m_InstanceId: 591244
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -7.5416927, y: -0.7700593, z: 0}
     m_Extent: {x: 0.041608095, y: 0.026731193, z: 0}
@@ -95091,8 +95146,8 @@ MonoBehaviour:
   - {x: 0.42188582, y: -0.875, z: 0}
   - {x: 0.4375074, y: -0.8750149, z: 0}
   m_ShapePathHash: 1612224104
-  m_Mesh: {fileID: 1704315867}
-  m_InstanceId: 591250
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 0.4063662, y: -0.85949934, z: 0}
     m_Extent: {x: 0.046735108, y: 0.046743155, z: 0}
@@ -95838,8 +95893,8 @@ MonoBehaviour:
   - {x: -12.187328, y: 3.4375, z: 0}
   - {x: -12.171868, y: 3.4374852, z: 0}
   m_ShapePathHash: 942126180
-  m_Mesh: {fileID: 1111871280}
-  m_InstanceId: 591286
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: -12.177023, y: 3.4323428, z: 0}
     m_Extent: {x: 0.010305405, y: 0.0051572323, z: 0}
@@ -95924,8 +95979,8 @@ MonoBehaviour:
   - {x: 0.0937576, y: 4.0156174, z: 0}
   - {x: 0.1093858, y: 4, z: 0}
   m_ShapePathHash: 1448646728
-  m_Mesh: {fileID: 1346880047}
-  m_InstanceId: 591292
+  m_Mesh: {fileID: 0}
+  m_InstanceId: 0
   m_LocalBounds:
     m_Center: {x: 1.046875, y: 4.5, z: 0}
     m_Extent: {x: 0.953125, y: 0.5, z: 0}
@@ -96426,6 +96481,7 @@ GameObject:
   - component: {fileID: 8780190130865380929}
   - component: {fileID: 4542763387175000644}
   - component: {fileID: 4453439249657494962}
+  - component: {fileID: 8780190130865380930}
   m_Layer: 5
   m_Name: OxygenBar
   m_TagString: Untagged
@@ -96759,6 +96815,7 @@ MonoBehaviour:
   particleSpeed: -0.1
   particleSize: 0.25
   particleLifetime: 5
+  oxygenGainParticles: {fileID: 0}
 --- !u!222 &2721413851637724403
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -96810,7 +96867,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 93.38855, y: -31.999979}
+  m_AnchoredPosition: {x: 93.38857, y: -32}
   m_SizeDelta: {x: 192, y: 64}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3063075571842613573
@@ -97074,29 +97131,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 642265421287325070, guid: ea8a177feef8edd4c90f8b76dbc9b419, type: 3}
   m_PrefabInstance: {fileID: 3559257159818711694}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &3562587433153192162
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5199782781650686787}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
-  m_ReferencePixelsPerUnit: 100
-  m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
-  m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
-  m_PhysicalUnit: 3
-  m_FallbackScreenDPI: 96
-  m_DefaultSpriteDPI: 96
-  m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 1
 --- !u!114 &4002089668398000621
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -97238,6 +97272,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   holePanelPrefab: {fileID: 6153947815406826649, guid: 9dd0765891c699a46922590a5016c423, type: 3}
+  holePanelVariants: []
+  minigameGun: {fileID: 1723336244}
   canvasTransform: {fileID: 6260341164505073217}
   cursorParticles: {fileID: 201305845}
   debugFlag: 0
@@ -97359,14 +97395,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
+    m_RemovedComponents: [{fileID: 5973750248021631175, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}]
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1467913428576947593, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 4194703665256141584}
+    m_AddedComponents: [{targetCorrespondingSourceObject: {fileID: 1467913428576947593, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}, insertIndex: -1, addedObject: {fileID: 4194703665256141584}}]
   m_SourcePrefab: {fileID: 100100000, guid: 071ea5636e28ea0489b167134123c1f2, type: 3}
 --- !u!4 &4194703665256141580 stripped
 Transform:
@@ -97893,8 +97925,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   flavourText: We had no use for wrenches on the field. Our technology had long since
-    surpassed such primative tools. Of course this all we would get, all the way
-    out here.
+    surpassed such primative tools. Of course this all we would get, all the way out
+    here.
 --- !u!4 &5010997069884936846 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7399433888131977277, guid: 06e544e5e76950649bc5d1d5e23f188f, type: 3}
@@ -97944,7 +97976,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8786207622962591923}
-  - component: {fileID: 3562587433153192162}
   - component: {fileID: 677025119832745926}
   - component: {fileID: 5197955265155305208}
   - component: {fileID: 8786207622962591924}
@@ -97954,7 +97985,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &5386951390381609126
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -98213,20 +98244,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 5892686943008074445, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}
+    m_RemovedComponents: [{fileID: 5892686943008074445, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}]
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 7026333599933679367, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 359735943}
-    - targetCorrespondingSourceObject: {fileID: 7026333599933679367, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2010987265}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3492067785152188413, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 6779288866192389194}
+    m_AddedGameObjects: [{targetCorrespondingSourceObject: {fileID: 7026333599933679367, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}, insertIndex: -1, addedObject: {fileID: 359735943}},
+      {targetCorrespondingSourceObject: {fileID: 7026333599933679367, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}, insertIndex: -1, addedObject: {fileID: 2010987265}}]
+    m_AddedComponents: [{targetCorrespondingSourceObject: {fileID: 3492067785152188413, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}, insertIndex: -1, addedObject: {fileID: 6779288866192389194}}]
   m_SourcePrefab: {fileID: 100100000, guid: e9305129616753e4da7ebbbce13dbd2b, type: 3}
 --- !u!4 &6779288866192389190 stripped
 Transform:
@@ -98400,17 +98422,9 @@ PrefabInstance:
       objectReference: {fileID: 3170404412247705377}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 5724972107816908034, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1716537756}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1691348013634966619, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 4014391734367251564}
-    - targetCorrespondingSourceObject: {fileID: 1691348013634966619, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 4014391734367251572}
+    m_AddedGameObjects: [{targetCorrespondingSourceObject: {fileID: 5724972107816908034, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}, insertIndex: -1, addedObject: {fileID: 1716537756}}]
+    m_AddedComponents: [{targetCorrespondingSourceObject: {fileID: 1691348013634966619, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}, insertIndex: -1, addedObject: {fileID: 4014391734367251564}},
+      {targetCorrespondingSourceObject: {fileID: 1691348013634966619, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}, insertIndex: -1, addedObject: {fileID: 4014391734367251572}}]
   m_SourcePrefab: {fileID: 100100000, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
 --- !u!222 &6896817965246813070
 CanvasRenderer:
@@ -98438,6 +98452,7 @@ MonoBehaviour:
   particleSpeed: -0.1
   particleSize: 0.25
   particleLifetime: 5
+  oxygenGainParticles: {fileID: 39428222}
 --- !u!222 &7086123615911005506
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -99053,7 +99068,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 110.09851, y: -32.000053}
+  m_AnchoredPosition: {x: 110.09851, y: -32.00001}
   m_SizeDelta: {x: 192, y: 64}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!224 &8780190130865380929
@@ -99067,7 +99082,7 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 2.7830572, y: 2.7830572, z: 2.7830572}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children: [{fileID: 39428221}]
   m_Father: {fileID: 6260341164505073217}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
@@ -99075,6 +99090,30 @@ RectTransform:
   m_AnchoredPosition: {x: 276.2152, y: -91.006165}
   m_SizeDelta: {x: 192, y: 64}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &8780190130865380930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1304384873608829084}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 246831d220f3b7342942433cb4661adf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  oxygenBar: {fileID: 8780190130865380929}
+  particleSprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  particleCount: 5
+  particleLifetime: 0.8
+  particleSpeed: 25
+  particleSize: 5
+  particleColor: {r: 0.39, g: 0.78, b: 1, a: 0.5}
+  sizeVariation: 2
+  speedVariation: 10
+  horizontalDrift: 12
+  glowSizeMultiplier: 3
+  glowOpacity: 0.15
 --- !u!224 &8786207622962591923
 RectTransform:
   m_ObjectHideFlags: 0
@@ -99086,37 +99125,41 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children: [{fileID: 1073759086}, {fileID: 1723336245}]
   m_Father: {fileID: 6260341164505073217}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 100, y: 100}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!223 &8786207622962591924
-Canvas:
+--- !u!114 &8786207622962591924
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5199782781650686787}
   m_Enabled: 1
-  serializedVersion: 3
-  m_RenderMode: 2
-  m_Camera: {fileID: 0}
-  m_PlaneDistance: 100
-  m_PixelPerfect: 0
-  m_ReceivesEvents: 1
-  m_OverrideSorting: 1
-  m_OverridePixelPerfect: 0
-  m_SortingBucketNormalizedSize: 0
-  m_VertexColorAlwaysGammaSpace: 0
-  m_AdditionalShaderChannelsFlag: 0
-  m_UpdateRectTransformForStandalone: 0
-  m_SortingLayerID: 605436257
-  m_SortingOrder: 0
-  m_TargetDisplay: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dcf3e71dea2c94f42bba2a4f66f4b425, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  width: 10
+  height: 8
+  tileSize: 48
+  tileResolution: 16
+  wireBackground: {fileID: 2800000, guid: 3dd8da8aef8f57d489480e19739911ed, type: 3}
+  foamTileTexture: {fileID: 2800000, guid: 602cb87b6a29443b8636370ea0751574, type: 3}
+  emptyColor: {r: 0.0627451, g: 0.21568628, b: 0.09411765, a: 1}
+  foamColor: {r: 0.33333334, g: 0.9019608, b: 0.35686275, a: 1}
+  foamSpeed: 0.05
+  fallSpeed: 0.001
+  maxDistance: 2
+  foamCost: 10
+  randomizeShape: 1
+  debugFlag: 0
+  holeFilled: 0
 --- !u!1001 &8948128082206499320
 PrefabInstance:
   m_ObjectHideFlags: 0
