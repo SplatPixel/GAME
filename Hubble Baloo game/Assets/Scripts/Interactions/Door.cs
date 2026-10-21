@@ -98,9 +98,11 @@ public override void interactWith(GameObject interactor)
     else {
         List<string> dialogue = new List<string>();
         List<string> names = new List<string>();
+        List<string> emotions = new List<string>();
         dialogue.Add("I can't open this right now"); // specialize dialogue to the different acts i.e act one the other locked doors should say "I should head to the mechanics bay"
         names.Add("");
-        DialogueHandler.Instance.DisplayDialogue(dialogue, names);
+        emotions.Add("");
+        DialogueHandler.Instance.DisplayDialogue(dialogue, names, emotions);
         AudioManager.Instance.PlayOneShot(
             FMODEvents.instance.doorLocked,
             transform.position
@@ -132,9 +134,11 @@ protected void TryUseKey(GameObject interactor)
             // doorOpen = true;
             List<string> dialogue = new List<string>();
             List<string> names = new List<string>();
+            List<string> emotions = new List<string>();
             dialogue.Add($"Used the {keyNeeded}.");
             names.Add("");
-            DialogueHandler.Instance.DisplayDialogue(dialogue, names);
+            emotions.Add("");
+            DialogueHandler.Instance.DisplayDialogue(dialogue, names, emotions);
             // Key door successfully opens
             AudioManager.Instance.PlayOneShot(
                 FMODEvents.instance.keyDoorOpen,
@@ -145,9 +149,11 @@ protected void TryUseKey(GameObject interactor)
         {
             List<string> dialogue = new List<string>();
             List<string> names = new List<string>();
+            List<string> emotions = new List<string>();
             dialogue.Add($"It's locked. I need the {keyNeeded}");
             names.Add("");
-            DialogueHandler.Instance.DisplayDialogue(dialogue, names);
+            emotions.Add("");
+            DialogueHandler.Instance.DisplayDialogue(dialogue, names, emotions);
             // Player tried key door without the needed key
             AudioManager.Instance.PlayOneShot(
                 FMODEvents.instance.keyDoorLocked,

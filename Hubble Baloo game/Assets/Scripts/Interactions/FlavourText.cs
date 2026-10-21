@@ -12,9 +12,13 @@ public class FlavourText : Interactable
     public override void interactWith(GameObject interactor) {
         List<string> dialogueList = flavourText.Split(';').ToList();
         List<string> nameList = new List<string>();
+        List<string> emotionList = new List<string>();
         for (int i = 0; i < dialogueList.Count; i++) {
             nameList.Add("");
         }
-        DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
+        for (int i = 0; i < emotionList.Count; i++) {
+            nameList.Add("");
+        }
+        DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList);
     }
 }

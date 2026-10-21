@@ -8,9 +8,11 @@ public class InteractableDialogue : Interactable
     [SerializeField] private TextAsset csvFile;
     private List<string> nameList = new List<string>();
     private List<string> dialogueList = new List<string>();
+    private List<string> emotionList = new List<string>();
     [SerializeField] private TextAsset exhaustedDialogueCsv;
     private List<string> eNameList = new List<string>();
     private List<string> eDialogueList = new List<string>();
+    private List<string> eEmotionList = new List<string>();
     private bool dialogueExhausted = false;
     
 
@@ -21,27 +23,30 @@ public class InteractableDialogue : Interactable
     {
         type = "Dialogue";
         if (csvFile != null) {
-            CsvDialogueReader.Instance.ReadCSV(csvFile, nameList, dialogueList);
+            Debug.Log("running csv reader");
+            ReadCSV(csvFile, nameList, dialogueList, emotionList);
         } else {
             Debug.Log("Please put a csv file in the dialogue");
         }
         if (exhaustedDialogueCsv != null) {
-            CsvDialogueReader.Instance.ReadCSV(exhaustedDialogueCsv, eNameList, eDialogueList);
+            ReadCSV(exhaustedDialogueCsv, eNameList, eDialogueList, eEmotionList);
         }
     }
 
-    // void ReadCSV(TextAsset csvFile, List<string> nameList, List<string> dialogueList) {
-    //     string[] lines = csvFile.text.Split(new string[] {"\r\n", "\n"}, StringSplitOptions.None);
+    void ReadCSV(TextAsset csvFile, List<string> nameList, List<string> dialogueList, List<string> emotionList) {
+        string[] lines = csvFile.text.Split(new string[] {"\r\n", "\n"}, StringSplitOptions.None);
 
-    //     for (int i = 1; i < lines.Length; i++) {
-    //         if (string.IsNullOrWhiteSpace(lines[i])) continue;
+        for (int i = 1; i < lines.Length; i++) {
+            Debug.Log(lines[i]);
+            if (string.IsNullOrWhiteSpace(lines[i])) continue;
 
-    //         string[] rowData = lines[i].Split(',');
-    //         rowData[2] = rowData[2].Replace(";",",");
-    //         nameList.Add(rowData[1]);
-    //         dialogueList.Add(rowData[2]);
-    //     }
-    // }
+            string[] rowData = lines[i].Split(',');
+            rowData[2] = rowData[2].Replace(";",",");
+            nameList.Add(rowData[0]);
+            emotionList.Add(rowData[1]);
+            dialogueList.Add(rowData[2]);
+        }
+    }
 
     public override void interactWith(GameObject interactor) {
         // if (monsterImage != null && CutsceneDisplay.Instance != null)
@@ -52,11 +57,11 @@ public class InteractableDialogue : Interactable
         Debug.Log($"exhausted: {eDialogueList.Count}");
         // DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
         if (!dialogueExhausted) {
-            DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
+            DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList);
             dialogueExhausted = true;
         } else {
             Debug.Log("Should be exhausted dialogue");
-            DialogueHandler.Instance.DisplayDialogue(eDialogueList, eNameList);
+            DialogueHandler.Instance.DisplayDialogue(eDialogueList, eNameList, eEmotionList);
         }
         
     }
