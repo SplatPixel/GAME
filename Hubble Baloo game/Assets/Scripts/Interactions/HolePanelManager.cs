@@ -12,6 +12,10 @@ public class HolePanelManager : MonoBehaviour
     private GameObject holeChild;
     private RawImage holeImage;
 
+    private GameObject foamBar;
+
+    private BarUI foamBarUI;
+
     // Size of our grid
     public int width = 10;
     public int height = 8;
@@ -44,6 +48,10 @@ public class HolePanelManager : MonoBehaviour
 
     void Awake()
     {
+        foamBar = GameObject.Find("MaskFoam");
+        foamBarUI = foamBar.GetComponent<BarUI>();
+        Debug.Log(foamBar);
+        Debug.Log(foamBarUI);
         GameObject playerObject = GameObject.FindWithTag("Player");
         playerFoam = playerObject.GetComponent<PlayerFoam>();
         childTransform = transform.GetChild(0);
@@ -161,7 +169,7 @@ public class HolePanelManager : MonoBehaviour
         RectTransformUtility.ScreenPointToLocalPointInRectangle(
             holeImage.rectTransform,
             Input.mousePosition,
-            null,
+            Camera.main,
             out mousePosition
         );
 
@@ -226,6 +234,7 @@ public class HolePanelManager : MonoBehaviour
 
             DrawGrid();
             playerFoam.changeFoam(-unitCost);
+            foamBarUI.emitParticles(1);
 
 
 
