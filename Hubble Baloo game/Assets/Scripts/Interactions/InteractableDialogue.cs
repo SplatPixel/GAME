@@ -21,38 +21,41 @@ public class InteractableDialogue : Interactable
     {
         type = "Dialogue";
         if (csvFile != null) {
-            ReadCSV(csvFile, nameList, dialogueList);
+            CsvDialogueReader.Instance.ReadCSV(csvFile, nameList, dialogueList);
         } else {
             Debug.Log("Please put a csv file in the dialogue");
         }
         if (exhaustedDialogueCsv != null) {
-            ReadCSV(exhaustedDialogueCsv, eNameList, eDialogueList);
+            CsvDialogueReader.Instance.ReadCSV(exhaustedDialogueCsv, eNameList, eDialogueList);
         }
     }
 
-    void ReadCSV(TextAsset csvFile, List<string> nameList, List<string> dialogueList) {
-        string[] lines = csvFile.text.Split(new string[] {"\r\n", "\n"}, StringSplitOptions.None);
+    // void ReadCSV(TextAsset csvFile, List<string> nameList, List<string> dialogueList) {
+    //     string[] lines = csvFile.text.Split(new string[] {"\r\n", "\n"}, StringSplitOptions.None);
 
-        for (int i = 1; i < lines.Length; i++) {
-            if (string.IsNullOrWhiteSpace(lines[i])) continue;
+    //     for (int i = 1; i < lines.Length; i++) {
+    //         if (string.IsNullOrWhiteSpace(lines[i])) continue;
 
-            string[] rowData = lines[i].Split(',');
-            rowData[2] = rowData[2].Replace(";",",");
-            nameList.Add(rowData[1]);
-            dialogueList.Add(rowData[2]);
-        }
-    }
+    //         string[] rowData = lines[i].Split(',');
+    //         rowData[2] = rowData[2].Replace(";",",");
+    //         nameList.Add(rowData[1]);
+    //         dialogueList.Add(rowData[2]);
+    //     }
+    // }
 
     public override void interactWith(GameObject interactor) {
-        DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
         // if (monsterImage != null && CutsceneDisplay.Instance != null)
         // {
         //     CutsceneDisplay.Instance.Show(cutsceneImage);
         // }
+        Debug.Log($"dialogue list: {dialogueList.Count}");
+        Debug.Log($"exhausted: {eDialogueList.Count}");
+        // DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
         if (!dialogueExhausted) {
             DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
             dialogueExhausted = true;
         } else {
+            Debug.Log("Should be exhausted dialogue");
             DialogueHandler.Instance.DisplayDialogue(eDialogueList, eNameList);
         }
         
@@ -61,6 +64,6 @@ public class InteractableDialogue : Interactable
     // Update is called once per frame
     void Update()
     {
-        
+        // Debug.Log(dialogueExhausted);
     }
 }

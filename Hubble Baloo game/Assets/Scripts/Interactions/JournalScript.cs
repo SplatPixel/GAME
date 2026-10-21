@@ -60,7 +60,7 @@ public class JournalScript : Interactable
         isActive = true;
         textBox.text = words;
         journalPanel.SetActive(true);
-        StateMachineGame.Instance.ChangeState(GameState.Dialogue);
+        StateMachineGame.Instance.ChangeState(GameState.Cutscene);
         
         //open audio
         AudioManager.Instance.PlayOneShot(
