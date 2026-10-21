@@ -15,6 +15,11 @@ public class HolePanelManager : MonoBehaviour
     [Header("Grid Settings")]
 
     // Number of logical tiles in the hole.
+    private GameObject foamBar;
+
+    private BarUI foamBarUI;
+
+    // Size of our grid
     public int width = 10;
     public int height = 8;
 
@@ -97,8 +102,15 @@ public class HolePanelManager : MonoBehaviour
     void Awake()
     {
         // Find the player and their foam resource.
-        GameObject playerObject =
-            GameObject.FindWithTag("Player");
+        foamBar = GameObject.Find("MaskFoam");
+        foamBarUI = foamBar.GetComponent<BarUI>();
+        Debug.Log(foamBar);
+        Debug.Log(foamBarUI);
+        GameObject playerObject = GameObject.FindWithTag("Player");
+        playerFoam = playerObject.GetComponent<PlayerFoam>();
+        childTransform = transform.GetChild(0);
+        holeChild = childTransform.gameObject;
+        holeImage = holeChild.GetComponent<RawImage>();
 
         if (playerObject != null)
         {
@@ -358,7 +370,6 @@ public class HolePanelManager : MonoBehaviour
     void AddFoam()
     {
         Vector2 mousePosition;
-
         // Get the Canvas displaying the hole.
         Canvas canvas = holeImage.canvas;
 
@@ -458,6 +469,8 @@ public class HolePanelManager : MonoBehaviour
 
             // Redraw the texture.
             DrawGrid();
+            playerFoam.changeFoam(-unitCost);
+            foamBarUI.emitParticles(1);
 
             // Consume the appropriate amount of foam.
             if (playerFoam != null)

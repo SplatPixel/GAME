@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6008673352113088235}
   - component: {fileID: 3997270749890272822}
   - component: {fileID: 5019491387800211378}
+  - component: {fileID: -1692692363122763238}
   m_Layer: 0
   m_Name: Monster
   m_TagString: Monster
@@ -55,7 +56,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -163,3 +164,21 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &-1692692363122763238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 653611890722974702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9d873b73e4c47a449363fc42012da1e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  distanceBetweenAnimation: 0.5
+  monster: {fileID: 6008673352113088235}
+  sprites:
+  - {fileID: 1951536515, guid: 1237ed9af5a3baa488a18a959f8f5b51, type: 3}
+  - {fileID: -1444269127, guid: 1237ed9af5a3baa488a18a959f8f5b51, type: 3}
+  spriteRenderer: {fileID: 2294443698750063788}

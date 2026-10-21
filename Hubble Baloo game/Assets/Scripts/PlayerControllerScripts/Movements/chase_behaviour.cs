@@ -16,6 +16,8 @@ public class chase_behaviour : MonoBehaviour
     private bool started = false;
     private Vector3 startingPos;
     private Vector3 restingPos;
+    private Vector3 prevPos;
+    private float distanceTravelled;
 
     // Start is called before the first frame update
     void Start()
@@ -31,6 +33,7 @@ public class chase_behaviour : MonoBehaviour
     }
     
     void FixedUpdate() {
+        prevPos = transform.position;
         if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Chase) {
             if (timer == 0) {
                 startingPos = movementReference.transform.position;
@@ -64,7 +67,11 @@ public class chase_behaviour : MonoBehaviour
                 targetPositions.Clear();
                 targetRotations.Clear();
             }
-
         }
+        distanceTravelled = Vector3.Distance(prevPos, transform.position);
+    }
+
+    public float getDistanceTravelled() {
+        return distanceTravelled;
     }
 }

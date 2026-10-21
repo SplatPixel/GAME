@@ -55,6 +55,9 @@ public class HoleInteractable : Interactable
     {
         child.tag = "FinishedHole"; //doesnt do anything special, just changes it from hole so it wont do damage anymore
         spriteRenderer.sprite = filledSprite;
+        ParticleSystem particles = GetComponent<ParticleSystem>();
+        var emission = particles.emission;
+        emission.enabled = false;
         this.enabled = false; //ends script
     }
 }

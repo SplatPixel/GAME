@@ -1,11 +1,24 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
+
+/// <summary>
+/// An inline struct to convert name and emotion to image
+/// </summary>
+[System.Serializable]
+public struct DialogueHead
+{
+    public string name;
+    public string emotion;
+    public Image head;
+}
 
 public class DialogueHandler : MonoBehaviour
 {
     public static DialogueHandler Instance { get; private set; }
+    public List<DialogueHead> dialogueHeads;
     [SerializeField] private TextMeshProUGUI nameComponent;
     [SerializeField] private TextMeshProUGUI dialogueComponent;
     private Queue<string> dialogueQueue = new Queue<string>();
@@ -77,6 +90,7 @@ public class DialogueHandler : MonoBehaviour
         foreach (string text in dialogueList) {
             dialogueQueue.Enqueue(text);
         }
+        Debug.Log($"in handler: {dialogueQueue.Count}");
         foreach (string text in nameList) {
             namesQueue.Enqueue(text);
         }

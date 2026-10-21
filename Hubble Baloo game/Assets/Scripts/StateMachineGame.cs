@@ -58,8 +58,8 @@ public class StateMachineGame : MonoBehaviour
 
     public static StateMachineGame Instance {get; private set;}
 
-    private GameState currentState = GameState.MainArea;
-    private Act currentAct = Act.Tutorial;
+    [SerializeField] private GameState currentState = GameState.Hub;
+    private Act currentAct = Act.ActTwo; // CHANGE BACK TO TUTORIAL AFTER VERTICAL SLICE
     private GameState previousState;
     public GameState CurrentState => currentState;
     public Act CurrentAct => currentAct;
@@ -80,15 +80,15 @@ public class StateMachineGame : MonoBehaviour
         yarnCount = PlayerStateMachine.Instance.inventory.search("YARN");
         deviceParts = PlayerStateMachine.Instance.inventory.search("DEVICEPART");
 
-        if (deviceParts == 1) // add another condition for if player is in hub 
+        if (deviceParts == 0) // add another condition for if player is in hub 
         {
             ChangeAct(Act.ActOne);
         }
-        else if (deviceParts == 2)// add another condition for if player is in hub 
+        else if (deviceParts == 1)// add another condition for if player is in hub 
         {
             ChangeAct(Act.ActTwo);
         }
-        else if (deviceParts == 3)// add another condition for if player is in hub 
+        else if (deviceParts == 2)// add another condition for if player is in hub 
         {
             ChangeAct(Act.ActThree);
         }
@@ -105,6 +105,11 @@ public class StateMachineGame : MonoBehaviour
     public GameState ReturnCurrentState()
     {
         return currentState;
+    }
+
+    public Act ReturnCurrentAct()
+    {
+        return currentAct;
     }
 
     public void ChangeState(GameState next)

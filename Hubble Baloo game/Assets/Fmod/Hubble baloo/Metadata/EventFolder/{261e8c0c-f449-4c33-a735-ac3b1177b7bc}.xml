@@ -5,7 +5,7 @@
 			<value>Yarn</value>
 		</property>
 		<relationship name="folder">
-			<destination>{3bb30ea9-02bf-443b-a24e-364a1b55f58b}</destination>
+			<destination>{2ad7164c-0aa7-43ef-b6bd-583ca4b55514}</destination>
 		</relationship>
 	</object>
 </objects>

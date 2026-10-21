@@ -34,8 +34,8 @@ public class HoleMinigame : MonoBehaviour
 
     // Parent Canvas transform where panels are created.
     public Transform canvasTransform;
+    public CursorParticles cursorParticles;
 
-    // The world hole currently being repaired.
     private GameObject hole;
 
     // Optional debugging flag.
@@ -77,12 +77,10 @@ public class HoleMinigame : MonoBehaviour
     // Called when the player interacts with a hole.
     public void OpenHole(GameObject currentHole)
     {
-        // Prevent opening multiple minigames.
-        if (isOpen)
-            return;
 
-        // Create a panel if this hole doesn't have one.
-        if (!holes.ContainsKey(currentHole))
+        PlayerStateMachine.Instance.ChangeState(PlayerState.Disabled);
+        
+        if (isOpen == false && !holes.ContainsKey(currentHole))
         {
             // Use the default panel prefab.
             GameObject chosenPrefab = holePanelPrefab;
@@ -149,6 +147,9 @@ public class HoleMinigame : MonoBehaviour
                 // Ensure the gun renders in front of
                 // the dynamically created hole panel.
                 minigameGun.transform.SetAsLastSibling();
+                cursorParticles.activate();
+                isOpen = true;
+                holePanel.SetActive(true);
             }
         }
     }
@@ -188,6 +189,7 @@ public class HoleMinigame : MonoBehaviour
 
             // Hide the panel without destroying it.
             holePanel.SetActive(false);
+            cursorParticles.deactivate();
         }
 
         // Reset debugging flag.

@@ -6,6 +6,7 @@ using System.Linq;
 public class FlavourText : Interactable
 {
 
+    [TextArea(3,10)]
     public string flavourText;
 
     public override void interactWith(GameObject interactor) {
