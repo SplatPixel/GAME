@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{1058b13f-56b8-42ff-964d-3814946d0ca4}">
 		<property name="assetPath">
-			<value>rocket left.mp3</value>
+			<value>everything else/rocket left.mp3</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

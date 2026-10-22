@@ -43,6 +43,10 @@ public class JSDoor : Door
         if (!isShowing) {
             SetPopup(true);
             StateMachineGame.Instance.ChangeState(GameState.JSRoom);
+            AudioManager.Instance.PlayOneShot(
+                FMODEvents.instance.jumpscare,
+                transform.position
+            );            
         } else {
             SetPopup(false);
             StateMachineGame.Instance.RevertState();
@@ -57,10 +61,7 @@ public class JSDoor : Door
         popupImage.SetActive(show);
 
 
-        AudioManager.Instance.PlayOneShot(
-            FMODEvents.instance.jumpscare,
-            transform.position
-        );
+
     }
 
 //     private void OnTriggerEnter2D(Collider2D other)

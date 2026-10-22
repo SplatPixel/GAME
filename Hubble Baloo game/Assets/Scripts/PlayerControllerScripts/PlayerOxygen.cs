@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMODUnity;
+using FMOD.Studio;
 
 
 public class PlayerOxygen : MonoBehaviour
@@ -20,6 +22,11 @@ public class PlayerOxygen : MonoBehaviour
     private float invincibilityTimerMon = 0f;
     public float maxTimerMon = 1f;
 
+    //sound
+    [SerializeField]
+    private EventInstance oxygenFill;
+    private bool oxygenIncreasing = false;
+
 
     //STATES THAT DONT DEPLETE OXYGEN:
     private List<GameState> noDeplete = new List<GameState>{
@@ -38,11 +45,17 @@ public class PlayerOxygen : MonoBehaviour
     void Start()
     {
         oxygenBar.SetMaxValue(maxOxygen);
+
     }
 
     // Update is called once per frame
     void Update()
     {
+        //Debug.Log(oxygenIncreasing);
+       
+
+
+
 
         if(oxygen <= 0)
         {
@@ -63,6 +76,10 @@ public class PlayerOxygen : MonoBehaviour
                 if (invincibilityTimer >= maxTimer) {
                     changeOxygen(holeDamage, true);
                     invincibilityTimer = 0;
+                    AudioManager.Instance.PlayOneShot(
+                        FMODEvents.instance.hurt,
+                        transform.position
+                    );                    
                 }
             } else {
                 invincibilityTimer = 0;
@@ -94,6 +111,7 @@ public class PlayerOxygen : MonoBehaviour
                 oxygenBar.deactivateParticles();
             }
             changeOxygen(replenishPerSec);
+         
         }
     }
 
@@ -101,17 +119,25 @@ public class PlayerOxygen : MonoBehaviour
         if (other.CompareTag("Hole")) {
             if (!InMinigame())
             {
-                changeOxygen(holeDamage);
-                oxygenBar.damageParticles(holeDamage);
                 changeOxygen(holeDamage, true);
+                oxygenBar.damageParticles(holeDamage);
+                //changeOxygen(holeDamage, true);
+                timerOn = true;
+                AudioManager.Instance.PlayOneShot(
+                    FMODEvents.instance.hurt,
+                    transform.position
+                );
             }
-            timerOn = true;
         }
         if (other.CompareTag("Monster")) {
-            changeOxygen(monsterDamage);
-            oxygenBar.damageParticles(monsterDamage);
             changeOxygen(monsterDamage, true);
+            oxygenBar.damageParticles(monsterDamage);
+            //changeOxygen(monsterDamage, true);
             timerOnMon = true;
+            AudioManager.Instance.PlayOneShot(
+                FMODEvents.instance.roar,
+                transform.position
+            );
         }
         
 
@@ -124,6 +150,29 @@ public class PlayerOxygen : MonoBehaviour
 
     public void changeOxygen(float oxygenChange, bool showHurt = false)
     {
+
+        //audio stuff
+        //if (!oxygenIncreasing && oxygenChange > 0 && oxygen <= maxOxygen) {
+        //AudioManager.Instance.PlayMusic(oxygenFill);
+        //oxygenIncreasing = true; 
+        
+        //} else if (oxygenChange < 0) {
+
+        //oxygenIncreasing = false; 
+
+        //if(AudioManager.IsEventPlaying(oxygenFill)){
+        //AudioManager.Instance.StopMusic();
+        //}
+
+        //} else if (oxygen <= maxOxygen) {
+            
+        //if(AudioManager.IsEventPlaying(oxygenFill)){
+        //AudioManager.Instance.StopMusic();
+        //}
+        //}  
+
+
+        //changing values
         oxygen += oxygenChange;
         oxygen = Mathf.Clamp(oxygen, 0, maxOxygen); //just incase it goes over
 
@@ -133,6 +182,11 @@ public class PlayerOxygen : MonoBehaviour
         {
             spriteBlink.Blink();
         }
+
+
+
+
+
     }
 
     bool InMinigame()

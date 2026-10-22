@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{a767c061-1bc9-42de-ac84-37fe33337fb1}">
 		<property name="assetPath">
-			<value>meow.mp3</value>
+			<value>everything else/meow.mp3</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

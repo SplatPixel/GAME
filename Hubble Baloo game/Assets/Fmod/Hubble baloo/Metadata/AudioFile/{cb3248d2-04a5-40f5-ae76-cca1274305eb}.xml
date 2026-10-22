@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{cb3248d2-04a5-40f5-ae76-cca1274305eb}">
 		<property name="assetPath">
-			<value>purr.mp3</value>
+			<value>everything else/purr.mp3</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

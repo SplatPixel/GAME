@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{77917468-3b1b-4f9e-92ab-d8e7b5c64714}">
 		<property name="assetPath">
-			<value>gotcha bitch.mp3</value>
+			<value>everything else/gotcha bitch.mp3</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

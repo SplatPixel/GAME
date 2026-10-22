@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{6d9a713a-10e9-441a-980d-2a2a81f9989c}">
 		<property name="assetPath">
-			<value>door locked.mp3</value>
+			<value>everything else/door locked.mp3</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

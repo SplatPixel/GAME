@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{95cbdb2c-806a-4c4e-a282-024cea762c07}">
 		<property name="assetPath">
-			<value>key pickup.mp3</value>
+			<value>everything else/key pickup.mp3</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

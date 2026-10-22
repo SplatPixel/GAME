@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{1b4af466-891f-4b8f-9ab7-7edef9157ae2}">
+		<property name="name">
+			<value>lowbreath</value>
+		</property>
+		<relationship name="folder">
+			<destination>{986316a4-d119-40be-8a83-f4d5d7f7bbcf}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{9e0b8f88-8422-43dc-82f7-8f3b7d99cc20}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{9e0b8f88-8422-43dc-82f7-8f3b7d99cc20}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>4</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

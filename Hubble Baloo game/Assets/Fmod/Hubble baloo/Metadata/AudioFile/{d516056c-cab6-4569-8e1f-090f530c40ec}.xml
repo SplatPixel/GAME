@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{d516056c-cab6-4569-8e1f-090f530c40ec}">
 		<property name="assetPath">
-			<value>Ignorance.wav</value>
+			<value>everything else/Ignorance.wav</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMODUnity;
+using FMOD.Studio;
 
 public class chase_behaviour : MonoBehaviour
 {
@@ -19,11 +21,26 @@ public class chase_behaviour : MonoBehaviour
     private Vector3 prevPos;
     private float distanceTravelled;
 
+    //sound
+    [SerializeField]
+    private EventReference chasing;
+    private EventInstance chasingsong;
+    [SerializeField] float minDistance = 5f;
+    [SerializeField] float maxDistance = 20f;
+
+    [SerializeField]
+    private EventReference fine;
+    private EventInstance finesong;
+
+
     // Start is called before the first frame update
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         restingPos = transform.position;
+        //casually makes main song play through here
+        finesong = RuntimeManager.CreateInstance(fine);
+        finesong.start();      
     }
 
     // Update is called once per frame
@@ -34,6 +51,7 @@ public class chase_behaviour : MonoBehaviour
     
     void FixedUpdate() {
         prevPos = transform.position;
+        
         if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Chase) {
             if (timer == 0) {
                 startingPos = movementReference.transform.position;
@@ -42,6 +60,18 @@ public class chase_behaviour : MonoBehaviour
             if (!started && timer >= timeDelay) {
                 transform.position = startingPos;
                 started = true;
+                Debug.Log("i am chasing you rah");
+                chasingsong = RuntimeManager.CreateInstance(chasing);
+                chasingsong.setProperty(FMOD.Studio.EVENT_PROPERTY.MINIMUM_DISTANCE, minDistance);
+                chasingsong.setProperty(FMOD.Studio.EVENT_PROPERTY.MAXIMUM_DISTANCE, maxDistance);
+                FMODUnity.RuntimeManager.AttachInstanceToGameObject(chasingsong, transform, rb);
+                AudioManager.Instance.PlayMusic(chasingsong);
+                AudioManager.Instance.PlayOneShot(
+                    FMODEvents.instance.roar,
+                    transform.position
+                );
+                AudioManager.Instance.StopMusic(finesong);
+                
             }
             listTimes.Add(timer + timeDelay);
             targetRotations.Add(movementReference.transform.localRotation);
@@ -59,6 +89,7 @@ public class chase_behaviour : MonoBehaviour
             if (started) {
                 if (StateMachineGame.Instance.ReturnCurrentState() != GameState.Dialogue && StateMachineGame.Instance.ReturnCurrentState() != GameState.Cutscene) {
                     started = false;
+                    
                 }
             } else {
                 transform.position = restingPos;
@@ -66,6 +97,14 @@ public class chase_behaviour : MonoBehaviour
                 listTimes.Clear();
                 targetPositions.Clear();
                 targetRotations.Clear();
+
+                //audio
+                AudioManager.Instance.StopMusic(chasingsong);
+                //Debug.Log(AudioManager.IsEventPlaying(finesong));
+                if (!AudioManager.IsEventPlaying(finesong)){
+                    finesong.start();
+                }
+                
             }
         }
         distanceTravelled = Vector3.Distance(prevPos, transform.position);
@@ -74,4 +113,11 @@ public class chase_behaviour : MonoBehaviour
     public float getDistanceTravelled() {
         return distanceTravelled;
     }
+    void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawWireSphere(transform.position, minDistance);
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireSphere(transform.position, maxDistance);
+    }     
 }

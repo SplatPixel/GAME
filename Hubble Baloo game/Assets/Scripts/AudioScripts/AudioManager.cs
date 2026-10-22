@@ -33,21 +33,22 @@ public class AudioManager : MonoBehaviour
         RuntimeManager.PlayOneShot(sound, position);
     }
     // Starts background music
-    public void PlayMusic(EventReference music)
+    public void PlayMusic(EventInstance music)
     {
-        musicInstance = RuntimeManager.CreateInstance(music);
-        musicInstance.start();
+        //musicInstance = RuntimeManager.CreateInstance(music);
+        music.start();
     }
 
     // Stops background music
-    public void StopMusic()
+    public void StopMusic(EventInstance music)
     {
-        musicInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
-        musicInstance.release();
+        music.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
+        music.release();
     }
     public static bool IsEventPlaying(EventInstance eventInstance) //checks if event is playing without also stopping
     {
         eventInstance.getPlaybackState(out PLAYBACK_STATE state);
         return state != PLAYBACK_STATE.STOPPED && state != PLAYBACK_STATE.STOPPING;
     }    
+   
 }

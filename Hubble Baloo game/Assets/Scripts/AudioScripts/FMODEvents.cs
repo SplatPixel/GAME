@@ -49,13 +49,6 @@ public class FMODEvents : MonoBehaviour
     [field: SerializeField]
     public EventReference Vent { get; private set; } 
 
-    // Sounds used for combat/player stuff
-
-    [field: Header("Combat")]
-
-    // Sound for player movement
-    [field: SerializeField]
-    public EventReference moving { get; private set; }  //slightly bugged
 
     // Door sounds
     [field: SerializeField]
@@ -75,10 +68,27 @@ public class FMODEvents : MonoBehaviour
 
     // Foam
     [field: SerializeField]
-    public EventReference foamRefill { get; private set; } // bugged
+    public EventReference foamRefill { get; private set; }
 
     [field: SerializeField]
     public EventReference foamUse { get; private set; }  // bugged
+
+    // Sounds used for combat/player stuff
+
+    [field: Header("Player")]
+
+    // Sound for player movement
+    [field: SerializeField]
+    public EventReference moving { get; private set; }  //slightly bugged
+
+    [field: SerializeField]
+    public EventReference hurt { get; private set; }
+
+    [field: SerializeField]
+    public EventReference oxygenFill { get; private set; }
+
+    [field: SerializeField]
+    public EventReference gasp { get; private set; }
 
 
     // Music
@@ -87,11 +97,26 @@ public class FMODEvents : MonoBehaviour
 
     // Background music
     [field: SerializeField]
-    public EventReference Title { get; private set; } //bugged
+    public EventReference Title { get; private set; }
+
+    [field: SerializeField]
+    public EventReference fine { get; private set; }
+
+    [field: SerializeField]
+    public EventReference death { get; private set; }    
 
     // Scares
+
+    [field: Header("Scares")]
+
     [field: SerializeField]
-    public EventReference jumpscare { get; private set; }  //bugged
+    public EventReference jumpscare { get; private set; }
+
+    [field: SerializeField]
+    public EventReference chasing { get; private set; }
+
+    [field: SerializeField]
+    public EventReference roar { get; private set; }
 
     private void Awake()
     {
