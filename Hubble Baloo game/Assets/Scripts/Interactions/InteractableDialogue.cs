@@ -37,7 +37,7 @@ public class InteractableDialogue : Interactable
         string[] lines = csvFile.text.Split(new string[] {"\r\n", "\n"}, StringSplitOptions.None);
 
         for (int i = 1; i < lines.Length; i++) {
-            Debug.Log(lines[i]);
+            //Debug.Log(lines[i]);
             if (string.IsNullOrWhiteSpace(lines[i])) continue;
 
             string[] rowData = lines[i].Split(',');
@@ -53,8 +53,8 @@ public class InteractableDialogue : Interactable
         // {
         //     CutsceneDisplay.Instance.Show(cutsceneImage);
         // }
-        Debug.Log($"dialogue list: {dialogueList.Count}");
-        Debug.Log($"exhausted: {eDialogueList.Count}");
+        //Debug.Log($"dialogue list: {dialogueList.Count}");
+        //Debug.Log($"exhausted: {eDialogueList.Count}");
         // DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
         if (!dialogueExhausted) {
             DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList);

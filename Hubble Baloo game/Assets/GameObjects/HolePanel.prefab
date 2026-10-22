@@ -227,8 +227,22 @@ MonoBehaviour:
   width: 10
   height: 8
   tileSize: 16
+  tileResolution: 16
+  wireBackground: {fileID: 0}
+  foamTileTexture: {fileID: 0}
+  emptyColor: {r: 0.0627451, g: 0.21568628, b: 0.09411765, a: 1}
+  foamColor: {r: 0.33333334, g: 0.9019608, b: 0.35686275, a: 1}
   foamSpeed: 0.05
   fallSpeed: 0.001
   maxDistance: 2
+  foamCost: 10
+  randomizeShape: 1
   debugFlag: 0
   holeFilled: 0
+  foamUse:
+    Guid:
+      Data1: -566299183
+      Data2: 1230650697
+      Data3: 564358289
+      Data4: 1540774805
+    Path: event:/Interaction/foam/foam use

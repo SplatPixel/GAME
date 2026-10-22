@@ -3,6 +3,8 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using FMODUnity;
+using FMOD.Studio;
 
 public class HolePanelManager : MonoBehaviour
 {
@@ -99,6 +101,15 @@ public class HolePanelManager : MonoBehaviour
     // Foam resource consumed per newly filled tile.
     private float unitCost;
 
+
+    //somg
+    private bool usestarted = false;
+    [SerializeField] HoleMinigame minigame;
+
+    [SerializeField]
+    private EventReference foamUse;
+    private EventInstance usesong;    
+
     void Awake()
     {
         // Find the player and their foam resource.
@@ -115,6 +126,10 @@ public class HolePanelManager : MonoBehaviour
             playerFoam =
                 playerObject.GetComponent<PlayerFoam>();
         }
+        if (minigame == null){
+            minigame = FindObjectOfType<HoleMinigame>();
+        }
+                
 
         // Get the RawImage used to display the hole.
         // IMPORTANT: HoleImage must be the first child.
@@ -309,6 +324,8 @@ public class HolePanelManager : MonoBehaviour
         // Stop processing once the hole is repaired.
         if (holeFilled)
         {
+            AudioManager.Instance.StopMusic(usesong);
+            usestarted = false;
             return;
         }
 
@@ -316,7 +333,12 @@ public class HolePanelManager : MonoBehaviour
         if (Input.GetMouseButton(0))
         {
             foamTimer += Time.deltaTime;
-
+            if (!usestarted && minigame.isOpen){
+                //Debug.Log("reached");
+                usesong = RuntimeManager.CreateInstance(foamUse);
+                usesong.start();
+                usestarted = true;
+            }            
             // Add foam at the configured interval.
             if (foamTimer >= foamSpeed)
             {
@@ -329,6 +351,8 @@ public class HolePanelManager : MonoBehaviour
             // Reset the placement timer when released.
             foamTimer = 0f;
             debugFlag = false;
+            AudioManager.Instance.StopMusic(usesong);
+            usestarted = false;
         }
 
         // Update foam gravity.
@@ -346,6 +370,8 @@ public class HolePanelManager : MonoBehaviour
             holeFilled = true;
 
             Debug.Log("Hole filled!");
+            AudioManager.Instance.StopMusic(usesong);
+            usestarted = false;            
 
             // Correct small floating-point differences
             // in the player's remaining foam.

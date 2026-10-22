@@ -122,7 +122,7 @@
 			<value>5.1983673469387757</value>
 		</property>
 		<property name="volume">
-			<value>-12</value>
+			<value>-7.5</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{b5088464-7b82-4ef0-9922-8a589c5e1f16}</destination>
@@ -155,6 +155,9 @@
 		<property name="length">
 			<value>3.4742857142857133</value>
 		</property>
+		<property name="volume">
+			<value>6.5</value>
+		</property>
 		<relationship name="fadeOutCurve">
 			<destination>{f0c058bf-52c2-4898-9760-f378bf6a6b92}</destination>
 		</relationship>
@@ -169,6 +172,9 @@
 		<property name="length">
 			<value>3.056326530612246</value>
 		</property>
+		<property name="volume">
+			<value>10</value>
+		</property>
 		<relationship name="fadeInCurve">
 			<destination>{b8c744cd-c397-49ef-8680-ed93bb0c9f24}</destination>
 		</relationship>
@@ -180,6 +186,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{24a6aa8c-6005-4a44-bac4-61bc561661a1}">
+		<property name="volume">
+			<value>5.5</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>

@@ -24,13 +24,14 @@ public class chase_behaviour : MonoBehaviour
     //sound
     [SerializeField]
     private EventReference chasing;
-    private EventInstance chasingsong;
+    public EventInstance chasingsong;
     [SerializeField] float minDistance = 5f;
     [SerializeField] float maxDistance = 20f;
 
     [SerializeField]
     private EventReference fine;
-    private EventInstance finesong;
+    public EventInstance finesong;
+    private bool finestarted = false;
 
 
     // Start is called before the first frame update
@@ -40,7 +41,8 @@ public class chase_behaviour : MonoBehaviour
         restingPos = transform.position;
         //casually makes main song play through here
         finesong = RuntimeManager.CreateInstance(fine);
-        finesong.start();      
+        finesong.start();  
+        finestarted = true;    
     }
 
     // Update is called once per frame
@@ -71,6 +73,7 @@ public class chase_behaviour : MonoBehaviour
                     transform.position
                 );
                 AudioManager.Instance.StopMusic(finesong);
+                finestarted = false;
                 
             }
             listTimes.Add(timer + timeDelay);
@@ -101,8 +104,11 @@ public class chase_behaviour : MonoBehaviour
                 //audio
                 AudioManager.Instance.StopMusic(chasingsong);
                 //Debug.Log(AudioManager.IsEventPlaying(finesong));
-                if (!AudioManager.IsEventPlaying(finesong)){
+                if (!finestarted && StateMachineGame.Instance.ReturnCurrentState() != GameState.Death){
+                    Debug.Log("reached");
+                    finesong = RuntimeManager.CreateInstance(fine);
                     finesong.start();
+                    finestarted = true;
                 }
                 
             }

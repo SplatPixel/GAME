@@ -42,7 +42,7 @@ public class HoleMinigame : MonoBehaviour
     public bool debugFlag = false;
 
     // Tracks whether the minigame is open.
-    private bool isOpen = false;
+    public bool isOpen = false; //changed this from private, hopefully no coders suffer from audio decisions
 
     // NEW: Hide the gun when the game begins.
     void Start()

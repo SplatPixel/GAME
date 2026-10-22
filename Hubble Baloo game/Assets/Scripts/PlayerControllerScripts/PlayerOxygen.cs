@@ -24,8 +24,20 @@ public class PlayerOxygen : MonoBehaviour
 
     //sound
     [SerializeField]
-    private EventInstance oxygenFill;
+    private EventReference oxygenFill;
+    private EventInstance instoxygenFill;
+    [SerializeField]
+    private EventReference gasp;
+    private EventInstance instgasp;
     private bool oxygenIncreasing = false;
+    private bool fillstarted = false;
+    private int suffocateParam = 3;
+    private float lastFillTime;
+    [SerializeField] chase_behaviour chase;
+    [SerializeField]
+    private EventReference death;
+    public EventInstance deathsong;
+    private bool deathstarted = false;
 
 
     //STATES THAT DONT DEPLETE OXYGEN:
@@ -45,6 +57,11 @@ public class PlayerOxygen : MonoBehaviour
     void Start()
     {
         oxygenBar.SetMaxValue(maxOxygen);
+        deathstarted = false;
+        if (chase == null){
+            chase = FindObjectOfType<chase_behaviour>();
+        }
+            
 
     }
 
@@ -52,7 +69,13 @@ public class PlayerOxygen : MonoBehaviour
     void Update()
     {
         //Debug.Log(oxygenIncreasing);
-       
+        float timesincecall = Time.time - lastFillTime;
+
+        if (fillstarted && timesincecall >= 3f)
+        {
+            AudioManager.Instance.StopMusic(instoxygenFill);
+            fillstarted = false;
+        }       
 
 
 
@@ -62,6 +85,14 @@ public class PlayerOxygen : MonoBehaviour
             StateMachineGame.Instance.ChangeState(GameState.Death);
             gameOverScreen.Setup();
             gameObject.SetActive(false);
+            AudioManager.Instance.StopMusic(chase.finesong);
+            AudioManager.Instance.StopMusic(chase.chasingsong); 
+            if (!deathstarted){
+            Debug.Log("playing death song");
+            deathsong = RuntimeManager.CreateInstance(death);
+            deathsong.start();  
+            deathstarted = true;  
+            }          
         }
 
         if (InMinigame())
@@ -90,7 +121,12 @@ public class PlayerOxygen : MonoBehaviour
                 if (invincibilityTimerMon >= maxTimerMon) {
                     changeOxygen(monsterDamage, true);
                     invincibilityTimerMon = 0;
+                    AudioManager.Instance.PlayOneShot(
+                        FMODEvents.instance.hurt,
+                        transform.position
+                    );                    
                 }
+                
             }
         }
         
@@ -138,6 +174,10 @@ public class PlayerOxygen : MonoBehaviour
                 FMODEvents.instance.roar,
                 transform.position
             );
+            AudioManager.Instance.PlayOneShot(
+                FMODEvents.instance.hurt,
+                transform.position
+            );
         }
         
 
@@ -152,24 +192,33 @@ public class PlayerOxygen : MonoBehaviour
     {
 
         //audio stuff
-        //if (!oxygenIncreasing && oxygenChange > 0 && oxygen <= maxOxygen) {
-        //AudioManager.Instance.PlayMusic(oxygenFill);
-        //oxygenIncreasing = true; 
-        
-        //} else if (oxygenChange < 0) {
+        if (oxygenChange > 0 && oxygen <= (maxOxygen-1)) { //if player is filling
+            lastFillTime = Time.time;
+            if (!fillstarted){
+                //Debug.Log("reached");
+                instoxygenFill = RuntimeManager.CreateInstance(oxygenFill);
+                instoxygenFill.start();
+                fillstarted = true;
+                int suffocateParam = Mathf.FloorToInt((oxygen / 25) - 0.0001f);
 
-        //oxygenIncreasing = false; 
+                instgasp = RuntimeManager.CreateInstance(gasp);
+                instgasp.setParameterByName("lowbreath", suffocateParam);
+                instgasp.set3DAttributes(RuntimeUtils.To3DAttributes(transform.position));
+                instgasp.start();   
+                instgasp.release();          
 
-        //if(AudioManager.IsEventPlaying(oxygenFill)){
-        //AudioManager.Instance.StopMusic();
-        //}
+            }            
 
-        //} else if (oxygen <= maxOxygen) {
+        } else if (oxygen >= (maxOxygen-1)) { //if player is full
+
+            if (fillstarted){
+                //Debug.Log("reached");
+                AudioManager.Instance.StopMusic(instoxygenFill);
+                fillstarted = false;
+            }
             
-        //if(AudioManager.IsEventPlaying(oxygenFill)){
-        //AudioManager.Instance.StopMusic();
-        //}
-        //}  
+        }
+        
 
 
         //changing values

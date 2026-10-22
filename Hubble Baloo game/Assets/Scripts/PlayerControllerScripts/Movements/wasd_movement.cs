@@ -21,8 +21,12 @@ public class wasd_movement : MonoBehaviour
     private int running = 0;
 
     private EventInstance movementSound;
+    private bool soundstarted = false;
 
     private Rigidbody2D rb;
+
+
+
 
     // Start is called before the first frame update
     void Start()
@@ -66,7 +70,9 @@ public class wasd_movement : MonoBehaviour
 
 
             moveInput = 1f;
-            if (!AudioManager.IsEventPlaying(movementSound)){ // dont start the event if its already playing
+            if (!soundstarted){ // dont start the event if its already playing
+                soundstarted = true;
+                movementSound = RuntimeManager.CreateInstance(FMODEvents.instance.moving);
                 movementSound.start(); // start the event
             }
             
@@ -84,7 +90,9 @@ public class wasd_movement : MonoBehaviour
         else if (Input.GetKey(KeyCode.S))
         {
             moveInput = -1f;
-            if (!AudioManager.IsEventPlaying(movementSound)){ // dont start the event if its already playing
+            if (!soundstarted){ // dont start the event if its already playing
+                soundstarted = true;
+                movementSound = RuntimeManager.CreateInstance(FMODEvents.instance.moving);
                 movementSound.start(); // start the event
             }
             movementSound.setParameterByName("direction", 0f); //audio to move backward
@@ -99,8 +107,10 @@ public class wasd_movement : MonoBehaviour
         if (Input.GetKey(KeyCode.A))
         {
             turnInput += 1f;
-            if (!AudioManager.IsEventPlaying(movementSound)){ // dont start the event if its already playing
+            if (!soundstarted){ // dont start the event if its already playing
+                movementSound = RuntimeManager.CreateInstance(FMODEvents.instance.moving);
                 movementSound.start(); // start the event
+                soundstarted = true;
             }
             movementSound.setParameterByName("direction", 2f);
         }
@@ -108,13 +118,17 @@ public class wasd_movement : MonoBehaviour
         if (Input.GetKey(KeyCode.D))
         {
             turnInput -= 1f;
-            if (!AudioManager.IsEventPlaying(movementSound)){ // dont start the event if its already playing
+            if (!soundstarted){ // dont start the event if its already playing
+                movementSound = RuntimeManager.CreateInstance(FMODEvents.instance.moving);
                 movementSound.start(); // start the event
+                soundstarted = true;
             }
             movementSound.setParameterByName("direction", 1f);
         }
         if (!(Input.GetKey(KeyCode.D)) && !(Input.GetKey(KeyCode.A)) && !(Input.GetKey(KeyCode.S)) && !(Input.GetKey(KeyCode.W))){
             movementSound.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT); // stops event if nothing is pressed
+            soundstarted = false;
+            movementSound.release();
         }
     }
 
