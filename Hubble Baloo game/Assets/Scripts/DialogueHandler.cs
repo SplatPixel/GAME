@@ -36,10 +36,11 @@ public class DialogueHandler : MonoBehaviour
 
     //AUDIO ------bleeeeh---------------------------------
     [SerializeField] chase_behaviour chase;
+    [SerializeField] InteractableDialogue dialogue;
     [SerializeField]
     private EventReference izzy;
     public EventInstance izzysong;
-    private bool izzystarted = true;
+    private bool izzystarted = false;
     private bool finestarted = true; //seperate thing to fix a bug
 
     private void Awake() {
@@ -52,12 +53,16 @@ public class DialogueHandler : MonoBehaviour
         if (chase == null){
             chase = FindObjectOfType<chase_behaviour>();
         }
+        if (dialogue == null)
+        {
+            dialogue = FindObjectOfType<InteractableDialogue>();
+        }
     }
 
     void Update() {
         if (dialogueRunning) {
             //somg
-            if (!izzystarted){
+            if (!izzystarted && dialogue.izzydialogue){
                 izzysong = RuntimeManager.CreateInstance(izzy);
                 Debug.Log("starting somg");
                 izzysong.start();    
@@ -87,7 +92,8 @@ public class DialogueHandler : MonoBehaviour
             if (izzystarted){
                 Debug.Log("stopping somg");
                 AudioManager.Instance.StopMusic(izzysong);
-                izzystarted = false;  
+                izzystarted = false;
+                dialogue.izzydialogue = false;
                 if (!finestarted){
                     chase.finestarted = true;
                     chase.finesong = AudioManager.Instance.PlayMusic(chase.fine);
