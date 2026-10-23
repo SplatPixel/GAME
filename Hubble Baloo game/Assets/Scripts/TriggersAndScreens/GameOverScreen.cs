@@ -13,6 +13,7 @@ public class GameOverScreen : MonoBehaviour
     public BarUI foamBar;
     public VideoPlayer deathvideo;
     //public float delaybySeconds = 3f;
+    [SerializeField] PlayerOxygen oxygen;
 
     // Start is called before the first frame update
    public void Setup()
@@ -24,6 +25,10 @@ public class GameOverScreen : MonoBehaviour
         foamBar.clearParticles();
         //EnergyAmount.TextMeshProUGUI(false);
         deathvideo.Play();
+        if (oxygen == null){
+            oxygen = FindObjectOfType<PlayerOxygen>();
+        }
+        
     }
 
     public void RestartButton() { 
@@ -33,6 +38,7 @@ public class GameOverScreen : MonoBehaviour
         }
 
         {
+        AudioManager.Instance.StopMusic(oxygen.deathsong);
         SceneManager.LoadScene("Tech Demo Room");
         }
     }
@@ -45,6 +51,7 @@ public class GameOverScreen : MonoBehaviour
         }
 
         {
+        AudioManager.Instance.StopMusic(oxygen.deathsong);
         SceneManager.LoadScene("TitleScreen");
         }
 

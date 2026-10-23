@@ -37,9 +37,9 @@ public class chase_behaviour : MonoBehaviour
     [SerializeField] float maxDistance = 20f;
 
     [SerializeField]
-    private EventReference fine;
+    public EventReference fine;
     public EventInstance finesong;
-    private bool finestarted = false;
+    public bool finestarted = false;
 
 
     // Start is called before the first frame update
@@ -94,11 +94,12 @@ public class chase_behaviour : MonoBehaviour
                 transform.position = startingPos;
                 started = true;
                 Debug.Log("i am chasing you rah");
-                chasingsong = RuntimeManager.CreateInstance(chasing);
+
+                chasingsong = AudioManager.Instance.PlayMusic(chasing);
                 chasingsong.setProperty(FMOD.Studio.EVENT_PROPERTY.MINIMUM_DISTANCE, minDistance);
                 chasingsong.setProperty(FMOD.Studio.EVENT_PROPERTY.MAXIMUM_DISTANCE, maxDistance);
                 FMODUnity.RuntimeManager.AttachInstanceToGameObject(chasingsong, transform, rb);
-                AudioManager.Instance.PlayMusic(chasingsong);
+                
                 AudioManager.Instance.PlayOneShot(
                     FMODEvents.instance.roar,
                     transform.position
