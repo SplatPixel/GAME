@@ -1,61 +1,61 @@
 Speaker,Portrait,Dialogue
-Izzy,,Oh; thank god. You're okay.
-Arik,,Report?
-Duncan,,I got the handle and trigger.
-Arik,,Good. Did you encounter it?
-Duncan,,Yes; sir.
-Arik,,And what have you learned?
-Duncan,,It seems to... I think it's trying to mess with us. Mess with me.
-Duncan,," And when it didn't work, it..."
-Arik,,What; boy?
-Duncan,,It knows things. Stuff it shouldn't.
-Izzy,,Like what?
-Duncan,,...
-Izzy,,Is it...?
-Duncan,,Yeah.
-Izzy,,... I'm sorry.
-Arik,,So; it can't overpower the blast doors.
-Duncan,,It only forced me out because the laboratory door was busted. It can pry it open.  
-Duncan,,It moves in the floors. It can be anywhere.
-Izzy,,Oh Jesus. We're running out of time; aren't we?
-Duncan,,I don't think so.
-Arik,,Fuck.
-Izzy,,The distress signal won't be received for another thirty minutes; if we're lucky.
-Izzy,,We don't have a way of killing it now?
-Arik,,Not without the weapon. They made sure we wouldn't have guns on this ship.
-Izzy,,Well; one of us has to help Duncan then.
-Izzy,,I'll go. I'm quick in zero gravity.
-Arik,,No. You have no experience in combat. I'm going.
-Izzy,,What?
-Duncan,,Captain; I can do this--
-Arik,,We don't have time. Izzy is right. We aren't safe in here.
-Izzy,,What the fuck?
-Arik,,Duncan; I need you to grab an energy cell from the lab--
-Izzy,,Hey! Hey!
-Izzy,,What the hell is this? You're just leaving me in here?!
-Arik,,Izzy--
-Izzy,,No! This is bullshit!
-Duncan,,You could die out there--
-Izzy,,And you won't? Oh; whatever!
-Duncan,,We'll know what we are doing out there. This is our best option.
-Izzy,,Fuck that. I survived the Prytulok massacre. 
-Izzy,,My mother; father; and my siblings didn't.
-Duncan,,That isn't--
-Izzy,,Then what do you mean; Duncan?! 
-Izzy,,You're such a good man;  aren't you--ya' didn't kill some little kids and unarmed civilians.
-Izzy,,You just ran.
-Arik,,Enough; Izzy!
-Izzy,,Captain--
-Arik,,There is no tactical reason for you to leave this cockpit.
-Arik,,When the signal is received; you must respond to the connection.
-Arik,,Me and Duncan are our best shot at survival. End of discussion.
-Izzy,,... I...
-Izzy,,Why? Why me; out of everyone?
-Izzy,,I just...
-Duncan,,Izzy; please.
-Duncan,,Everything is going to be okay.
-Izzy,,... You better come back.
-Izzy,, I don't want to be the only one left...
-Izzy,,... not again.
-Arik,,"Duncan. I'll meet you in the lab when I'm finished. Get the energy cell, and this will all be over."
-Duncan,,Yes; sir.
+Izzy,worried,Oh; thank god. You're okay.
+Arik,neutral,Report?
+Duncan,neutraltalk,I got the handle and trigger.
+Arik,neutraltalk,Good. Did you encounter it?
+Duncan,worried,Yes; sir.
+Arik,neutraltalk,And what have you learned?
+Duncan,neutral,It seems to... I think it's trying to mess with us. Mess with me.
+Duncan,neutraltalk,And when it didn't work; it...
+Arik,neutral,What; boy?
+Duncan,worried,It knows things. Stuff it shouldn't.
+Izzy,neutraltalk,Like what?
+Duncan,worried,...
+Izzy,worried,Is it...?
+Duncan,neutraltalk,Yeah.
+Izzy,worried,... I'm sorry.
+Arik,worried,So; it can't overpower the blast doors.
+Duncan,neutral,It only forced me out because the mechanics room door was busted. It can pry it open.  
+Duncan,neutraltalk,It moves in the floors. It can be anywhere.
+Izzy,worried,Oh Jesus. We're running out of time; aren't we?
+Duncan,neutral,I think so.
+Arik,worried,Fuck.
+Izzy,neutral,The distress signal won't be received for another thirty minutes; if we're lucky.
+Izzy,neutraltalk,We don't have a way of killing it now?
+Arik,neutraltalk,Not without the weapon. They made sure we wouldn't have guns on this ship.
+Izzy,pissed,Well; one of us has to help Duncan then.
+Izzy,neutraltalk,I'll go. I'm quick in zero gravity.
+Arik,neutral,No. You have no experience in combat. I'm going.
+Izzy,pissed,What?
+Duncan,neutraltalk,Captain; I can do this--
+Arik,neutraltalk,We don't have time. Izzy is right. We aren't safe in here.
+Izzy,pissed,What the fuck?
+Arik,neutral,Duncan; I need you to grab an energy cell from the lab--
+Izzy,yelling,Hey! Hey!
+Izzy,yelling,What the hell is this? You're just leaving me in here?!
+Arik,neutraltalk,Izzy--
+Izzy,yelling,No! This is bullshit!
+Duncan,neutraltalk,You could die out there--
+Izzy,pissed,And you won't? Oh; whatever!
+Duncan,neutraltalk,We'll know what we are doing out there. This is our best option.
+Izzy,pissed,Fuck that. I survived the Prytulok massacre. 
+Izzy,yelling,My mother; father; and my siblings didn't.
+Duncan,worried,That isn't--
+Izzy,yelling,Then what do you mean; Duncan?! 
+Izzy,yelling,You're such a good man;  aren't you--ya' didn't kill some little kids and unarmed civilians.
+Izzy,worried,You just ran.
+Arik,pissed,Enough; Izzy!
+Izzy,pissed,Captain--
+Arik,pissed,There is no tactical reason for you to leave this cockpit.
+Arik,neutraltalk,When the signal is received; you must respond to the connection.
+Arik,pissed,Me and Duncan are our best shot at survival. End of discussion.
+Izzy,worried,... I...
+Izzy,sad,Why? Why me; out of everyone?
+Izzy,sad,I just...
+Duncan,neutral,Izzy; please.
+Duncan,worried,Everything is going to be okay.
+Izzy,worried,... You better come back.
+Izzy,sad, I don't want to be the only one left...
+Izzy,sad,... not again.
+Arik,neutral,Duncan. I'll meet you in the lab when I'm finished. Get the energy cell; and this will all be over.
+Duncan,neutral,Yes; sir.
