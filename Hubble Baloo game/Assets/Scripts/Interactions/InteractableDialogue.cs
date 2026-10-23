@@ -23,7 +23,6 @@ public class InteractableDialogue : Interactable
     {
         type = "Dialogue";
         if (csvFile != null) {
-            Debug.Log("running csv reader");
             ReadCSV(csvFile, nameList, dialogueList, emotionList);
         } else {
             Debug.Log("Please put a csv file in the dialogue");
