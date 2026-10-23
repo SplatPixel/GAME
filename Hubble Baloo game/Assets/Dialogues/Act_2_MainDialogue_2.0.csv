@@ -1,48 +1,48 @@
 Speaker,Portrait,Dialogue
-Duncan,,Captain?
-Arik,,Duncan.
-Duncan,,Did you get it?
-Arik,,I did.
-Duncan,,Okay; good. Let's get this thing together.
-Duncan,,Did you--
-Arik,,Duncan.
-Duncan,,What...?
-Duncan,,Are you alright?
-Arik,,...
-Arik,,I'm sorry; Duncan.
-Arik,,You did the right thing back in Prytulok.
-Arik,,When I read your file; I knew you had.
-Arik,,It's a damn shame that's what put you... here. All the way out here.
-Duncan,,Captain--I don't... I don't understand.
-Duncan,,What the hell is this?
-Arik,,Ah... I shouldn't be so hard on you; son. 
-Arik,,No one can blame you for running. 
-Arik,,We're all running from something.
-Arik,,That's why you're here instead of in a mass grave with the rest of the condemned.
-Duncan,,Please don't apologize. It's your job.
-Duncan,,You have to be hard on me. Even if...
-Arik,,If...?
-Duncan,,... The men I called brothers; they obeyed those orders.
-Arik,,How did you feel when the flares were fired?
-Duncan,,Terrified.
-Arik,,The flares that declare a battlefield.
-Duncan,,There were only civilians there. I couldn't do it.
-Duncan,,But they still...
-Arik,,I know.
-Duncan,,How couldn't bring myself to...
-Duncan,,And when I learned Izzy was from there; I...
-Arik,,I know; son. I know.
-Duncan,,You hated me the moment I got on this ship.
-Duncan,,I don't blame you.
-Arik,,Is that why you came out here?
-Duncan,,Sorry?
-Arik,,To die. 
-Arik,,You knew this wasn't a second chance.
-Duncan,,Captain--
-Arik,,Why do you want to kill yourself?
-Duncan,,...!
-Arik,,Duncan...? Answer...!
-Duncan,,What are you--
-Arik,,Why are you running from it?
-Arik,,DUNCAN--!
-Duncan,,You're not Arik--!
+Duncan,neutraltalk,Captain?
+Arik,shadow,Duncan.
+Duncan,neutraltalk,Did you get it?
+Arik,shadow,I did.
+Duncan,smirk,Okay; good. Let's get this thing together.
+Duncan,neutraltalk,Did you--
+Arik,shadow,Duncan.
+Duncan,pissed,What...?
+Duncan,worried,Are you alright?
+Arik,shadow,...
+Arik,shadow,I'm sorry; Duncan.
+Arik,shadow,You did the right thing back in Prytulok.
+Arik,shadow,When I read your file; I knew you had.
+Arik,shadow,It's a damn shame that's what put you... here. All the way out here.
+Duncan,worried,Captain--I don't... I don't understand.
+Duncan,pissed,What the hell is this?
+Arik,shadow,Ah... I shouldn't be so hard on you; son. 
+Arik,shadow,No one can blame you for running. 
+Arik,shadow,We're all running from something.
+Arik,shadow,That's why you're here instead of in a mass grave with the rest of the condemned.
+Duncan,neutral,Please don't apologize. It's your job.
+Duncan,holdingback,You have to be hard on me. Even if...
+Arik,shadow,If...?
+Duncan,worried,... The men I called brothers; they obeyed those orders.
+Arik,shadow,How did you feel when the flares were fired?
+Duncan,holdingback,Terrified.
+Arik,shadow,The flares that declare a battlefield.
+Duncan,holdingback,There were only civilians there. I couldn't do it.
+Duncan,worried,But they still...
+Arik,shadow,I know.
+Duncan,pissed,How couldn't bring myself to...
+Duncan,worried,And when I learned Izzy was from there; I...
+Arik,shadow,I know; son. I know.
+Duncan,neutral,You hated me the moment I got on this ship.
+Duncan,worried,I don't blame you.
+Arik,shadow,Is that why you came out here?
+Duncan,pissed,Sorry?
+Arik,shadow,To die. 
+Arik,shadow,You knew this wasn't a second chance.
+Duncan,worried,Captain--
+Arik,shadow,Why do you want to kill yourself?
+Duncan,worried,...!
+Arik,shadow,Duncan...? Answer...!
+Duncan,worried,What are you--
+Arik,shadow,Why are you running from it?
+Arik,shadow,DUNCAN--!
+Duncan,worried,You're not Arik--!
