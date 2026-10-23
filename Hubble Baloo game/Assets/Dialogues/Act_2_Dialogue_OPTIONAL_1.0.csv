@@ -1,7 +1,7 @@
 Speaker,Portrait,Dialogue
-Izzy,neutral,What are you still doing here?
+Izzy,pissed,What are you still doing here?
 Duncan,worried,I just want you to be okay.
-Duncan,worried,We aren't trying to trap you in here.
+Duncan,holdingback,We aren't trying to trap you in here.
 Izzy,neutral,Why?
 Duncan,neutral,Izzy; please...
 Izzy,worried,...
@@ -11,9 +11,9 @@ Duncan,neutral,I get it.
 Izzy,neutraltalk,You know; you are a good man.
 Izzy,neutraltalk,I really believe that.
 Izzy,sad,Lyra especially. There wasn't a moment when she didn't talk about what you taught her. 
-Izzy,sad,You taught her what she missed out on; back on earth.
+Izzy,sad,You taught her what she missed out on; back on Earth.
 Izzy,worried,God... her smile. How you two bickered; picking on you like an older brother.
-Duncan,neutral,...
+Duncan,holdingback,...
 Izzy,worried,Duncan; this might be our last hours alive.
 Izzy,pissed,We won't get another chance.
 Izzy,worried,When you fly through those doors...
