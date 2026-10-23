@@ -160,7 +160,11 @@
                 alert(message);
               });
             };
-
+      function syncSize() {
+        setTimeout(() => window.dispatchEvent(new Event("resize")), 50);
+      }
+      document.addEventListener("fullscreenchange", syncSize);
+      document.addEventListener("webkitfullscreenchange", syncSize);
       document.body.appendChild(script);
 
     </script>
