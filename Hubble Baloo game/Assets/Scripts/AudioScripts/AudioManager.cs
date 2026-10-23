@@ -33,10 +33,11 @@ public class AudioManager : MonoBehaviour
         RuntimeManager.PlayOneShot(sound, position);
     }
     // Starts background music
-    public void PlayMusic(EventInstance music)
+    public EventInstance PlayMusic(EventReference music)
     {
-        //musicInstance = RuntimeManager.CreateInstance(music);
-        music.start();
+        EventInstance musicInstance = RuntimeManager.CreateInstance(music);
+        musicInstance.start();
+        return musicInstance;
     }
 
     // Stops background music

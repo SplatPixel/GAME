@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using FMODUnity;
+using FMOD.Studio;
 
 /// <summary>
 /// An inline struct to convert name and emotion to image
@@ -31,6 +33,15 @@ public class DialogueHandler : MonoBehaviour
     [SerializeField] private KeyCode interactKey = KeyCode.E;
     [SerializeField] private Image dialogueImage;
 
+
+    //AUDIO ------bleeeeh---------------------------------
+    [SerializeField] chase_behaviour chase;
+    [SerializeField]
+    private EventReference izzy;
+    public EventInstance izzysong;
+    private bool izzystarted = true;
+    private bool finestarted = true; //seperate thing to fix a bug
+
     private void Awake() {
         if (Instance != null && Instance != this) {
             Destroy(gameObject);
@@ -38,10 +49,28 @@ public class DialogueHandler : MonoBehaviour
         }
         Instance = this;
         dialogueImage.gameObject.SetActive(false);
+        if (chase == null){
+            chase = FindObjectOfType<chase_behaviour>();
+        }
     }
 
     void Update() {
         if (dialogueRunning) {
+            //somg
+            if (!izzystarted){
+                izzysong = RuntimeManager.CreateInstance(izzy);
+                Debug.Log("starting somg");
+                izzysong.start();    
+                izzystarted = true;   
+                if (chase.finestarted) {
+                    AudioManager.Instance.StopMusic(chase.finesong);
+                    finestarted = false;
+                }             
+            }
+
+
+
+            //stuff      
             if (firstLine) {
                 NextLine();
                 firstLine = false;
@@ -54,6 +83,17 @@ public class DialogueHandler : MonoBehaviour
                     dialogueComponent.text = currentLine;
                 }
             }
+        } else {
+            if (izzystarted){
+                Debug.Log("stopping somg");
+                AudioManager.Instance.StopMusic(izzysong);
+                izzystarted = false;  
+                if (!finestarted){
+                    chase.finestarted = true;
+                    chase.finesong = AudioManager.Instance.PlayMusic(chase.fine);
+                }
+             
+            }           
         }
     }
 

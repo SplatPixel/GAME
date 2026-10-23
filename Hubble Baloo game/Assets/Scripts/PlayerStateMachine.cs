@@ -44,9 +44,12 @@ public class PlayerStateMachine : MonoBehaviour
     private bool RunHeld() => Input.GetKey(KeyCode.W) && Input.GetKey(KeyCode.LeftShift);
     private bool BackwardsKeyHeld() => Input.GetKey(KeyCode.S);
 
+    void Awake(){
+        Instance = this;
+    }
+    
     void Start()
     {
-        Instance = this;
         EnterState(current);
 
         movement = player.GetComponent<wasd_movement>();
