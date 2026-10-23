@@ -7,10 +7,14 @@ using FMODUnity;
 
 public class ClickChecker : MonoBehaviour
 {
+
+    private bool tabbedin = false;
     // Start is called before the first frame update
-    void Start()
+    IEnumerator Start()
     {
-        
+        while (!RuntimeManager.HaveAllBanksLoaded) //sticks the entire process in a loop until the banks are loaded so event code can be valid
+            yield return null;
+
     }
 
     [SerializeField] TitleMusic titleMusic;
@@ -18,11 +22,15 @@ public class ClickChecker : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
         if (Input.anyKeyDown)
         {
-
-            SceneManager.LoadScene("Tech Demo Room");
-            titleMusic.PlayButtonSound();
+            if (tabbedin)
+            {
+                SceneManager.LoadScene("Tech Demo Room");
+                titleMusic.PlayButtonSound();
+            }
+            tabbedin = true;
         }
     }
 }
