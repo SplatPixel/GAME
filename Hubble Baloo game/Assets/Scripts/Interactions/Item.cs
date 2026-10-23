@@ -65,6 +65,13 @@ public class Item : Interactable
                 transform.position
             );
 
+            List<string> dialogue = new List<string>();
+            List<string> names = new List<string>();
+            List<string> emotions = new List<string>();
+            dialogue.Add($"You got a {itemName}.");
+            names.Add("");
+            emotions.Add("");
+            DialogueHandler.Instance.DisplayDialogue(dialogue, names, emotions);
             inventory.addToInventory(this);
         }
     }
