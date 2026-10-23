@@ -1,6 +1,8 @@
 using System.Linq;
 using System.Reflection;
+#if UNITY_EDITOR
 using UnityEditor;
+#endif
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 
@@ -65,6 +67,7 @@ public class ShadowCaster2DCreator : MonoBehaviour
 	}
 }
 
+#if UNITY_EDITOR
 [CustomEditor(typeof(ShadowCaster2DCreator))]
 public class ShadowCaster2DTileMapEditor : Editor
 {
@@ -89,4 +92,4 @@ public class ShadowCaster2DTileMapEditor : Editor
 	}
 
 }
-
+#endif
