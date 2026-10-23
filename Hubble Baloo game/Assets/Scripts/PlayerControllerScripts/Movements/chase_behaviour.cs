@@ -17,9 +17,17 @@ public class chase_behaviour : MonoBehaviour
     private float timer = 0f;
     private bool started = false;
     private Vector3 startingPos;
+    private Quaternion startingRot;
     private Vector3 restingPos;
     private Vector3 prevPos;
     private float distanceTravelled;
+
+    [SerializeField] private List<Sprite> spawnSprites;
+    private GameObject spawnAnim;
+    private SpriteRenderer spawnerSpriteRenderer;
+    private float spawnAnimTimer = 0;
+    private float spawnAnimMaxTimer;
+    private int spawnAnimIndex = 0;
 
     //sound
     [SerializeField]
@@ -39,16 +47,31 @@ public class chase_behaviour : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         restingPos = transform.position;
+        spawnAnimMaxTimer = timeDelay/(float)(spawnSprites.Count);
         //casually makes main song play through here
         finesong = RuntimeManager.CreateInstance(fine);
         finesong.start();  
-        finestarted = true;    
+        finestarted = true;
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        if (spawnAnim != null) {
+            if (StateMachineGame.Instance.ReturnCurrentState() != GameState.Chase || timer >= timeDelay) {
+                Destroy(spawnAnim);
+            } else {
+                spawnAnimTimer += Time.deltaTime;
+                if (spawnAnimTimer >= spawnAnimMaxTimer) {
+                    spawnAnimTimer = 0;
+                    spawnAnimIndex++;
+                    if (spawnAnimIndex >= spawnSprites.Count) {
+                        spawnAnimIndex = spawnSprites.Count - 1;
+                    }
+                }
+                spawnerSpriteRenderer.sprite = spawnSprites[spawnAnimIndex];
+            }
+        }
     }
     
     void FixedUpdate() {
@@ -57,6 +80,14 @@ public class chase_behaviour : MonoBehaviour
         if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Chase) {
             if (timer == 0) {
                 startingPos = movementReference.transform.position;
+                startingRot = movementReference.transform.rotation;
+                spawnAnim = new GameObject("SpawnAnim");
+                spawnAnim.transform.position = startingPos;
+                spawnAnim.transform.rotation = startingRot;
+                spawnerSpriteRenderer = spawnAnim.AddComponent<SpriteRenderer>();
+                spawnerSpriteRenderer.sprite = spawnSprites[0];
+                spawnerSpriteRenderer.sortingOrder = 5;
+                spawnAnimIndex = 0;
             }
             timer += Time.fixedDeltaTime;
             if (!started && timer >= timeDelay) {
