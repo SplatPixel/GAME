@@ -130,6 +130,7 @@ protected void TryUseKey(GameObject interactor)
     {
         if (interactor.TryGetComponent<Inventory>(out Inventory inventory) && inventory.search(keyNeeded) >= keyAmount)
         {
+            inventory.removeItem(keyNeeded);
             isUnlocked = true;
             // doorOpen = true;
             List<string> dialogue = new List<string>();

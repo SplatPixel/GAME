@@ -16,8 +16,8 @@ public class FlavourText : Interactable
         for (int i = 0; i < dialogueList.Count; i++) {
             nameList.Add("");
         }
-        for (int i = 0; i < emotionList.Count; i++) {
-            nameList.Add("");
+        for (int i = 0; i < dialogueList.Count; i++) {
+            emotionList.Add("");
         }
         DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList);
     }
