@@ -29841,6 +29841,7 @@ GameObject:
   - component: {fileID: 585447884}
   - component: {fileID: 585447883}
   - component: {fileID: 585447882}
+  - component: {fileID: 585447886}
   m_Layer: 0
   m_Name: IZZY
   m_TagString: Untagged
@@ -29965,6 +29966,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1507786807}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &585447886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 585447881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f655bed7f5289f4d9757ccaf4911497, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  csvFile: {fileID: 0}
+  whosTalking: {fileID: 0}
+  textComponent: {fileID: 0}
+  textSpeed: 0.1
+  interactKey: 101
 --- !u!1001 &588276371
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -77258,10 +77276,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueHeads:
   - name: Izzy
-    emotion: netrual
+    emotion: neutral
     head: {fileID: -1567539404, guid: 17a9558c61bd04c4db07fb4bd93e1806, type: 3}
   - name: Izzy
-    emotion: netrualtalk
+    emotion: neutraltalk
     head: {fileID: 460602508, guid: 17a9558c61bd04c4db07fb4bd93e1806, type: 3}
   - name: Izzy
     emotion: pissed
@@ -77272,6 +77290,36 @@ MonoBehaviour:
   - name: Izzy
     emotion: smirk
     head: {fileID: -1827312732, guid: 17a9558c61bd04c4db07fb4bd93e1806, type: 3}
+  - name: Duncan
+    emotion: neutral
+    head: {fileID: 378796625, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+  - name: Duncan
+    emotion: neutraltalk
+    head: {fileID: -349753783, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+  - name: Duncan
+    emotion: pissed
+    head: {fileID: -238051754, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+  - name: Duncan
+    emotion: worried
+    head: {fileID: 523789883, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+  - name: Duncan
+    emotion: smirk
+    head: {fileID: 378796625, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+  - name: Arik
+    emotion: neutral
+    head: {fileID: 137936959, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+  - name: Arik
+    emotion: neutraltalk
+    head: {fileID: -409705305, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+  - name: Arik
+    emotion: pissed
+    head: {fileID: 1791866394, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+  - name: Arik
+    emotion: worried
+    head: {fileID: -2101388861, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+  - name: Arik
+    emotion: annoyed
+    head: {fileID: -1392032745, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
   nameComponent: {fileID: 1073108051504554294}
   dialogueComponent: {fileID: 3077707150011268673}
   textSpeed: 0.06
@@ -100365,7 +100413,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 93.38857, y: -32.00001}
+  m_AnchoredPosition: {x: 93.38857, y: -32.000042}
   m_SizeDelta: {x: 192, y: 64}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3063075571842613573
@@ -102735,7 +102783,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 110.09856, y: -31.999968}
+  m_AnchoredPosition: {x: 110.09853, y: -31.999956}
   m_SizeDelta: {x: 192, y: 64}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!224 &8780190130865380929
