@@ -68,8 +68,11 @@ public class StateMachineGame : MonoBehaviour
     void Awake()
     {   
         Instance = this;
-        ApplyRules(currentState);
         //OnEnterState(currentState);
+    }
+
+    void Start(){
+        ApplyRules(currentState);
     }
 
     void Update()
