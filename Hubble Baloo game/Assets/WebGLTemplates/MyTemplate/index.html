@@ -153,13 +153,30 @@
                 };
 #endif
                 fullscreenButton.onclick = () => {
-                  document.querySelector("#unity-container").requestFullscreen();
+                  var c = document.querySelector("#unity-container");
+                  (c.requestFullscreen || c.webkitRequestFullscreen).call(c);
                 };
               }).catch((message) => {
                 alert(message);
               });
             };
-
+      function fitCanvas() {
+        if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) return;
+        var w = window.innerWidth, h = window.innerHeight;
+        var isFull = document.fullscreenElement || document.webkitFullscreenElement ||
+                    (w >= screen.width - 2);
+        if (isFull) {
+          var cw = Math.min(w, h * 16 / 9);
+          canvas.style.width = cw + "px";
+          canvas.style.height = (cw * 9 / 16) + "px";
+        } else {
+          canvas.style.width = "{{{ WIDTH }}}px";
+          canvas.style.height = "{{{ HEIGHT }}}px";
+        }
+      }
+      window.addEventListener("resize", fitCanvas);
+      document.addEventListener("fullscreenchange", fitCanvas);
+      document.addEventListener("webkitfullscreenchange", fitCanvas);
       document.body.appendChild(script);
 
     </script>

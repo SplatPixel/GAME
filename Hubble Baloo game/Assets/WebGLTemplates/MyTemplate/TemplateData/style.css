@@ -35,3 +35,6 @@ body { padding: 0; margin: 0 }
 #unity-container:fullscreen #unity-footer {
   display: none;
 }
+#unity-container:-webkit-full-screen { position: fixed !important; left: 0 !important; top: 0 !important; transform: none !important; width: 100vw; height: 100vh; background: black; display: flex; align-items: center; justify-content: center; }
+#unity-container:-webkit-full-screen #unity-canvas { width: min(100vw, calc(100vh * 16 / 9)) !important; height: min(100vh, calc(100vw * 9 / 16)) !important; }
+#unity-container:-webkit-full-screen #unity-footer { display: none; }
