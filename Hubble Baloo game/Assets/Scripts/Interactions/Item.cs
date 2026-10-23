@@ -49,6 +49,7 @@ public class Item : Interactable
     }
 
     public override void interactWith(GameObject interactor)
+    
     {
         if (interactor.TryGetComponent<Inventory>(out Inventory inventory))
         {
