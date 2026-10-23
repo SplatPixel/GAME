@@ -75,28 +75,28 @@ public class StateMachineGame : MonoBehaviour
         ApplyRules(currentState);
     }
 
-    void Update()
-    {   
-        //Switches between Acts 
+    // void Update()
+    // {   
+    //     //Switches between Acts 
 
-        //ACCESS INVENTORY OF PLAYER
-        yarnCount = PlayerStateMachine.Instance.inventory.search("YARN");
-        deviceParts = PlayerStateMachine.Instance.inventory.search("DEVICEPART");
+    //     //ACCESS INVENTORY OF PLAYER
+    //     yarnCount = PlayerStateMachine.Instance.inventory.search("YARN");
+    //     deviceParts = PlayerStateMachine.Instance.inventory.search("DEVICEPART");
 
-        // if (deviceParts == 0) // add another condition for if player is in hub 
-        // {
-        //     ChangeAct(Act.ActOne);
-        // }
-        if (deviceParts == 0)// add another condition for if player is in hub 
-        {
-            ChangeAct(Act.ActTwo);
-        }
-        else if (deviceParts == 1)// add another condition for if player is in hub 
-        {
-            ChangeAct(Act.ActThree);
-        }
+    //     // if (deviceParts == 0) // add another condition for if player is in hub 
+    //     // {
+    //     //     ChangeAct(Act.ActOne);
+    //     // }
+    //     if (deviceParts == 0)// add another condition for if player is in hub 
+    //     {
+    //         ChangeAct(Act.ActTwo);
+    //     }
+    //     else if (deviceParts == 1)// add another condition for if player is in hub 
+    //     {
+    //         ChangeAct(Act.ActThree);
+    //     }
 
-    }
+    // }
 
     public void RevertState()
     {
@@ -128,8 +128,30 @@ public class StateMachineGame : MonoBehaviour
         //Debug.Log("rules applied HAHA");
 
         ApplyRules(currentState);
+        if (next == GameState.Hub) RefreshAct();
         
         //OnEnterState(currentState);
+    }
+
+    public void RefreshAct(){
+        // If player is back in hub and has collected the device part the act will change
+        //if (currentAct == Act.Tutorial) return;   // ended by the title screen, not parts
+
+        int parts = PlayerStateMachine.Instance.inventory.search("DEVICEPART");
+
+        // CHNAGE VALUES AFTER VERTICAL SLICE
+        if (parts >= 1)
+        {
+            ChangeAct(Act.ActThree);
+        }
+        else if (parts == 0)
+        {
+            ChangeAct(Act.ActTwo);
+        }
+        // else
+        // {
+        //     ChangeAct(Act.ActOne);
+        // }
     }
 
     public void ChangeAct(Act next)
