@@ -8,6 +8,7 @@ using FMOD.Studio;
 public class JournalScript : Interactable
 {
     public TextMeshProUGUI textBox;
+    [TextArea(3,10)]
     public string words = "HAI";
     private bool isActive = false;
     public GameObject journalPanel;

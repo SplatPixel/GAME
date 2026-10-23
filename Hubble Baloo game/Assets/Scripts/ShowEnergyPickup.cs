@@ -16,10 +16,14 @@ public class ShowEnergyPickup : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (player.TryGetComponent<Inventory>(out Inventory inventory)) {
-            energyPickupAmount.text = $"{inventory.search("EnergyPickup")}";
+        if (player.TryGetComponent<Inventory>(out Inventory inventory) && StateMachineGame.Instance.ReturnCurrentState() != GameState.Death) {
+            int temp = inventory.search("EnergyPickup");
+            energyPickupAmount.text = $"{temp}"; 
+            if (temp <= 0){
+                energyPickupAmount.text = "";
+            }
         } else {
-            energyPickupAmount.text = "0";
+            energyPickupAmount.text = "";
         }
     }
 }

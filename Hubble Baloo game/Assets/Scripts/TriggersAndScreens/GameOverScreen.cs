@@ -8,11 +8,11 @@ using static UnityEngine.ParticleSystem;
 
 public class GameOverScreen : MonoBehaviour
 {
-
+    //public ShowEnergyPickup EnergyAmount;
     public BarUI oxygenBar;
     public BarUI foamBar;
     public VideoPlayer deathvideo;
-    public float delaybySeconds = 3f;
+    //public float delaybySeconds = 3f;
 
     // Start is called before the first frame update
    public void Setup()
@@ -22,6 +22,7 @@ public class GameOverScreen : MonoBehaviour
         oxygenBar.clearParticles();
         foamBar.deactivateParticles();
         foamBar.clearParticles();
+        //EnergyAmount.TextMeshProUGUI(false);
         deathvideo.Play();
     }
 
