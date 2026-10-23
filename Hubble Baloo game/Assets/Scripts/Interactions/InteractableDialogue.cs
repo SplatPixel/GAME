@@ -14,6 +14,7 @@ public class InteractableDialogue : Interactable
     private List<string> eDialogueList = new List<string>();
     private List<string> eEmotionList = new List<string>();
     private bool dialogueExhausted = false;
+    public bool izzydialogue = true;
     
 
     [SerializeField] private Sprite monsterImage;
@@ -35,15 +36,21 @@ public class InteractableDialogue : Interactable
     void ReadCSV(TextAsset csvFile, List<string> nameList, List<string> dialogueList, List<string> emotionList) {
         string[] lines = csvFile.text.Split(new string[] {"\r\n", "\n"}, StringSplitOptions.None);
 
+        izzydialogue = false;
         for (int i = 1; i < lines.Length; i++) {
             //Debug.Log(lines[i]);
             if (string.IsNullOrWhiteSpace(lines[i])) continue;
+
 
             string[] rowData = lines[i].Split(',');
             rowData[2] = rowData[2].Replace(";",",");
             nameList.Add(rowData[0]);
             emotionList.Add(rowData[1]);
             dialogueList.Add(rowData[2]);
+            if (rowData[0] == "Izzy")
+            {
+                izzydialogue = true;
+            }
         }
     }
 
