@@ -34,6 +34,7 @@ public class JSDialogueHandler : MonoBehaviour
     public EventInstance izzysong;
     private bool izzystarted = false;
     private bool finestarted = true; //seperate thing to fix a bug
+    private bool jsplayed = false; 
 
     private void Awake() {
         if (Instance != null && Instance != this) {
@@ -104,6 +105,16 @@ public class JSDialogueHandler : MonoBehaviour
         if (isShowing){
             StateMachineGame.Instance.ChangeState(GameState.MonsterDialogue);
             jSImage.SetActive(true);
+
+
+            //audios
+            if (!jsplayed){
+                AudioManager.Instance.PlayOneShot(
+                    FMODEvents.instance.jumpscare,
+                    transform.position
+                ); 
+            }
+           jsplayed = true;
         }
     }
 
