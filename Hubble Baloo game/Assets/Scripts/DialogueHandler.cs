@@ -88,6 +88,9 @@ public class DialogueHandler : MonoBehaviour
                     dialogueComponent.text = currentLine;
                 }
             }
+            if (Input.GetKeyDown(KeyCode.C)) {
+                skipDialogue();
+            }
         } else {
             if (izzystarted){
                 Debug.Log("stopping somg");
@@ -159,6 +162,20 @@ public class DialogueHandler : MonoBehaviour
         }
         Debug.Log(dialogueQueue.Count);
         dialogueRunning = true;
+    }
+
+    private void skipDialogue() {
+        StopAllCoroutines();
+        while(dialogueQueue.Count > 0) {
+            dialogueQueue.Dequeue();
+        }
+        while(namesQueue.Count > 0) {
+            namesQueue.Dequeue();
+        }
+        while(emotionsQueue.Count > 0) {
+            emotionsQueue.Dequeue();
+        }
+        NextLine();
     }
 
 }
