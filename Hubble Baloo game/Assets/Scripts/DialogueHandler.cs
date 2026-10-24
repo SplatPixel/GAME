@@ -21,17 +21,17 @@ public class DialogueHandler : MonoBehaviour
 {
     public static DialogueHandler Instance { get; private set; }
     public List<DialogueHead> dialogueHeads;
-    [SerializeField] private TextMeshProUGUI nameComponent;
-    [SerializeField] private TextMeshProUGUI dialogueComponent;
-    private Queue<string> dialogueQueue = new Queue<string>();
-    private Queue<string> namesQueue = new Queue<string>();
-    private Queue<string> emotionsQueue = new Queue<string>();
-    private string currentLine;
-    private bool dialogueRunning = false;
-    private bool firstLine = true;
-    [SerializeField] private float textSpeed = 0.06f;
-    [SerializeField] private KeyCode interactKey = KeyCode.E;
-    [SerializeField] private Image dialogueImage;
+    [SerializeField] protected TextMeshProUGUI nameComponent;
+    [SerializeField] protected TextMeshProUGUI dialogueComponent;
+    protected Queue<string> dialogueQueue = new Queue<string>();
+    protected Queue<string> namesQueue = new Queue<string>();
+    protected Queue<string> emotionsQueue = new Queue<string>();
+    protected string currentLine;
+    protected bool dialogueRunning = false;
+    protected bool firstLine = true;
+    [SerializeField] protected float textSpeed = 0.06f;
+    [SerializeField] protected KeyCode interactKey = KeyCode.E;
+    [SerializeField] protected Image dialogueImage;
 
 
     //AUDIO ------bleeeeh---------------------------------
@@ -149,7 +149,7 @@ public class DialogueHandler : MonoBehaviour
         }
     }
 
-    public void DisplayDialogue(List<string> dialogueList, List<string> nameList, List<string> emotionList) {
+    public virtual void DisplayDialogue(List<string> dialogueList, List<string> nameList, List<string> emotionList) {
         StateMachineGame.Instance.ChangeState(GameState.Dialogue);
         foreach (string text in dialogueList) {
             dialogueQueue.Enqueue(text);
