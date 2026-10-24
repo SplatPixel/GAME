@@ -393,6 +393,10 @@ public class HolePanelManager : MonoBehaviour
     // Attempt to add foam where the player is aiming.
     void AddFoam()
     {
+        if (playerFoam == null || playerFoam.foam <= 0)
+        {
+            return;
+        }
         Vector2 mousePosition;
         // Get the Canvas displaying the hole.
         Canvas canvas = holeImage.canvas;
@@ -462,14 +466,6 @@ public class HolePanelManager : MonoBehaviour
         // Reject mouse positions too far from the hole.
         if (distance > maxDistance)
         {
-            if (!debugFlag)
-            {
-                Debug.LogWarning(
-                    "Mouse is too far from the hole!"
-                );
-            }
-
-            debugFlag = true;
             return;
         }
 
