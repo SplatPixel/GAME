@@ -78,7 +78,7 @@ public class HoleMinigame : MonoBehaviour
     public void OpenHole(GameObject currentHole)
     {
 
-        PlayerStateMachine.Instance.ChangeState(PlayerState.Disabled);
+        PlayerStateMachine.Instance.EnterState(PlayerState.Disabled);
         
         if (isOpen == false && !holes.ContainsKey(currentHole))
         {
@@ -132,7 +132,7 @@ public class HoleMinigame : MonoBehaviour
             isOpen = true;
 
             // Disable regular player movement.
-            PlayerStateMachine.Instance.ChangeState(
+            PlayerStateMachine.Instance.EnterState(
                 PlayerState.Disabled
             );
 
@@ -170,7 +170,7 @@ public class HoleMinigame : MonoBehaviour
         }
 
         // Restore normal player controls.
-        PlayerStateMachine.Instance.ChangeState(
+        PlayerStateMachine.Instance.EnterState(
             PlayerState.Idle
         );
 
