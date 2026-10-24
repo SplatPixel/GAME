@@ -6,10 +6,12 @@ using System;
 public class TriggerDialogue : MonoBehaviour
 {
 
-    [SerializeField] private TextAsset csvFile;
-    private List<string> nameList = new List<string>();
-    private List<string> dialogueList = new List<string>();
-    private List<string> emotionList = new List<string>();
+    [SerializeField] protected TextAsset csvFile;
+    protected List<string> nameList = new List<string>();
+    protected List<string> dialogueList = new List<string>();
+    protected List<string> emotionList = new List<string>();
+
+    [SerializeField] protected string requirement = "";
 
     // Start is called before the first frame update
     void Start()
@@ -24,7 +26,7 @@ public class TriggerDialogue : MonoBehaviour
         }
     }
 
-    void ReadCSV(TextAsset csvFile, List<string> nameList, List<string> dialogueList, List<string> emotionList) {
+    protected void ReadCSV(TextAsset csvFile, List<string> nameList, List<string> dialogueList, List<string> emotionList) {
         string[] lines = csvFile.text.Split(new string[] {"\r\n", "\n"}, StringSplitOptions.None);
 
         for (int i = 1; i < lines.Length; i++) {
@@ -41,8 +43,12 @@ public class TriggerDialogue : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other) {
         if (other.CompareTag("Player")) {
-            DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList);
-            gameObject.SetActive(false);
+            if (other.gameObject.TryGetComponent<Inventory>(out Inventory inventory)){
+                if (requirement == "" || inventory.search(requirement) >= 1){
+                    DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList);
+                    gameObject.SetActive(false);
+                }
+            }
         }
     }
 }
