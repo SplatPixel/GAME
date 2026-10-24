@@ -28,6 +28,13 @@ public class chase_behaviour : MonoBehaviour
     private float spawnAnimTimer = 0;
     private float spawnAnimMaxTimer;
     private int spawnAnimIndex = 0;
+    private GameObject despawnAnim;
+    private SpriteRenderer despawnerSpriteRenderer;
+    private float despawnAnimTimer = 0;
+    private float despawnAnimTotalTimer;
+    // private float despawnAnimMaxTimer;
+    private int despawnAnimIndex = 0;
+    private bool hasSpawned = false;
 
     //sound
     [SerializeField]
@@ -72,6 +79,24 @@ public class chase_behaviour : MonoBehaviour
                 spawnerSpriteRenderer.sprite = spawnSprites[spawnAnimIndex];
             }
         }
+        if (despawnAnim != null) {
+            if (despawnAnimTotalTimer >= timeDelay) {
+                Destroy(despawnAnim);
+                hasSpawned = false;
+            } else {
+                despawnAnimTimer += Time.deltaTime;
+                despawnAnimTotalTimer += Time.deltaTime;
+                if (despawnAnimTimer >= spawnAnimMaxTimer) {
+                    despawnAnimTimer = 0;
+                    despawnAnimIndex--;
+                    Debug.Log(despawnAnimIndex);
+                    if (despawnAnimIndex < 0) {
+                        despawnAnimIndex = 0;
+                    }
+                }
+                despawnerSpriteRenderer.sprite = spawnSprites[despawnAnimIndex];
+            }
+        }
     }
     
     void FixedUpdate() {
@@ -86,13 +111,14 @@ public class chase_behaviour : MonoBehaviour
                 spawnAnim.transform.rotation = startingRot;
                 spawnerSpriteRenderer = spawnAnim.AddComponent<SpriteRenderer>();
                 spawnerSpriteRenderer.sprite = spawnSprites[0];
-                spawnerSpriteRenderer.sortingOrder = 5;
+                spawnerSpriteRenderer.sortingOrder = 1;
                 spawnAnimIndex = 0;
             }
             timer += Time.fixedDeltaTime;
             if (!started && timer >= timeDelay) {
                 transform.position = startingPos;
                 started = true;
+                hasSpawned = true;
                 Debug.Log("i am chasing you rah");
 
                 chasingsong = AudioManager.Instance.PlayMusic(chasing);
@@ -127,6 +153,16 @@ public class chase_behaviour : MonoBehaviour
                     
                 }
             } else {
+                if (despawnAnim == null && hasSpawned) {
+                    despawnAnim = new GameObject("DespawnAnim");
+                    despawnAnim.transform.position = transform.position;
+                    despawnAnim.transform.rotation = transform.rotation;
+                    despawnerSpriteRenderer = despawnAnim.AddComponent<SpriteRenderer>();
+                    despawnerSpriteRenderer.sprite = spawnSprites[spawnSprites.Count - 1];
+                    despawnerSpriteRenderer.sortingOrder = 1;
+                    despawnAnimIndex = spawnSprites.Count - 1;
+                    despawnAnimTotalTimer = 0f;
+                }
                 transform.position = restingPos;
                 timer = 0;
                 listTimes.Clear();
