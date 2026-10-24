@@ -102,7 +102,7 @@ public class JSDialogueHandler : MonoBehaviour
             }           
         }
         if (isShowing){
-            StateMachineGame.Instance.ChangeState(GameState.Cutscene);
+            StateMachineGame.Instance.ChangeState(GameState.MonsterDialogue);
             jSImage.SetActive(true);
         }
     }
