@@ -5,15 +5,7 @@ Duncan,neutraltalk,I got the handle and trigger.
 Arik,neutraltalk,Good. Did you encounter it?
 Duncan,worried,Yes; sir.
 Arik,neutraltalk,And what have you learned?
-Duncan,neutral,It seems to... I think it's trying to mess with us. Mess with me.
-Duncan,neutraltalk,And when it didn't work; it...
-Arik,neutral,What; boy?
-Duncan,worried,It knows things. Stuff it shouldn't.
-Izzy,neutraltalk,Like what?
-Duncan,worried,...
-Izzy,worried,Is it...?
-Duncan,neutraltalk,Yeah.
-Izzy,worried,... I'm sorry.
+Duncan,neutral,It's wearing Lyra's skin.
 Arik,worried,So; it can't overpower the blast doors.
 Duncan,neutral,It only forced me out because the mechanics room door was busted. It can pry it open.  
 Duncan,neutraltalk,It moves in the floors. It can be anywhere.
@@ -21,32 +13,24 @@ Izzy,worried,Oh Jesus. We're running out of time; aren't we?
 Duncan,neutral,I think so.
 Arik,worried,Fuck.
 Izzy,neutral,The distress signal won't be received for another thirty minutes; if we're lucky.
-Izzy,neutraltalk,We don't have a way of killing it now?
+Izzy,worried,We don't have a way of killing it now?
 Arik,neutraltalk,Not without the weapon. They made sure we wouldn't have guns on this ship.
 Izzy,pissed,Well; one of us has to help Duncan then.
-Izzy,neutraltalk,I'll go. I'm quick in zero gravity.
+Izzy,neutraltalk,I'll go.
 Arik,neutral,No. You have no experience in combat. I'm going.
 Izzy,pissed,What?
-Duncan,neutraltalk,Captain; I can do this--
+Duncan,neutraltalk,Captain; I can do this alone.
 Arik,neutraltalk,We don't have time. Izzy is right. We aren't safe in here.
 Izzy,pissed,What the fuck?
-Arik,neutral,Duncan; I need you to grab an energy cell from the lab--
+Arik,neutral,Duncan; I need you to grab an energy cell from the lab. Head straight down. Don't stop for anything
 Izzy,pissed,Hey! Hey!
 Izzy,sad,What the hell is this? You're just leaving me in here?!
 Arik,neutraltalk,Izzy--
 Izzy,sad,No! This is bullshit!
 Duncan,neutraltalk,You could die out there--
 Izzy,pissed,And you won't? Oh; whatever!
-Duncan,neutraltalk,We'll know what we are doing out there. This is our best option.
-Izzy,pissed,Fuck that. I survived the Prytulok massacre. 
-Izzy,sad,My mother; father; and my siblings didn't.
-Duncan,worried,That isn't--
-Izzy,pissed,Then what do you mean; Duncan?! 
-Izzy,sad,You're such a good man;  aren't you--ya' didn't kill some little kids and unarmed civilians.
-Izzy,worried,You just ran.
 Arik,pissed,Enough; Izzy!
 Izzy,pissed,Captain--
-Arik,pissed,There is no tactical reason for you to leave this cockpit.
 Arik,neutraltalk,When the signal is received; you must respond to the connection.
 Arik,pissed,Me and Duncan are our best shot at survival. End of discussion.
 Izzy,worried,... I...
