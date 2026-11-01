@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{cc278585-b59b-423f-afff-117fb71f3dd9}">
 		<property name="assetPath">
-			<value>gasp4.mp3</value>
+			<value>everything else/gasp4.mp3</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>
