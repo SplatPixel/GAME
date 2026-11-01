@@ -34,9 +34,10 @@ public class PlayerOxygen : MonoBehaviour
     private int suffocateParam = 3;
     private float lastFillTime;
     [SerializeField] chase_behaviour chase;
-    [SerializeField]
-    private EventReference death;
-    public EventInstance deathsong;
+    //[SerializeField]
+    //private EventReference death;
+    //public EventInstance deathsong;
+    [SerializeField] AudioManager AudioManager;
     private bool deathstarted = false;
 
 
@@ -61,7 +62,9 @@ public class PlayerOxygen : MonoBehaviour
         if (chase == null){
             chase = FindObjectOfType<chase_behaviour>();
         }
-            
+        if (AudioManager == null){
+            AudioManager = FindObjectOfType<AudioManager>();
+        }    
 
     }
 
@@ -84,13 +87,10 @@ public class PlayerOxygen : MonoBehaviour
         {
             StateMachineGame.Instance.ChangeState(GameState.Death);
             gameOverScreen.Setup();
-            gameObject.SetActive(false);
-            AudioManager.Instance.StopMusic(chase.finesong);
-            AudioManager.Instance.StopMusic(chase.chasingsong); 
+            gameObject.SetActive(false); 
             if (!deathstarted){
             Debug.Log("playing death song");
-            deathsong = RuntimeManager.CreateInstance(death);
-            deathsong.start();  
+            AudioManager.Allmusic.setParameterByName("transition", 3f); 
             deathstarted = true;  
             }          
         }

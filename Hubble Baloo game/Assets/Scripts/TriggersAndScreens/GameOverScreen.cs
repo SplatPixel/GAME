@@ -18,7 +18,7 @@ public class GameOverScreen : MonoBehaviour
 
     // Start is called before the first frame update
    public void Setup()
-    {
+    {    
         gameObject.SetActive(true);
         oxygenBar.deactivateParticles();
         oxygenBar.clearParticles();
@@ -45,7 +45,6 @@ public class GameOverScreen : MonoBehaviour
         }
 
         {
-        AudioManager.Instance.StopMusic(oxygen.deathsong);
         SceneManager.LoadScene("Tech Demo Room");
         }
     }
@@ -58,7 +57,6 @@ public class GameOverScreen : MonoBehaviour
         }
 
         {
-        AudioManager.Instance.StopMusic(oxygen.deathsong);
         SceneManager.LoadScene("TitleScreen");
         }
 

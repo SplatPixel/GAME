@@ -35,11 +35,12 @@ public class DialogueHandler : MonoBehaviour
 
 
     //AUDIO ------bleeeeh---------------------------------
-    [SerializeField] chase_behaviour chase;
+    //[SerializeField] chase_behaviour chase;
+    [SerializeField] AudioManager AudioManager;
     [SerializeField] InteractableDialogue dialogue;
-    [SerializeField]
-    private EventReference izzy;
-    public EventInstance izzysong;
+    //[SerializeField]
+    //private EventReference izzy;
+    //public EventInstance izzysong;
     private bool izzystarted = false;
     private bool finestarted = true; //seperate thing to fix a bug
 
@@ -50,8 +51,8 @@ public class DialogueHandler : MonoBehaviour
         }
         Instance = this;
         dialogueImage.gameObject.SetActive(false);
-        if (chase == null){
-            chase = FindObjectOfType<chase_behaviour>();
+        if (AudioManager == null){
+            AudioManager = FindObjectOfType<AudioManager>();
         }
         if (dialogue == null)
         {
@@ -63,14 +64,9 @@ public class DialogueHandler : MonoBehaviour
         if (dialogueRunning) {
             //somg
             if (!izzystarted && dialogue.izzydialogue){
-                izzysong = RuntimeManager.CreateInstance(izzy);
                 Debug.Log("starting somg");
-                izzysong.start();    
-                izzystarted = true;   
-                if (chase.finestarted) {
-                    AudioManager.Instance.StopMusic(chase.finesong);
-                    finestarted = false;
-                }             
+                AudioManager.Allmusic.setParameterByName("transition", 2f);    
+                izzystarted = true;            
             }
 
 
@@ -94,14 +90,9 @@ public class DialogueHandler : MonoBehaviour
         } else {
             if (izzystarted){
                 Debug.Log("stopping somg");
-                AudioManager.Instance.StopMusic(izzysong);
-                izzystarted = false;
                 dialogue.izzydialogue = false;
-                if (!finestarted){
-                    chase.finestarted = true;
-                    chase.finesong = AudioManager.Instance.PlayMusic(chase.fine);
-                }
-             
+                AudioManager.Allmusic.setParameterByName("transition", 1f);
+                izzystarted = false;
             }           
         }
     }
