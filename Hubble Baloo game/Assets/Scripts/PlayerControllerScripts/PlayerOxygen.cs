@@ -243,4 +243,13 @@ public class PlayerOxygen : MonoBehaviour
         return PlayerStateMachine.Instance.Current == PlayerState.Disabled;
     }
 
+
+    public void setOxygen(float newOxygen)
+    {
+        //changing values
+        oxygen = newOxygen;
+        oxygen = Mathf.Clamp(oxygen, 0, maxOxygen); //just incase it goes over
+        oxygenBar.SetValue(oxygen);
+    }
+
 }
