@@ -37,27 +37,30 @@ public class chase_behaviour : MonoBehaviour
     private bool hasSpawned = false;
 
     //sound
-    [SerializeField]
-    private EventReference chasing;
-    public EventInstance chasingsong;
+    [SerializeField] AudioManager AudioManager;
+    //[SerializeField]
+    //private EventReference chasing;
+    //public EventInstance chasingsong;
     [SerializeField] float minDistance = 5f;
     [SerializeField] float maxDistance = 20f;
 
-    [SerializeField]
-    public EventReference fine;
-    public EventInstance finesong;
+    //[SerializeField]
+    //public EventReference fine;
+    //public EventInstance finesong;
     public bool finestarted = false;
 
 
     // Start is called before the first frame update
     void Start()
     {
+        if (AudioManager == null){
+            AudioManager = FindObjectOfType<AudioManager>();
+        }        
         rb = GetComponent<Rigidbody2D>();
         restingPos = transform.position;
         spawnAnimMaxTimer = timeDelay/(float)(spawnSprites.Count);
         //casually makes main song play through here
-        finesong = RuntimeManager.CreateInstance(fine);
-        finesong.start();  
+        AudioManager.Allmusic.setParameterByName("transition", 1f);  
         finestarted = true;
     }
 
@@ -121,16 +124,15 @@ public class chase_behaviour : MonoBehaviour
                 hasSpawned = true;
                 Debug.Log("i am chasing you rah");
 
-                chasingsong = AudioManager.Instance.PlayMusic(chasing);
-                chasingsong.setProperty(FMOD.Studio.EVENT_PROPERTY.MINIMUM_DISTANCE, minDistance);
-                chasingsong.setProperty(FMOD.Studio.EVENT_PROPERTY.MAXIMUM_DISTANCE, maxDistance);
-                FMODUnity.RuntimeManager.AttachInstanceToGameObject(chasingsong, transform, rb);
+                AudioManager.Allmusic.setParameterByName("transition", 5f);
+                AudioManager.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MINIMUM_DISTANCE, minDistance);
+                AudioManager.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MAXIMUM_DISTANCE, maxDistance);
+                FMODUnity.RuntimeManager.AttachInstanceToGameObject(AudioManager.Allmusic, transform, rb);
                 
                 AudioManager.Instance.PlayOneShot(
                     FMODEvents.instance.roar,
                     transform.position
                 );
-                AudioManager.Instance.StopMusic(finesong);
                 finestarted = false;
                 
             }
@@ -170,12 +172,10 @@ public class chase_behaviour : MonoBehaviour
                 targetRotations.Clear();
 
                 //audio
-                AudioManager.Instance.StopMusic(chasingsong);
                 //Debug.Log(AudioManager.IsEventPlaying(finesong));
                 if (!finestarted && StateMachineGame.Instance.ReturnCurrentState() != GameState.Death){
                     Debug.Log("reached");
-                    finesong = RuntimeManager.CreateInstance(fine);
-                    finesong.start();
+                    AudioManager.Allmusic.setParameterByName("transition", 1f);
                     finestarted = true;
                 }
                 
