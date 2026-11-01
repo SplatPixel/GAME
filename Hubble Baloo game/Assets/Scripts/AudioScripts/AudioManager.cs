@@ -12,10 +12,6 @@ public class AudioManager : MonoBehaviour
     public static AudioManager Instance;
     private EventInstance musicInstance;
 
-    [SerializeField]
-    private EventReference refAllmusic;
-    public EventInstance Allmusic;
-
     void Awake()
     {
         // Make certain there is only one AudioManager
@@ -29,8 +25,6 @@ public class AudioManager : MonoBehaviour
 
         // Keep the AudioManager when Scenes change
         DontDestroyOnLoad(gameObject);
-        Allmusic = RuntimeManager.CreateInstance(refAllmusic);
-        Allmusic.start();
     }
 
     // Plays a sound only once

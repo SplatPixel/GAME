@@ -35,12 +35,11 @@ public class DialogueHandler : MonoBehaviour
 
 
     //AUDIO ------bleeeeh---------------------------------
-    //[SerializeField] chase_behaviour chase;
-    [SerializeField] AudioManager AudioManager;
+    [SerializeField] chase_behaviour chase;
     [SerializeField] InteractableDialogue dialogue;
-    //[SerializeField]
-    //private EventReference izzy;
-    //public EventInstance izzysong;
+    [SerializeField]
+    private EventReference izzy;
+    public EventInstance izzysong;
     private bool izzystarted = false;
     private bool finestarted = true; //seperate thing to fix a bug
 
@@ -51,8 +50,8 @@ public class DialogueHandler : MonoBehaviour
         }
         Instance = this;
         dialogueImage.gameObject.SetActive(false);
-        if (AudioManager == null){
-            AudioManager = FindObjectOfType<AudioManager>();
+        if (chase == null){
+            chase = FindObjectOfType<chase_behaviour>();
         }
         if (dialogue == null)
         {
@@ -64,9 +63,14 @@ public class DialogueHandler : MonoBehaviour
         if (dialogueRunning) {
             //somg
             if (!izzystarted && dialogue.izzydialogue){
+                izzysong = RuntimeManager.CreateInstance(izzy);
                 Debug.Log("starting somg");
-                AudioManager.Allmusic.setParameterByName("transition", 2f);    
-                izzystarted = true;            
+                izzysong.start();    
+                izzystarted = true;   
+                if (chase.finestarted) {
+                    AudioManager.Instance.StopMusic(chase.finesong);
+                    finestarted = false;
+                }             
             }
 
 
@@ -90,9 +94,14 @@ public class DialogueHandler : MonoBehaviour
         } else {
             if (izzystarted){
                 Debug.Log("stopping somg");
-                dialogue.izzydialogue = false;
-                AudioManager.Allmusic.setParameterByName("transition", 1f);
+                AudioManager.Instance.StopMusic(izzysong);
                 izzystarted = false;
+                dialogue.izzydialogue = false;
+                if (!finestarted){
+                    chase.finestarted = true;
+                    chase.finesong = AudioManager.Instance.PlayMusic(chase.fine);
+                }
+             
             }           
         }
     }

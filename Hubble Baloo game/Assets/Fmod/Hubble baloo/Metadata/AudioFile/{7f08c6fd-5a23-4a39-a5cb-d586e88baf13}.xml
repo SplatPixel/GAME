@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{7f08c6fd-5a23-4a39-a5cb-d586e88baf13}">
 		<property name="assetPath">
-			<value>everything else/gaspbg.mp3</value>
+			<value>gaspbg.mp3</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>
