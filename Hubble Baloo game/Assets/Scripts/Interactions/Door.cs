@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class Door : Interactable
 {
+    
 
     [SerializeField] private bool isUnlocked = true;
     [SerializeField] private string keyNeeded = "";
