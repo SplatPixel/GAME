@@ -16,16 +16,25 @@ public class JournalScript : Interactable
     public Sprite[] sprites = new Sprite[2];
     public SpriteRenderer spriteRenderer;
 
-
     public GameObject player;
 
     public float glowRange = 1f;
+
+    // NEW: Reference to the "E - Close Journal" UI prompt.
+    [Header("Journal Button Prompt")]
+    [SerializeField] private GameObject closePrompt;
 
     // Start is called before the first frame update
     void Start()
     {
         type = "Journal";
         journalPanel.SetActive(false);
+
+        // NEW: Hide prompt when starting the game.
+        if (closePrompt != null)
+        {
+            closePrompt.SetActive(false);
+        }
     }
 
     // Update is called once per frame
@@ -46,6 +55,13 @@ public class JournalScript : Interactable
     {
         isActive = false;
         textBox.text = "";
+
+        // NEW: Hide the close-key prompt.
+        if (closePrompt != null)
+        {
+            closePrompt.SetActive(false);
+        }
+
         journalPanel.SetActive(false);
         StateMachineGame.Instance.RevertState();
 
@@ -53,7 +69,7 @@ public class JournalScript : Interactable
         AudioManager.Instance.PlayOneShot(
             FMODEvents.instance.journalClose,
             transform.position
-        );        
+        );
     }
 
     public override void interactWith(GameObject interactor)
@@ -61,13 +77,19 @@ public class JournalScript : Interactable
         isActive = true;
         textBox.text = words;
         journalPanel.SetActive(true);
+
+        // NEW: Show the close-key prompt while the journal is open.
+        if (closePrompt != null)
+        {
+            closePrompt.SetActive(true);
+        }
+
         StateMachineGame.Instance.ChangeState(GameState.Cutscene);
-        
+
         //open audio
         AudioManager.Instance.PlayOneShot(
             FMODEvents.instance.journalOpen,
             transform.position
         );
     }
-
 }

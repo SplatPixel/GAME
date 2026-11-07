@@ -1,3 +1,4 @@
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -21,26 +22,29 @@ public class DialogueHandler : MonoBehaviour
 {
     public static DialogueHandler Instance { get; private set; }
     public List<DialogueHead> dialogueHeads;
-    [SerializeField] protected TextMeshProUGUI nameComponent;
-    [SerializeField] protected TextMeshProUGUI dialogueComponent;
-    protected Queue<string> dialogueQueue = new Queue<string>();
-    protected Queue<string> namesQueue = new Queue<string>();
-    protected Queue<string> emotionsQueue = new Queue<string>();
-    protected string currentLine;
-    protected bool dialogueRunning = false;
-    protected bool firstLine = true;
-    [SerializeField] protected float textSpeed = 0.06f;
-    [SerializeField] protected KeyCode interactKey = KeyCode.E;
-    [SerializeField] protected Image dialogueImage;
+    [SerializeField] private TextMeshProUGUI nameComponent;
+    [SerializeField] private TextMeshProUGUI dialogueComponent;
+    private Queue<string> dialogueQueue = new Queue<string>();
+    private Queue<string> namesQueue = new Queue<string>();
+    private Queue<string> emotionsQueue = new Queue<string>();
+    private string currentLine;
+    private bool dialogueRunning = false;
+    private bool firstLine = true;
+    [SerializeField] private float textSpeed = 0.06f;
+    [SerializeField] private KeyCode interactKey = KeyCode.E;
+    [SerializeField] private Image dialogueImage;
 
+    // NEW: UI GameObjects displaying "E - Continue" and "C - Skip".
+    [Header("Dialogue Button Prompts")]
+    [SerializeField] private GameObject progressPrompt;
+    [SerializeField] private GameObject skipPrompt;
 
     //AUDIO ------bleeeeh---------------------------------
-    //[SerializeField] chase_behaviour chase;
-    [SerializeField] AudioManager AudioManager;
+    [SerializeField] chase_behaviour chase;
     [SerializeField] InteractableDialogue dialogue;
-    //[SerializeField]
-    //private EventReference izzy;
-    //public EventInstance izzysong;
+    [SerializeField]
+    private EventReference izzy;
+    public EventInstance izzysong;
     private bool izzystarted = false;
     private bool finestarted = true; //seperate thing to fix a bug
 
@@ -51,8 +55,12 @@ public class DialogueHandler : MonoBehaviour
         }
         Instance = this;
         dialogueImage.gameObject.SetActive(false);
-        if (AudioManager == null){
-            AudioManager = FindObjectOfType<AudioManager>();
+
+        // NEW: Make sure both prompts start hidden.
+        UpdateDialoguePrompts();
+
+        if (chase == null){
+            chase = FindObjectOfType<chase_behaviour>();
         }
         if (dialogue == null)
         {
@@ -63,20 +71,41 @@ public class DialogueHandler : MonoBehaviour
     void Update() {
         if (dialogueRunning) {
             //somg
-            if (!izzystarted && dialogue.izzydialogue){
+
+        if (!izzystarted && dialogue != null && dialogue.izzydialogue)
+        {
+            // NEW: Only create the FMOD event if a valid event is assigned.
+            // Prevents EventNotFoundException when the reference is empty.
+            if (!izzy.IsNull)
+            {
+                izzysong = RuntimeManager.CreateInstance(izzy);
                 Debug.Log("starting somg");
-                AudioManager.Allmusic.setParameterByName("transition", 2f);    
-                izzystarted = true;            
+                izzysong.start();
+                izzystarted = true;
+
+                // Temporarily disabled until chase music references
+                // are restored correctly.
+                // if (chase != null && chase.finestarted) {
+                //     AudioManager.Instance.StopMusic(chase.finesong);
+                //     finestarted = false;
+                // }
             }
+            else
+            {
+                // The dialogue can continue without this optional music.
+                Debug.LogWarning("DialogueHandler: Izzy FMOD event is not assigned.");
+            }
+        }
 
-
-
-            //stuff      
+            //stuff
             if (firstLine) {
-                NextLine();
+                // FIX: Reset firstLine before calling NextLine().
+                // NextLine() may end the dialogue and set it to true again.
                 firstLine = false;
+                NextLine();
             }
-            if (Input.GetKeyDown(interactKey)) {
+
+            if (dialogueRunning && Input.GetKeyDown(interactKey)) {
                 if (dialogueComponent.text == currentLine) {
                     NextLine();
                 } else {
@@ -84,16 +113,26 @@ public class DialogueHandler : MonoBehaviour
                     dialogueComponent.text = currentLine;
                 }
             }
-            if (Input.GetKeyDown(KeyCode.C)) {
+
+            if (dialogueRunning && Input.GetKeyDown(KeyCode.C)) {
                 skipDialogue();
             }
         } else {
             if (izzystarted){
                 Debug.Log("stopping somg");
-                dialogue.izzydialogue = false;
-                AudioManager.Allmusic.setParameterByName("transition", 1f);
+                AudioManager.Instance.StopMusic(izzysong);
                 izzystarted = false;
-            }           
+
+                if (dialogue != null)
+                {
+                    dialogue.izzydialogue = false;
+                }
+
+                if (!finestarted && chase != null){
+                    chase.finestarted = true;
+                    //chase.finesong = AudioManager.Instance.PlayMusic(chase.fine);
+                }
+            }
         }
     }
 
@@ -107,6 +146,7 @@ public class DialogueHandler : MonoBehaviour
             string currName = namesQueue.Dequeue();
             nameComponent.text = currName;
             string currEmotion = emotionsQueue.Dequeue();
+
             for (int i = 0; i < dialogueHeads.Count; i++) {
                 if (dialogueHeads[i].name == currName && dialogueHeads[i].emotion == currEmotion) {
                     dialogueImage.sprite = dialogueHeads[i].head;
@@ -114,7 +154,6 @@ public class DialogueHandler : MonoBehaviour
                     break;
                 }
             }
-
         }
         else
         {
@@ -123,9 +162,12 @@ public class DialogueHandler : MonoBehaviour
             dialogueRunning = false;
             firstLine = true;
             dialogueImage.gameObject.SetActive(false);
+
+            // NEW: Hide E/C prompts on dialogue completion or skip.
+            UpdateDialoguePrompts();
+
             StateMachineGame.Instance.RevertState();
         }
-
     }
 
     IEnumerator TypeLine(string currLine) {
@@ -140,33 +182,59 @@ public class DialogueHandler : MonoBehaviour
         }
     }
 
-    public virtual void DisplayDialogue(List<string> dialogueList, List<string> nameList, List<string> emotionList) {
+    public void DisplayDialogue(List<string> dialogueList, List<string> nameList, List<string> emotionList) {
         StateMachineGame.Instance.ChangeState(GameState.Dialogue);
+
         foreach (string text in dialogueList) {
             dialogueQueue.Enqueue(text);
         }
+
         foreach (string text in nameList) {
             namesQueue.Enqueue(text);
         }
+
         foreach (string text in emotionList) {
             emotionsQueue.Enqueue(text);
         }
+
         Debug.Log(dialogueQueue.Count);
         dialogueRunning = true;
+        firstLine = true;
+
+        // NEW: Show E/C prompts while dialogue runs.
+        UpdateDialoguePrompts();
     }
 
     private void skipDialogue() {
         StopAllCoroutines();
+
         while(dialogueQueue.Count > 0) {
             dialogueQueue.Dequeue();
         }
+
         while(namesQueue.Count > 0) {
             namesQueue.Dequeue();
         }
+
         while(emotionsQueue.Count > 0) {
             emotionsQueue.Dequeue();
         }
+
         NextLine();
     }
 
+    // NEW: Toggle prompts based on whether dialogue is active.
+    // These are visual prompts only; original E/C input stays unchanged.
+    private void UpdateDialoguePrompts()
+    {
+        if (progressPrompt != null)
+        {
+            progressPrompt.SetActive(dialogueRunning);
+        }
+
+        if (skipPrompt != null)
+        {
+            skipPrompt.SetActive(dialogueRunning);
+        }
+    }
 }
