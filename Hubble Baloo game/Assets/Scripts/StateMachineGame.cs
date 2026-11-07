@@ -59,7 +59,7 @@ public class StateMachineGame : MonoBehaviour
     public static StateMachineGame Instance {get; private set;}
 
     [SerializeField] private GameState currentState = GameState.Hub;
-    [SerializeField] private Act currentAct = Act.ActTwo; // CHANGE BACK TO TUTORIAL AFTER VERTICAL SLICE
+    [SerializeField] private Act currentAct = Act.Tutorial; // CHANGE BACK TO TUTORIAL AFTER VERTICAL SLICE
     private GameState previousState;
     public GameState CurrentState => currentState;
     public Act CurrentAct => currentAct;
@@ -75,28 +75,29 @@ public class StateMachineGame : MonoBehaviour
         ApplyRules(currentState);
     }
 
-    // void Update()
-    // {   
-    //     //Switches between Acts 
+    void Update()
+    {   
+        Debug.Log("CurrentAct "+currentAct);
+        //Switches between Acts 
 
-    //     //ACCESS INVENTORY OF PLAYER
-    //     yarnCount = PlayerStateMachine.Instance.inventory.search("YARN");
-    //     deviceParts = PlayerStateMachine.Instance.inventory.search("DEVICEPART");
+        //ACCESS INVENTORY OF PLAYER
+        // yarnCount = PlayerStateMachine.Instance.inventory.search("YARN");
+        // deviceParts = PlayerStateMachine.Instance.inventory.search("DEVICEPART");
 
-    //     // if (deviceParts == 0) // add another condition for if player is in hub 
-    //     // {
-    //     //     ChangeAct(Act.ActOne);
-    //     // }
-    //     if (deviceParts == 0)// add another condition for if player is in hub 
-    //     {
-    //         ChangeAct(Act.ActTwo);
-    //     }
-    //     else if (deviceParts == 1)// add another condition for if player is in hub 
-    //     {
-    //         ChangeAct(Act.ActThree);
-    //     }
+        // if (deviceParts == 0 && CurrentState == GameState.Hub) // add another condition for if player is in hub 
+        // {
+        //     ChangeAct(Act.ActOne);
+        // }
+        // if (deviceParts == 1 && CurrentState == GameState.Hub)// add another condition for if player is in hub 
+        // {
+        //     ChangeAct(Act.ActTwo);
+        // }
+        // else if (deviceParts == 2 && CurrentState == GameState.Hub)// add another condition for if player is in hub 
+        // {
+        //     ChangeAct(Act.ActThree);
+        // }
 
-    // }
+    }
 
     public void RevertState()
     {
@@ -140,18 +141,14 @@ public class StateMachineGame : MonoBehaviour
         int parts = PlayerStateMachine.Instance.inventory.search("DEVICEPART");
 
         // CHNAGE VALUES AFTER VERTICAL SLICE
-        if (parts >= 1)
+        if (parts >= 2)
         {
             ChangeAct(Act.ActThree);
         }
-        else if (parts == 0)
+        else if (parts == 1)
         {
             ChangeAct(Act.ActTwo);
         }
-        // else
-        // {
-        //     ChangeAct(Act.ActOne);
-        // }
     }
 
     public void ChangeAct(Act next)
@@ -162,6 +159,14 @@ public class StateMachineGame : MonoBehaviour
         }
 
         currentAct = next;
+    }
+
+    public void CompleteTutorial()
+    {
+        if (currentAct == Act.Tutorial)
+        {
+            ChangeAct(Act.ActOne);
+        }
     }
 
     public void ApplyRules(GameState state) 

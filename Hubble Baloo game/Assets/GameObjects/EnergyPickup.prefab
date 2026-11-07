@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 2756628810217577533}
   - component: {fileID: 1133227456502292365}
   - component: {fileID: 9221900429906664294}
+  - component: {fileID: 4793061299826543233}
   m_Layer: 0
   m_Name: EnergyPickup
   m_TagString: Untagged
@@ -4963,3 +4964,16 @@ ParticleSystemRenderer:
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
   m_MaskInteraction: 0
+--- !u!114 &4793061299826543233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4704921846552918880}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6fda20180595cc469d21ac8b6c2a8f4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  keySprite: {fileID: -1510529059, guid: a35a636a3f8944b41b8b923816d123d4, type: 3}
