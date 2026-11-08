@@ -177,4 +177,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6fda20180595cc469d21ac8b6c2a8f4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  keySprite: {fileID: -998881131, guid: 5a3e0d75c05a26e45a115696adeb6315, type: 3}
+  keySprite: {fileID: -1510529059, guid: a35a636a3f8944b41b8b923816d123d4, type: 3}
