@@ -1,0 +1,9 @@
+Speaker,Portrait,Dialogue
+Duncan,neutral,(Emergency sealant worked. Don't know if we can take another hit.)
+Duncan,neutraltalk,Clarity?
+Clarity,,[Insufficient power to all emergency sealant systems.]
+Clarity,,[Current power capabilities is diverted to: lights and life support systems.]
+Clarity,,[If the ship were to be breached now; it will most certainly lead to fatality.]
+Clarity,,[All repairs to the ships integrity must be done manually.]
+Duncan,pissed,(... Of course. I better be careful of the holes.)
+Duncan,neutraltalk,(I'll be inhaling straight toxins...)
