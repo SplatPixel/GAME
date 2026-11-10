@@ -12,6 +12,8 @@ public class wasd_movement : MonoBehaviour
     public float deacceleration = 10f;
     public float turnSpeed = 160f;
     public float runningPenalty = 32f;
+    public float nonMovingBonus = 40f;
+    private float notMoving = 0;
 
     private float moveInput = 0f;
     private float turnInput = 0f;
@@ -53,6 +55,7 @@ public class wasd_movement : MonoBehaviour
     {
 
         running = 0;
+        notMoving = 1;
 
         // fmod parameters:
         // left turns set direction = 1,
@@ -70,7 +73,7 @@ public class wasd_movement : MonoBehaviour
 
         if (Input.GetKey(KeyCode.W))
         {
-
+            notMoving = 0;
 
             moveInput = 1f;
             if (!soundstarted){ // dont start the event if its already playing
@@ -100,6 +103,7 @@ public class wasd_movement : MonoBehaviour
         }
         else if (Input.GetKey(KeyCode.S))
         {
+            notMoving = 0;
             moveInput = -1f;
             if (!soundstarted){ // dont start the event if its already playing
                 soundstarted = true;
@@ -153,7 +157,7 @@ public class wasd_movement : MonoBehaviour
 
     void FixedUpdate()
     {
-        rotationAmount = rb.rotation + (turnInput * (turnSpeed - (runningPenalty*running)) * Time.fixedDeltaTime);
+        rotationAmount = rb.rotation + (turnInput * (turnSpeed - (runningPenalty*running) + (nonMovingBonus*notMoving)) * Time.fixedDeltaTime);
         rb.MoveRotation(rotationAmount);
 
         targetVelocity = transform.up * moveInput * moveSpeed;
