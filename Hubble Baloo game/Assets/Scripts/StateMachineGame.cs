@@ -77,7 +77,10 @@ public class StateMachineGame : MonoBehaviour
 
     void Update()
     {   
-        Debug.Log("CurrentAct "+currentAct);
+        //please avoid putting debuglogs on updates
+
+        //Debug.Log("CurrentAct "+currentAct);
+
         //Switches between Acts 
 
         //ACCESS INVENTORY OF PLAYER
