@@ -25,13 +25,16 @@ public class wasd_movement : MonoBehaviour
 
     private Rigidbody2D rb;
 
+    private ParticleSystem particles;
+
+    private bool particle = true;
 
 
 
     // Start is called before the first frame update
     void Start()
     {
-
+        particles = GetComponent<ParticleSystem>();
 
 
 
@@ -82,6 +85,14 @@ public class wasd_movement : MonoBehaviour
                 running = 1;
                 moveSpeed = runSpeed;
                 movementSound.setParameterByName("sprinting", 1f); //change to sprinting param
+                if (particle)
+                {
+                    particles.Emit(1);
+                    particle = false;
+                }
+                else {
+                    particle = true;
+                }
             }
             else{
                 movementSound.setParameterByName("sprinting", 0f); //change to not sprinting param
