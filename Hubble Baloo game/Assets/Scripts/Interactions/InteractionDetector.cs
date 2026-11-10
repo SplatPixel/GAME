@@ -23,6 +23,9 @@ public class InteractionDetector : MonoBehaviour
 
     private GameObject promptInstance;
     private SpriteRenderer promptRenderer;
+    [SerializeField] private Sprite eKeySprite;
+    private GameObject interactablePrompt;
+    private SpriteRenderer interactablePromptRenderer;
 
     // NEW: Create a single prompt, independent of the Player's transform hierarchy.
     void Start()
@@ -61,6 +64,23 @@ public class InteractionDetector : MonoBehaviour
 
         // NEW: Show/hide the sprite of the currently selected interactable.
         UpdatePrompt(selectedInteractable);
+
+        if (selectedInteractable != null) {
+            if (interactablePrompt == null) {
+                interactablePrompt = new GameObject("ePrompt");
+                interactablePrompt.transform.localScale = new Vector3(0.5f, 0.5f, 1f);
+                interactablePromptRenderer = interactablePrompt.AddComponent<SpriteRenderer>();
+                interactablePromptRenderer.sprite = eKeySprite;
+                interactablePromptRenderer.sortingOrder = 1;
+                Color currentColor = interactablePromptRenderer.color;
+                currentColor.a = 0.5f;
+                interactablePromptRenderer.color = currentColor;
+            }
+            interactablePrompt.transform.position = selectedInteractable.transform.position + promptOffset;
+            interactablePrompt.transform.rotation = Quaternion.identity;
+        } else {
+            Destroy(interactablePrompt);
+        }
 
         // ORIGINAL: E-key interaction logic, reusing the selection above.
         if (Input.GetKeyDown(interactKey)) {
@@ -155,6 +175,9 @@ public class InteractionDetector : MonoBehaviour
         if (promptInstance != null)
         {
             Destroy(promptInstance);
+        }
+        if (interactablePrompt != null) {
+            Destroy(interactablePrompt);
         }
     }
 }
