@@ -140,7 +140,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7516248850570622982}
   - component: {fileID: 7756367112152337476}
-  - component: {fileID: 3685984856303489752}
   - component: {fileID: 6748833720663500190}
   - component: {fileID: 1297902599024964995}
   m_Layer: 0
@@ -211,20 +210,6 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 0.37553358, y: 0.7901497}
   m_EdgeRadius: 0
---- !u!114 &3685984856303489752
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8377909937099847596}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dfb7bdbef83816d4f9eb6eeddb003e2b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  filledSprite: {fileID: 0}
-  holeMinigame: {fileID: 0}
 --- !u!198 &6748833720663500190
 ParticleSystem:
   m_ObjectHideFlags: 0
