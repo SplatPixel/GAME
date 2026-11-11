@@ -42,8 +42,14 @@ public class DialogueHandler : MonoBehaviour
     //AUDIO ------bleeeeh---------------------------------
     [SerializeField] chase_behaviour chase;
     [SerializeField] InteractableDialogue dialogue;
-    [SerializeField]
-    private EventReference izzy;
+    
+
+    
+    [SerializeField] private EventReference refDialogue;
+    public EventInstance Dialogue;
+
+
+    [SerializeField] private EventReference izzy;
     public EventInstance izzysong;
     private bool izzystarted = false;
     private bool finestarted = true; //seperate thing to fix a bug
@@ -55,6 +61,10 @@ public class DialogueHandler : MonoBehaviour
         }
         Instance = this;
         dialogueImage.gameObject.SetActive(false);
+
+
+        Dialogue = RuntimeManager.CreateInstance(refDialogue);
+        
 
         // NEW: Make sure both prompts start hidden.
         UpdateDialoguePrompts();
@@ -140,6 +150,15 @@ public class DialogueHandler : MonoBehaviour
         dialogueImage.gameObject.SetActive(false);
         if (dialogueQueue.Count > 0)
         {
+            //dialogue start
+
+            //Dialogue.setParameterByName("speaker", speakerNumber);
+            //Dialogue.setParameterByName("emotion", emotionNumber);
+            //Dialogue.start();
+            //dialogue stopper temp
+            //AudioManager.Instance.StopMusic(Dialogue);
+
+
             dialogueComponent.text = string.Empty;
             currentLine = dialogueQueue.Dequeue();
             StartCoroutine(TypeLine(currentLine));
