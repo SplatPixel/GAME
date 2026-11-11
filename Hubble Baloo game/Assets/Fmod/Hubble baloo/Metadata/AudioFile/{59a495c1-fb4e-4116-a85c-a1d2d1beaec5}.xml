@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{59a495c1-fb4e-4116-a85c-a1d2d1beaec5}">
+		<property name="assetPath">
+			<value>MOREMOREchill.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>156.24000000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8bbfbac8-1540-415e-82f6-260d44d8f12e}</destination>
+		</relationship>
+	</object>
+</objects>

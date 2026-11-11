@@ -226,6 +226,14 @@ public class PlayerOxygen : MonoBehaviour
         oxygen = Mathf.Clamp(oxygen, 0, maxOxygen); //just incase it goes over
 
         oxygenBar.SetValue(oxygen);
+        if(oxygen >= 75){ //crappy way of making the parameter match health
+            AudioManager.Allmusic.setParameterByName("chasehealth", 2f);
+        }else if(oxygen <= 50){
+            AudioManager.Allmusic.setParameterByName("chasehealth", 0f);
+        }else{
+            AudioManager.Allmusic.setParameterByName("chasehealth", 1f);
+        }
+        
 
         if (showHurt && spriteBlink != null)
         {
