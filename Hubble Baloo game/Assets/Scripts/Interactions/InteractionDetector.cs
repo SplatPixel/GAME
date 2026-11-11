@@ -76,7 +76,16 @@ public class InteractionDetector : MonoBehaviour
                 currentColor.a = 0.5f;
                 interactablePromptRenderer.color = currentColor;
             }
-            interactablePrompt.transform.position = selectedInteractable.transform.position + promptOffset;
+            if (selectedInteractable.getType() == "Hole")
+            {
+
+                GameObject childGameObject = selectedInteractable.transform.GetChild(0).gameObject;
+                interactablePrompt.transform.position = childGameObject.transform.position + promptOffset - new Vector3(0f, 0.20f, 0f);
+            }
+            else
+            {
+                interactablePrompt.transform.position = selectedInteractable.transform.position + promptOffset;
+            }
             interactablePrompt.transform.rotation = Quaternion.identity;
         } else {
             Destroy(interactablePrompt);
