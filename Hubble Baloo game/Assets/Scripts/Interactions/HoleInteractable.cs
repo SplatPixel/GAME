@@ -8,6 +8,7 @@ public class HoleInteractable : Interactable
 
     public Sprite filledSprite;
     private GameObject child;
+    private GameObject filledHole;
     private SpriteRenderer spriteRenderer;
     public HoleMinigame holeMinigame;
 
@@ -58,6 +59,12 @@ public class HoleInteractable : Interactable
         ParticleSystem particles = GetComponent<ParticleSystem>();
         var emission = particles.emission;
         emission.enabled = false;
+        filledHole = new GameObject("Filled Hole");
+        filledHole.transform.position = child.transform.position;
+        SpriteRenderer filledHoleRenderer = filledHole.AddComponent<SpriteRenderer>();
+        filledHoleRenderer.sprite = filledSprite;
+        filledHoleRenderer.sortingOrder = 1;
+        this.gameObject.SetActive(false);
         this.enabled = false; //ends script
     }
 }
