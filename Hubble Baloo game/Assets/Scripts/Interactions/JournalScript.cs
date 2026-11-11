@@ -24,6 +24,8 @@ public class JournalScript : Interactable
     [Header("Journal Button Prompt")]
     [SerializeField] private GameObject closePrompt;
 
+    
+
     // Start is called before the first frame update
     void Start()
     {

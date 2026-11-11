@@ -1,4 +1,3 @@
-
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -18,6 +17,11 @@ public class HoleMinigame : MonoBehaviour
     // Assign MinigameGun from the Canvas in the Inspector.
     [Header("Minigame Gun")]
     public GameObject minigameGun;
+
+    // NEW: Text prompt shown only while the minigame is open.
+    // Assign MinigameClosePrompt from the Canvas in the Inspector.
+    [Header("Close Minigame Prompt")]
+    public GameObject minigameClosePrompt;
 
     // The currently active hole's UI panel.
     private GameObject holePanel;
@@ -51,6 +55,12 @@ public class HoleMinigame : MonoBehaviour
         {
             minigameGun.SetActive(false);
         }
+
+        // NEW: Hide the close prompt when the game begins.
+        if (minigameClosePrompt != null)
+        {
+            minigameClosePrompt.SetActive(false);
+        }
     }
 
     void Update()
@@ -60,7 +70,7 @@ public class HoleMinigame : MonoBehaviour
             return;
 
         // Press Escape to close the minigame.
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (Input.GetKeyDown(KeyCode.E))
         {
             CloseHole();
             return;
@@ -78,8 +88,7 @@ public class HoleMinigame : MonoBehaviour
     public void OpenHole(GameObject currentHole)
     {
 
-        PlayerStateMachine.Instance.ChangeState(PlayerState.Disabled);
-        
+
         if (isOpen == false && !holes.ContainsKey(currentHole))
         {
             // Use the default panel prefab.
@@ -131,6 +140,15 @@ public class HoleMinigame : MonoBehaviour
         {
             isOpen = true;
 
+            // Fixes softlock bug
+            PlayerStateMachine.Instance.ChangeState(PlayerState.Disabled);
+
+            // NEW: Show the close prompt when the minigame opens.
+            if (minigameClosePrompt != null)
+            {
+                minigameClosePrompt.SetActive(true);
+            }
+
             // Disable regular player movement.
             PlayerStateMachine.Instance.ChangeState(
                 PlayerState.Disabled
@@ -151,6 +169,12 @@ public class HoleMinigame : MonoBehaviour
                 isOpen = true;
                 holePanel.SetActive(true);
             }
+
+            // NEW: Keep the close prompt in front of the panel.
+            if (minigameClosePrompt != null)
+            {
+                minigameClosePrompt.transform.SetAsLastSibling();
+            }
         }
     }
 
@@ -162,6 +186,12 @@ public class HoleMinigame : MonoBehaviour
             return;
 
         isOpen = false;
+
+        // NEW: Hide the close prompt when the minigame closes.
+        if (minigameClosePrompt != null)
+        {
+            minigameClosePrompt.SetActive(false);
+        }
 
         // NEW: Hide the gun when the minigame closes.
         if (minigameGun != null)
