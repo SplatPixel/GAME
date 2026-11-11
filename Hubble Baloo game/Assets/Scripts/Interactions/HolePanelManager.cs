@@ -1,4 +1,3 @@
-
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -105,9 +104,6 @@ public class HolePanelManager : MonoBehaviour
     //somg
     private bool usestarted = false;
     [SerializeField] HoleMinigame minigame;
-    [Header("Close Minigame Prompt")]
-    [SerializeField] private GameObject holeCloseKey;
-    [SerializeField] private GameObject holeCloseText;
 
     [SerializeField]
     private EventReference foamUse;
@@ -348,16 +344,6 @@ public class HolePanelManager : MonoBehaviour
                 AddFoam();
                 foamTimer = 0f;
             }
-        }
-        // Show the close prompt only while the minigame is open.
-        if (holeCloseKey != null)
-        {
-            holeCloseKey.SetActive(minigame != null && minigame.isOpen);
-        }
-
-        if (holeCloseText != null)
-        {
-            holeCloseText.SetActive(minigame != null && minigame.isOpen);
         }
         else
         {
