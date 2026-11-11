@@ -60,7 +60,8 @@ public class chase_behaviour : MonoBehaviour
         restingPos = transform.position;
         spawnAnimMaxTimer = timeDelay/(float)(spawnSprites.Count);
         //casually makes main song play through here
-        AudioManager.Allmusic.setParameterByName("transition", 1f);  
+        AudioManager.Allmusic.setParameterByName("transition", 1f);
+        AudioManager.Allmusic.setParameterByName("chasehealth", 2f);  
         finestarted = true;
     }
 
@@ -71,6 +72,12 @@ public class chase_behaviour : MonoBehaviour
             if (StateMachineGame.Instance.ReturnCurrentState() != GameState.Chase || timer >= timeDelay) {
                 Destroy(spawnAnim);
             } else {
+                
+                AudioManager.Allmusic.setParameterByName("transition", 5f);
+                AudioManager.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MINIMUM_DISTANCE, minDistance);
+                AudioManager.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MAXIMUM_DISTANCE, maxDistance);
+                FMODUnity.RuntimeManager.AttachInstanceToGameObject(AudioManager.Allmusic, transform, rb);
+
                 spawnAnimTimer += Time.deltaTime;
                 if (spawnAnimTimer >= spawnAnimMaxTimer) {
                     spawnAnimTimer = 0;
@@ -124,10 +131,7 @@ public class chase_behaviour : MonoBehaviour
                 hasSpawned = true;
                 Debug.Log("i am chasing you rah");
 
-                AudioManager.Allmusic.setParameterByName("transition", 5f);
-                AudioManager.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MINIMUM_DISTANCE, minDistance);
-                AudioManager.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MAXIMUM_DISTANCE, maxDistance);
-                FMODUnity.RuntimeManager.AttachInstanceToGameObject(AudioManager.Allmusic, transform, rb);
+
                 
                 AudioManager.Instance.PlayOneShot(
                     FMODEvents.instance.roar,

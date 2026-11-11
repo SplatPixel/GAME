@@ -1,11 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{8b0e817c-a0ba-4634-ac0e-18b99108f820}">
+	<object class="AudioFile" id="{0254c2da-253b-4cbc-9ac5-41fb61d4d09c}">
 		<property name="assetPath">
-			<value>everything else/shaking your boots.mp3</value>
-		</property>
-		<property name="isStreaming">
-			<value>true</value>
+			<value>shaking your bootsstarty.mp3</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>
@@ -14,7 +11,7 @@
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>20.741224489795918</value>
+			<value>3.0563265306122447</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{8bbfbac8-1540-415e-82f6-260d44d8f12e}</destination>

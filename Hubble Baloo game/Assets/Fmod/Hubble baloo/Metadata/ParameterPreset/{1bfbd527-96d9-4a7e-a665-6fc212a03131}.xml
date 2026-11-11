@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{1bfbd527-96d9-4a7e-a665-6fc212a03131}">
+		<property name="name">
+			<value>chasehealth</value>
+		</property>
+		<relationship name="folder">
+			<destination>{986316a4-d119-40be-8a83-f4d5d7f7bbcf}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{d636c32e-ea54-49e9-8c27-95906a810bb6}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{d636c32e-ea54-49e9-8c27-95906a810bb6}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>3</value>
+		</property>
+		<property name="initialValue">
+			<value>2</value>
+		</property>
+	</object>
+</objects>
