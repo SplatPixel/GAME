@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{0254c2da-253b-4cbc-9ac5-41fb61d4d09c}">
 		<property name="assetPath">
-			<value>shaking your bootsstarty.mp3</value>
+			<value>everything else/shaking your bootsstarty.mp3</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>
