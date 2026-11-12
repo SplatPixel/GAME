@@ -507,7 +507,7 @@
 			<value>0</value>
 		</property>
 		<property name="value">
-			<value>100</value>
+			<value>63.3387222</value>
 		</property>
 		<property name="curveShape">
 			<value>0.738713145</value>
@@ -518,7 +518,7 @@
 			<value>1</value>
 		</property>
 		<property name="value">
-			<value>0</value>
+			<value>10.0000019</value>
 		</property>
 	</object>
 </objects>

@@ -46,6 +46,10 @@ public class AudioManager : MonoBehaviour
         return musicInstance;
     }
 
+    public void StopMusicNoFade(EventInstance music) {
+        music.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
+    }
+
     // Stops background music
     public void StopMusic(EventInstance music)
     {

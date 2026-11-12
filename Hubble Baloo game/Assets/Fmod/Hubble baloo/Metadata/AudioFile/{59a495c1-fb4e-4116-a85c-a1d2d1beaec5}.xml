@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{59a495c1-fb4e-4116-a85c-a1d2d1beaec5}">
 		<property name="assetPath">
-			<value>MOREMOREchill.mp3</value>
+			<value>everything else/MOREMOREchill.mp3</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

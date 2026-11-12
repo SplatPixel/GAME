@@ -16,6 +16,8 @@ public struct DialogueHead
     public string name;
     public string emotion;
     public Sprite head;
+    public int speakerNumber;
+    public int emotionNumber;
 }
 
 public class DialogueHandler : MonoBehaviour
@@ -42,8 +44,14 @@ public class DialogueHandler : MonoBehaviour
     //AUDIO ------bleeeeh---------------------------------
     [SerializeField] chase_behaviour chase;
     [SerializeField] InteractableDialogue dialogue;
-    [SerializeField]
-    private EventReference izzy;
+    
+
+    
+    [SerializeField] private EventReference refDialogue;
+    public EventInstance Dialogue;
+
+
+    [SerializeField] private EventReference izzy;
     public EventInstance izzysong;
     private bool izzystarted = false;
     private bool finestarted = true; //seperate thing to fix a bug
@@ -55,6 +63,10 @@ public class DialogueHandler : MonoBehaviour
         }
         Instance = this;
         dialogueImage.gameObject.SetActive(false);
+
+
+        // Dialogue = RuntimeManager.CreateInstance(refDialogue);
+        
 
         // NEW: Make sure both prompts start hidden.
         UpdateDialoguePrompts();
@@ -96,7 +108,9 @@ public class DialogueHandler : MonoBehaviour
                 Debug.LogWarning("DialogueHandler: Izzy FMOD event is not assigned.");
             }
         }
-
+            if (dialogueComponent.text == currentLine) {
+                AudioManager.Instance.StopMusic(Dialogue);
+            }
             //stuff
             if (firstLine) {
                 // FIX: Reset firstLine before calling NextLine().
@@ -140,20 +154,37 @@ public class DialogueHandler : MonoBehaviour
         dialogueImage.gameObject.SetActive(false);
         if (dialogueQueue.Count > 0)
         {
+            //dialogue start
+
+            // Dialogue.setParameterByName("speaker", speakerNumber);
+            // Dialogue.setParameterByName("emotion", emotionNumber);
+            // Dialogue.start();
+            //dialogue stopper temp
+            //AudioManager.Instance.StopMusic(Dialogue);
+
+
             dialogueComponent.text = string.Empty;
             currentLine = dialogueQueue.Dequeue();
             StartCoroutine(TypeLine(currentLine));
             string currName = namesQueue.Dequeue();
             nameComponent.text = currName;
             string currEmotion = emotionsQueue.Dequeue();
-
+            int speakerNumber = 0;
+            int emotionNumber = 0;
             for (int i = 0; i < dialogueHeads.Count; i++) {
                 if (dialogueHeads[i].name == currName && dialogueHeads[i].emotion == currEmotion) {
                     dialogueImage.sprite = dialogueHeads[i].head;
                     dialogueImage.gameObject.SetActive(true);
+                    speakerNumber = dialogueHeads[i].speakerNumber;
+                    emotionNumber = dialogueHeads[i].emotionNumber;
                     break;
                 }
             }
+            Dialogue = RuntimeManager.CreateInstance(refDialogue);
+            Dialogue.setParameterByName("speaker", speakerNumber);
+            Dialogue.setParameterByName("emotion", emotionNumber);
+            Dialogue.start();
+
         }
         else
         {
@@ -207,7 +238,7 @@ public class DialogueHandler : MonoBehaviour
 
     private void skipDialogue() {
         StopAllCoroutines();
-
+        AudioManager.Instance.StopMusic(Dialogue);
         while(dialogueQueue.Count > 0) {
             dialogueQueue.Dequeue();
         }
