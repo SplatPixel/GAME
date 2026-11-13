@@ -72,6 +72,7 @@ public class InteractionDetector : MonoBehaviour
                 interactablePromptRenderer = interactablePrompt.AddComponent<SpriteRenderer>();
                 interactablePromptRenderer.sprite = eKeySprite;
                 interactablePromptRenderer.sortingOrder = 1;
+                interactablePromptRenderer.sortingLayerName = "UI";
                 Color currentColor = interactablePromptRenderer.color;
                 currentColor.a = 0.5f;
                 interactablePromptRenderer.color = currentColor;
@@ -80,7 +81,9 @@ public class InteractionDetector : MonoBehaviour
             {
 
                 GameObject childGameObject = selectedInteractable.transform.GetChild(0).gameObject;
-                interactablePrompt.transform.position = childGameObject.transform.position + promptOffset - new Vector3(0f, 0.20f, 0f);
+                BoxCollider2D boxCollider = childGameObject.GetComponent<BoxCollider2D>();
+
+                interactablePrompt.transform.position = boxCollider.bounds.center + promptOffset; // - new Vector3(0f, 0.20f, 0f);
             }
             else
             {
