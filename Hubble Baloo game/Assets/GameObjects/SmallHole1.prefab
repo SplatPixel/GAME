@@ -864,7 +864,7 @@ ParticleSystem:
     boxThickness: {x: 0, y: 0, z: 0}
     radiusThickness: 1
     donutRadius: 0.2
-    m_Position: {x: -1.3, y: -6.6, z: 0}
+    m_Position: {x: -1.2, y: -6.45, z: 0}
     m_Rotation: {x: 0, y: 0, z: 0}
     m_Scale: {x: 1, y: 1, z: 1}
     placementMode: 0
@@ -5053,6 +5053,7 @@ MonoBehaviour:
   holePanelVariants:
   - {fileID: 0}
   minigameGun: {fileID: 6153947815406826649, guid: 9dd0765891c699a46922590a5016c423, type: 3}
+  minigameClosePrompt: {fileID: 0}
   canvasTransform: {fileID: 0}
   cursorParticles: {fileID: 0}
   debugFlag: 0
