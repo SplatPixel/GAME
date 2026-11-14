@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{3696fc91-9458-415e-827e-5ee6bd4911a8}">
+		<property name="assetPath">
+			<value>Don't Over Do It.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>107.736</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8bbfbac8-1540-415e-82f6-260d44d8f12e}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,219 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8963755525602738548
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2822950860003184147}
+  - component: {fileID: 7902222266068507944}
+  - component: {fileID: 5712776809304063184}
+  - component: {fileID: 3465370895644489743}
+  - component: {fileID: 5803572278562702848}
+  m_Layer: 0
+  m_Name: Admin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2822950860003184147
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8963755525602738548}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.40024665, y: 0.9751993, z: -0.021562349}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7902222266068507944
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8963755525602738548}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29038bb9089a64a8f946e90d0a3928b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  currentState: 2
+  currentAct: 0
+--- !u!114 &5712776809304063184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8963755525602738548}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ac62d56d4c150f4ca4b110635d4669f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dialogueHeads:
+  - name: Izzy
+    emotion: neutral
+    head: {fileID: -1567539404, guid: 17a9558c61bd04c4db07fb4bd93e1806, type: 3}
+    speakerNumber: 4
+    emotionNumber: 0
+  - name: Izzy
+    emotion: neutraltalk
+    head: {fileID: 460602508, guid: 17a9558c61bd04c4db07fb4bd93e1806, type: 3}
+    speakerNumber: 4
+    emotionNumber: 0
+  - name: Izzy
+    emotion: pissed
+    head: {fileID: -286807864, guid: 17a9558c61bd04c4db07fb4bd93e1806, type: 3}
+    speakerNumber: 4
+    emotionNumber: 2
+  - name: Izzy
+    emotion: worried
+    head: {fileID: 960093617, guid: 17a9558c61bd04c4db07fb4bd93e1806, type: 3}
+    speakerNumber: 4
+    emotionNumber: 1
+  - name: Izzy
+    emotion: smirk
+    head: {fileID: -1827312732, guid: 17a9558c61bd04c4db07fb4bd93e1806, type: 3}
+    speakerNumber: 4
+    emotionNumber: 0
+  - name: Duncan
+    emotion: neutral
+    head: {fileID: 378796625, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+    speakerNumber: 1
+    emotionNumber: 0
+  - name: Duncan
+    emotion: neutraltalk
+    head: {fileID: -349753783, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+    speakerNumber: 1
+    emotionNumber: 0
+  - name: Duncan
+    emotion: pissed
+    head: {fileID: -238051754, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+    speakerNumber: 1
+    emotionNumber: 2
+  - name: Duncan
+    emotion: worried
+    head: {fileID: 523789883, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+    speakerNumber: 1
+    emotionNumber: 1
+  - name: Duncan
+    emotion: smirk
+    head: {fileID: 378796625, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+    speakerNumber: 1
+    emotionNumber: 0
+  - name: Arik
+    emotion: neutral
+    head: {fileID: 137936959, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+    speakerNumber: 3
+    emotionNumber: 0
+  - name: Arik
+    emotion: neutraltalk
+    head: {fileID: -409705305, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+    speakerNumber: 3
+    emotionNumber: 0
+  - name: Arik
+    emotion: pissed
+    head: {fileID: 1791866394, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+    speakerNumber: 3
+    emotionNumber: 2
+  - name: Arik
+    emotion: worried
+    head: {fileID: -2101388861, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+    speakerNumber: 3
+    emotionNumber: 1
+  - name: Arik
+    emotion: annoyed
+    head: {fileID: -1392032745, guid: f987418a982281f4aaf7b9037478e5ad, type: 3}
+    speakerNumber: 3
+    emotionNumber: 0
+  - name: Arik
+    emotion: shadow
+    head: {fileID: -841347363, guid: 41f3e786ddcfd284a966a7ab7216ae9d, type: 3}
+    speakerNumber: 3
+    emotionNumber: 0
+  - name: Izzy
+    emotion: sad
+    head: {fileID: -337201912, guid: 41f3e786ddcfd284a966a7ab7216ae9d, type: 3}
+    speakerNumber: 4
+    emotionNumber: 1
+  - name: Izzy
+    emotion: devastated
+    head: {fileID: -185336970, guid: 41f3e786ddcfd284a966a7ab7216ae9d, type: 3}
+    speakerNumber: 4
+    emotionNumber: 1
+  - name: Duncan
+    emotion: holdingback
+    head: {fileID: 560018096, guid: 41f3e786ddcfd284a966a7ab7216ae9d, type: 3}
+    speakerNumber: 1
+    emotionNumber: 1
+  dialogueSongs:
+  - songName: Izzy Song
+    songNumber: 2
+  nameComponent: {fileID: 0}
+  dialogueComponent: {fileID: 0}
+  textSpeed: 0.01
+  interactKey: 101
+  dialogueImage: {fileID: 0}
+  jsImageShower: {fileID: 0}
+  backgroundImage: {fileID: 0}
+  progressPrompt: {fileID: 0}
+  skipPrompt: {fileID: 0}
+  chase: {fileID: 0}
+  dialogue: {fileID: 0}
+  refDialogue:
+    Guid:
+      Data1: 850566814
+      Data2: 1309280916
+      Data3: -1933806160
+      Data4: -1517699041
+    Path: event:/Player/dialogue
+  izzy:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+--- !u!114 &3465370895644489743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8963755525602738548}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb27a9602a24d28468330f2ccac97c00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &5803572278562702848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8963755525602738548}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5707bdb144798324e94009c181d6316c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  nameComponent: {fileID: 0}
+  dialogueComponent: {fileID: 0}
+  textSpeed: 0.06
+  interactKey: 101
+  dialogueImage: {fileID: 0}
+  chase: {fileID: 0}
+  dialogue: {fileID: 0}
+  AudioManager: {fileID: 0}

@@ -57,7 +57,11 @@
 			<destination>{7c13b44c-0f2e-4bfa-8d5c-7980cc61b618}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{cc1bb453-0f2c-4b62-8bb4-a4ff48e382e5}" />
+	<object class="EventAutomatableProperties" id="{cc1bb453-0f2c-4b62-8bb4-a4ff48e382e5}">
+		<property name="maxVoices">
+			<value>1</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{e1a582e2-3ec7-4e3f-8163-acd33ef48e5e}" />
 	<object class="MarkerTrack" id="{65c5ff08-0813-446d-a180-b014ddba5910}" />
 	<object class="MarkerTrack" id="{405533d1-85ee-4665-af8f-6f2725715182}" />
@@ -75,8 +79,6 @@
 		<relationship name="modules">
 			<destination>{dd5cf417-b904-4fbf-b1be-be54e15d255e}</destination>
 			<destination>{679c0cdc-6afa-4c2d-8fc6-467b49636770}</destination>
-			<destination>{eed29ede-aa64-4031-962f-e74118823b70}</destination>
-			<destination>{6e6fd868-0e6a-40b2-9d95-6b4913bedf7e}</destination>
 		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{8e649020-9c07-4131-968c-83e9032a2ff8}</destination>
@@ -85,8 +87,6 @@
 	<object class="Timeline" id="{000a6ea4-1b55-4c4c-99c5-8d23b9c6f336}">
 		<relationship name="modules">
 			<destination>{a7708a86-22f1-4653-8d7f-61f4fee302e9}</destination>
-			<destination>{eed29ede-aa64-4031-962f-e74118823b70}</destination>
-			<destination>{6e6fd868-0e6a-40b2-9d95-6b4913bedf7e}</destination>
 		</relationship>
 		<relationship name="markers">
 			<destination>{c22e120f-2643-4675-8ecb-5ee1e6a070b0}</destination>
@@ -176,40 +176,6 @@
 		<property name="length">
 			<value>0</value>
 		</property>
-	</object>
-	<object class="CommandSound" id="{eed29ede-aa64-4031-962f-e74118823b70}">
-		<property name="triggerProbabilityEnabled">
-			<value>true</value>
-		</property>
-		<property name="triggerProbability">
-			<value>13.5</value>
-		</property>
-		<property name="start">
-			<value>4</value>
-		</property>
-		<property name="length">
-			<value>2</value>
-		</property>
-		<relationship name="commandTarget">
-			<destination>{ef1b8a6e-c7fb-40c4-904e-9aa2d92b9361}</destination>
-		</relationship>
-	</object>
-	<object class="CommandSound" id="{6e6fd868-0e6a-40b2-9d95-6b4913bedf7e}">
-		<property name="triggerProbabilityEnabled">
-			<value>true</value>
-		</property>
-		<property name="triggerProbability">
-			<value>8</value>
-		</property>
-		<property name="start">
-			<value>4</value>
-		</property>
-		<property name="length">
-			<value>2</value>
-		</property>
-		<relationship name="commandTarget">
-			<destination>{cc55adb2-2330-4925-8b90-70a890912afe}</destination>
-		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{8e649020-9c07-4131-968c-83e9032a2ff8}">
 		<property name="volume">
