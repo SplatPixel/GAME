@@ -104,11 +104,11 @@ MonoBehaviour:
   itemName: EnergyPickup
   pickupSound:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -853365898
+      Data2: 1258536667
+      Data3: -5585531
+      Data4: 1708308443
+    Path: event:/Interaction/collisions/glass tink
   nearbyEvent:
     Guid:
       Data1: 0

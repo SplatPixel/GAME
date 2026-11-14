@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 5181969998599124418}
   - component: {fileID: 3097369493892248693}
   - component: {fileID: 5613527956267332054}
+  - component: {fileID: -8525164028095624984}
   m_Layer: 0
   m_Name: Screwdriver
   m_TagString: Untagged
@@ -158,3 +159,24 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &-8525164028095624984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5823359141657728691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f3b1e1efbc4ac48681883602dda0b5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound:
+    Guid:
+      Data1: 750224380
+      Data2: 1083230047
+      Data3: 787199393
+      Data4: -1044848429
+    Path: event:/Interaction/collisions/metal tink
+  minSpeed: 0.5
+  maxSpeed: 8

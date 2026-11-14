@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1559691060113903377}
   - component: {fileID: 3850838114058544000}
   - component: {fileID: -6220390397262761782}
+  - component: {fileID: -6416228057781576506}
   m_Layer: 0
   m_Name: BigBox
   m_TagString: Untagged
@@ -158,3 +159,24 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 1.1, y: 0.82}
   m_EdgeRadius: 0
+--- !u!114 &-6416228057781576506
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519483163145124839}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f3b1e1efbc4ac48681883602dda0b5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound:
+    Guid:
+      Data1: -308848070
+      Data2: 1313851250
+      Data3: -1190712903
+      Data4: -1512979361
+    Path: event:/Interaction/collisions/big wood smack
+  minSpeed: 0.5
+  maxSpeed: 8
