@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6672621818185721872}
   - component: {fileID: 2370141938887051043}
   - component: {fileID: 4451210830392747178}
+  - component: {fileID: -7934399503570265131}
   m_Layer: 0
   m_Name: Chair
   m_TagString: Untagged
@@ -158,3 +159,24 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &-7934399503570265131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3245082922994619917}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f3b1e1efbc4ac48681883602dda0b5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound:
+    Guid:
+      Data1: -890598794
+      Data2: 1114285418
+      Data3: -1796399717
+      Data4: 1128146220
+    Path: event:/Interaction/collisions/hollow thump
+  minSpeed: 0.5
+  maxSpeed: 8

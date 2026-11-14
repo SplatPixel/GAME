@@ -5,7 +5,7 @@
 			<value>metal tink</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{03d98b62-cf22-4e81-b631-cad13227a84b}</destination>
@@ -30,6 +30,9 @@
 		</relationship>
 		<relationship name="parameters">
 			<destination>{6b9fa444-fef6-4bf1-a18a-d09e9136a980}</destination>
+		</relationship>
+		<relationship name="banks">
+			<destination>{466cd811-fd9d-4b91-8f7e-be05df6e39be}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixer" id="{4dc44c79-4e46-4c91-968e-8cf67facebd7}">
@@ -93,6 +96,8 @@
 	<object class="MixerBusEffectChain" id="{f45fa3fe-062b-4528-bfd8-b93c1ea05980}">
 		<relationship name="effects">
 			<destination>{44be2ab9-22a5-4751-b0a4-266cd1158d81}</destination>
+			<destination>{a3fb3fc9-e253-4bb9-b07c-3d6059399318}</destination>
+			<destination>{b566269b-e44c-4235-bb57-6fe2378efb3e}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{98c12b71-00aa-438e-9660-8f6a1c65d97f}" />
@@ -114,6 +119,15 @@
 	</object>
 	<object class="MixerBusFader" id="{84fc633a-f075-4147-99e0-d515c13107db}" />
 	<object class="MixerBusFader" id="{44be2ab9-22a5-4751-b0a4-266cd1158d81}" />
+	<object class="SpatialiserEffect" id="{a3fb3fc9-e253-4bb9-b07c-3d6059399318}" />
+	<object class="SFXReverbEffect" id="{b566269b-e44c-4235-bb57-6fe2378efb3e}">
+		<property name="wetLevel">
+			<value>-20</value>
+		</property>
+		<property name="dryLevel">
+			<value>-9.5</value>
+		</property>
+	</object>
 	<object class="SingleSound" id="{7c1de2d6-e89e-4915-b3a0-d5bbf772a515}">
 		<relationship name="audioFile">
 			<destination>{2d8aae7b-c36f-45b7-9fe3-0783da56fa3f}</destination>

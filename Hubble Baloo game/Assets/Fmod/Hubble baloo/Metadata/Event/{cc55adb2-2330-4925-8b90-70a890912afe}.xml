@@ -8,7 +8,7 @@
 			<value>1</value>
 		</property>
 		<relationship name="folder">
-			<destination>{03d98b62-cf22-4e81-b631-cad13227a84b}</destination>
+			<destination>{5bb03b2a-6349-47f2-9904-bfb3c93b63f4}</destination>
 		</relationship>
 		<relationship name="mixer">
 			<destination>{51cce4b0-497a-41a6-a257-0eabe5f7cfb6}</destination>
@@ -30,6 +30,9 @@
 		</relationship>
 		<relationship name="parameters">
 			<destination>{0fe92f4e-26e9-499f-a93e-869619a91838}</destination>
+		</relationship>
+		<relationship name="banks">
+			<destination>{466cd811-fd9d-4b91-8f7e-be05df6e39be}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixer" id="{51cce4b0-497a-41a6-a257-0eabe5f7cfb6}">
@@ -93,12 +96,13 @@
 	<object class="MixerBusEffectChain" id="{a6a08d5d-3ab0-482b-ad95-304f9a0e16f4}">
 		<relationship name="effects">
 			<destination>{f50746be-8df6-4377-b271-f8e70cc329e1}</destination>
+			<destination>{a157dff1-3ebf-4d61-95b4-df73c3e9f2ab}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{e55b374f-c95b-473d-a29d-280b0922af3a}" />
 	<object class="SingleSound" id="{50ee6af3-3d1a-47de-8b2d-d9d88d209c70}">
 		<property name="volume">
-			<value>3.5</value>
+			<value>10</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{8706570e-9e15-477a-b13e-be272c3c3b5e}</destination>
@@ -106,4 +110,12 @@
 	</object>
 	<object class="MixerBusFader" id="{dd86d68f-5a19-4814-a0fe-200a73f8c0f9}" />
 	<object class="MixerBusFader" id="{f50746be-8df6-4377-b271-f8e70cc329e1}" />
+	<object class="SFXReverbEffect" id="{a157dff1-3ebf-4d61-95b4-df73c3e9f2ab}">
+		<property name="wetLevel">
+			<value>-17</value>
+		</property>
+		<property name="dryLevel">
+			<value>-14</value>
+		</property>
+	</object>
 </objects>

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8159630963854822754}
   - component: {fileID: 587247814602464128}
   - component: {fileID: -8734176345429209555}
+  - component: {fileID: 6468792179170319483}
   m_Layer: 0
   m_Name: SmallBox
   m_TagString: Untagged
@@ -158,3 +159,24 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &6468792179170319483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5710184773374325181}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f3b1e1efbc4ac48681883602dda0b5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound:
+    Guid:
+      Data1: -127203491
+      Data2: 1182289814
+      Data3: 1204304556
+      Data4: 1669799135
+    Path: event:/Interaction/collisions/cardboard hit
+  minSpeed: 0.5
+  maxSpeed: 8

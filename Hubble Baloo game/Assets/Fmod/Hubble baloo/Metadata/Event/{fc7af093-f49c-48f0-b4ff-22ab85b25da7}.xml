@@ -5,7 +5,7 @@
 			<value>small thump</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{03d98b62-cf22-4e81-b631-cad13227a84b}</destination>
@@ -96,6 +96,8 @@
 	<object class="MixerBusEffectChain" id="{9522bfcf-23e5-451b-964e-45ce8477fc2c}">
 		<relationship name="effects">
 			<destination>{2e0c54ac-e39f-49f6-af88-b7c058c1bf8a}</destination>
+			<destination>{f03bf53a-3328-4f63-a1df-abcd4c9ebc52}</destination>
+			<destination>{df4c6f02-412a-41ce-8167-4e2f7d21b522}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{580e3e3e-c7a5-4b94-992a-fff1ba3e9619}" />
@@ -113,6 +115,15 @@
 	</object>
 	<object class="MixerBusFader" id="{2f44654f-6a07-4802-9a95-73b9f1f7a072}" />
 	<object class="MixerBusFader" id="{2e0c54ac-e39f-49f6-af88-b7c058c1bf8a}" />
+	<object class="SpatialiserEffect" id="{f03bf53a-3328-4f63-a1df-abcd4c9ebc52}" />
+	<object class="SFXReverbEffect" id="{df4c6f02-412a-41ce-8167-4e2f7d21b522}">
+		<property name="wetLevel">
+			<value>-10</value>
+		</property>
+		<property name="dryLevel">
+			<value>-4.5</value>
+		</property>
+	</object>
 	<object class="SingleSound" id="{46915e76-7a42-43c2-9dd8-3f9fd447ad40}">
 		<relationship name="audioFile">
 			<destination>{8583efec-bed2-49d5-930e-9bb7fb2433a6}</destination>

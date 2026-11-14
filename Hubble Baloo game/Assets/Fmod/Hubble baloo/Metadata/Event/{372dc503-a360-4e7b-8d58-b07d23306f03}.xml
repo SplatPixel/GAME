@@ -5,10 +5,10 @@
 			<value>dryer ambient</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
-			<destination>{03d98b62-cf22-4e81-b631-cad13227a84b}</destination>
+			<destination>{5bb03b2a-6349-47f2-9904-bfb3c93b63f4}</destination>
 		</relationship>
 		<relationship name="mixer">
 			<destination>{3fe3d838-ccf1-4468-8427-b09772758cfb}</destination>
@@ -30,6 +30,9 @@
 		</relationship>
 		<relationship name="timeline">
 			<destination>{367da7de-91df-4c06-ad51-260be25df4e1}</destination>
+		</relationship>
+		<relationship name="banks">
+			<destination>{466cd811-fd9d-4b91-8f7e-be05df6e39be}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixer" id="{3fe3d838-ccf1-4468-8427-b09772758cfb}">
@@ -208,6 +211,8 @@
 	<object class="MixerBusEffectChain" id="{70b85eeb-0ecf-40ed-bced-673b59afe308}">
 		<relationship name="effects">
 			<destination>{c081736e-4439-401f-9b37-9b1cbc42ad38}</destination>
+			<destination>{75864685-d1b6-4a12-b8d1-9bc811e42ee1}</destination>
+			<destination>{af60f587-eb1f-4692-bfca-e3ed20897cc2}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{be944070-db01-4bf7-98d7-7e09bb77544c}" />
@@ -281,4 +286,13 @@
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{c081736e-4439-401f-9b37-9b1cbc42ad38}" />
+	<object class="SpatialiserEffect" id="{75864685-d1b6-4a12-b8d1-9bc811e42ee1}" />
+	<object class="SFXReverbEffect" id="{af60f587-eb1f-4692-bfca-e3ed20897cc2}">
+		<property name="wetLevel">
+			<value>-22</value>
+		</property>
+		<property name="dryLevel">
+			<value>-12</value>
+		</property>
+	</object>
 </objects>

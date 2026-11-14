@@ -5,7 +5,7 @@
 			<value>hollow thump</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{03d98b62-cf22-4e81-b631-cad13227a84b}</destination>
@@ -30,6 +30,9 @@
 		</relationship>
 		<relationship name="parameters">
 			<destination>{dc12dc70-c175-4f9f-9e24-24aaf45e1c91}</destination>
+		</relationship>
+		<relationship name="banks">
+			<destination>{466cd811-fd9d-4b91-8f7e-be05df6e39be}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixer" id="{7c513618-3a93-425b-9b71-449ab2e5e407}">
@@ -93,6 +96,8 @@
 	<object class="MixerBusEffectChain" id="{93f53867-7504-4d1a-9414-709c9106fdce}">
 		<relationship name="effects">
 			<destination>{1765bc13-e6c0-4d6e-a58a-c8564e8066aa}</destination>
+			<destination>{2c5cb454-5947-4c5e-811a-e745c799b955}</destination>
+			<destination>{18fa952c-3bbe-47da-94ac-0fc7bfd8cd7b}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{85a79ef2-5580-46a0-a6bf-ba490401b349}" />
@@ -105,6 +110,8 @@
 	</object>
 	<object class="MixerBusFader" id="{19d39e8e-aa73-411a-9096-4a634f2fae70}" />
 	<object class="MixerBusFader" id="{1765bc13-e6c0-4d6e-a58a-c8564e8066aa}" />
+	<object class="SpatialiserEffect" id="{2c5cb454-5947-4c5e-811a-e745c799b955}" />
+	<object class="SFXReverbEffect" id="{18fa952c-3bbe-47da-94ac-0fc7bfd8cd7b}" />
 	<object class="SingleSound" id="{42deb773-eaa1-4ea9-ba16-7ce3d2eef02c}">
 		<relationship name="audioFile">
 			<destination>{ac52992d-ed7b-4551-87fe-8228b0b49aa6}</destination>

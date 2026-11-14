@@ -5,7 +5,7 @@
 			<value>plastic hit</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{03d98b62-cf22-4e81-b631-cad13227a84b}</destination>
@@ -96,6 +96,8 @@
 	<object class="MixerBusEffectChain" id="{cbcb31e7-9965-4b4f-b312-40ce93b08253}">
 		<relationship name="effects">
 			<destination>{f1a4d55f-0124-4202-b727-53807709f1fe}</destination>
+			<destination>{1dcfd82e-78d6-452d-b3f8-93f94a81ab37}</destination>
+			<destination>{8a70d014-fc67-47b2-b82c-23d553d26f42}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{4d0d2f2a-d56d-4dcd-a91d-b716f0833c66}" />
@@ -141,6 +143,15 @@
 	</object>
 	<object class="MixerBusFader" id="{c4a41683-7ef3-4559-9b1b-de7ccc03beb5}" />
 	<object class="MixerBusFader" id="{f1a4d55f-0124-4202-b727-53807709f1fe}" />
+	<object class="SpatialiserEffect" id="{1dcfd82e-78d6-452d-b3f8-93f94a81ab37}" />
+	<object class="SFXReverbEffect" id="{8a70d014-fc67-47b2-b82c-23d553d26f42}">
+		<property name="wetLevel">
+			<value>-17</value>
+		</property>
+		<property name="dryLevel">
+			<value>-13.5</value>
+		</property>
+	</object>
 	<object class="SingleSound" id="{2654451d-2bfc-45f1-ad58-24906827008f}">
 		<relationship name="audioFile">
 			<destination>{5d4aeab2-6669-4240-8d7c-d0bc27ddb151}</destination>
