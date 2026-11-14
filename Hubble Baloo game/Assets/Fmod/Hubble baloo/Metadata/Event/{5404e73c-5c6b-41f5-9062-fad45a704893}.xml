@@ -31,6 +31,9 @@
 		<relationship name="parameters">
 			<destination>{b1d6d5c5-c4cd-4f24-b1ae-584dca9883be}</destination>
 		</relationship>
+		<relationship name="banks">
+			<destination>{466cd811-fd9d-4b91-8f7e-be05df6e39be}</destination>
+		</relationship>
 	</object>
 	<object class="EventMixer" id="{8bceef05-6eaa-449d-8fd6-bdb5713a597a}">
 		<relationship name="masterBus">
@@ -56,7 +59,11 @@
 			<destination>{2ca42417-df6c-4534-aa4e-daf058dcfc88}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{e3c56d2c-26da-4a4b-92a6-8e9f4868074c}" />
+	<object class="EventAutomatableProperties" id="{e3c56d2c-26da-4a4b-92a6-8e9f4868074c}">
+		<property name="maximumDistance">
+			<value>3.4000001</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{fc3fe66a-cea2-4798-a775-59f6b8a0ce25}" />
 	<object class="Timeline" id="{5bedf794-6b19-4ded-9bd7-45a4b76c5a82}">
 		<property name="isProxyEnabled">
