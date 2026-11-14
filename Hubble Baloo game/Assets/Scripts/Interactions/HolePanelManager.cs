@@ -332,7 +332,7 @@ public class HolePanelManager : MonoBehaviour
         if (Input.GetMouseButton(0))
         {
             foamTimer += Time.deltaTime;
-            if (!usestarted && minigame.isOpen){
+            if (!usestarted){
                 //Debug.Log("reached");
                 usesong = RuntimeManager.CreateInstance(foamUse);
                 usesong.start();
