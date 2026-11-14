@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 0f490a439cb2b4781965b3244b07755c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 60
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54f3cb805217f422a83a92ed4786a26b
+      internalID: 2048450226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 344
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8890c3217ad84472a269df74030d5c1
+      internalID: 532810902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 325
+        width: 21
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 535c84d51a1934ade96825dcdd4ce80e
+      internalID: -694765909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 334
+        width: 13
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca7c5769b9f9848ecbd6563d6abd0b9c
+      internalID: -1085620163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 320
+        width: 50
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa64be0c060c945999ef398abbd6a479
+      internalID: -168645987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 340
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 548952e14f3234ee5856f0658e53d384
+      internalID: -21361652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 362
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55661f52a20e04f4e8ac67f6846c9746
+      internalID: -1945560011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 362
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b5121ab8dae246e9af3bc6a9b5a5425
+      internalID: -885171211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 340
+        width: 54
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df467f379bd3b40548a174b2f5551fca
+      internalID: 284958411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 328
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cebf3b3f8c24a47f790084f79857fc2b
+      internalID: 460130462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 325
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e45f912cd47154eff95364cd0f5b2e20
+      internalID: -547869936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 265
+        width: 240
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f934d4da54c147c8859f27b917efdf3
+      internalID: 240119688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 270
+        width: 64
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62ab3a7e33ca9474698195bfad8d1d72
+      internalID: 1014949433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 293
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0115511d8d3f94c398dc1ae0f1dbdc1d
+      internalID: -658769166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 296
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6c28e34c22384dc6bf5e08e47fca198
+      internalID: -1694698700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 261
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49e29d4a4e214444d8da3f4501632660
+      internalID: 1262054169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 267
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ea2b1001b74a4105acdd98fe06bfb5b
+      internalID: 1279573329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_58
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 3
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e96aa5d72ec924b2284070856168b9cd
+      internalID: 1439708168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_60
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 3
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1affe4069c01f4869b32141d5513ec59
+      internalID: -1204342500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_the_furniture-Sheet_89
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 0
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 804c0194a09a74185bacb5325223880e
+      internalID: 727227046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      all_the_furniture-Sheet_0: 2120870630
+      all_the_furniture-Sheet_1: -2015314126
+      all_the_furniture-Sheet_10: -168645987
+      all_the_furniture-Sheet_11: -21361652
+      all_the_furniture-Sheet_12: -1945560011
+      all_the_furniture-Sheet_13: -885171211
+      all_the_furniture-Sheet_14: 821438713
+      all_the_furniture-Sheet_15: -694956192
+      all_the_furniture-Sheet_16: 284958411
+      all_the_furniture-Sheet_17: -1558806390
+      all_the_furniture-Sheet_18: -184847791
+      all_the_furniture-Sheet_19: -1292246575
+      all_the_furniture-Sheet_2: -2004708385
+      all_the_furniture-Sheet_20: 847122107
+      all_the_furniture-Sheet_21: -1942240069
+      all_the_furniture-Sheet_22: 460130462
+      all_the_furniture-Sheet_23: -547869936
+      all_the_furniture-Sheet_24: 240119688
+      all_the_furniture-Sheet_25: 1014949433
+      all_the_furniture-Sheet_26: 425031180
+      all_the_furniture-Sheet_27: -2122037709
+      all_the_furniture-Sheet_28: -658769166
+      all_the_furniture-Sheet_29: -1483504781
+      all_the_furniture-Sheet_3: 407929454
+      all_the_furniture-Sheet_30: -669685045
+      all_the_furniture-Sheet_31: 1224999224
+      all_the_furniture-Sheet_32: -126939573
+      all_the_furniture-Sheet_33: -1751333985
+      all_the_furniture-Sheet_34: -1430199085
+      all_the_furniture-Sheet_35: -384409157
+      all_the_furniture-Sheet_36: -1403650649
+      all_the_furniture-Sheet_37: -956307965
+      all_the_furniture-Sheet_38: -1694698700
+      all_the_furniture-Sheet_39: 574410714
+      all_the_furniture-Sheet_4: -363687914
+      all_the_furniture-Sheet_40: -919478987
+      all_the_furniture-Sheet_41: 827410606
+      all_the_furniture-Sheet_42: -1861833228
+      all_the_furniture-Sheet_43: 872110246
+      all_the_furniture-Sheet_44: -1085041846
+      all_the_furniture-Sheet_45: 2018184314
+      all_the_furniture-Sheet_46: 1445116571
+      all_the_furniture-Sheet_47: -1002493431
+      all_the_furniture-Sheet_48: -407864898
+      all_the_furniture-Sheet_49: 1336544669
+      all_the_furniture-Sheet_5: -563608891
+      all_the_furniture-Sheet_50: 614897713
+      all_the_furniture-Sheet_51: 1776005833
+      all_the_furniture-Sheet_52: 1262054169
+      all_the_furniture-Sheet_53: 1279573329
+      all_the_furniture-Sheet_54: 765524761
+      all_the_furniture-Sheet_55: -553444906
+      all_the_furniture-Sheet_56: 948522724
+      all_the_furniture-Sheet_57: -1043029243
+      all_the_furniture-Sheet_58: 1439708168
+      all_the_furniture-Sheet_59: 239728135
+      all_the_furniture-Sheet_6: 2048450226
+      all_the_furniture-Sheet_60: -1204342500
+      all_the_furniture-Sheet_61: -518147134
+      all_the_furniture-Sheet_62: 1307760589
+      all_the_furniture-Sheet_63: -509482017
+      all_the_furniture-Sheet_64: -647944672
+      all_the_furniture-Sheet_65: -1712513140
+      all_the_furniture-Sheet_66: -131582037
+      all_the_furniture-Sheet_67: -1424379547
+      all_the_furniture-Sheet_68: 1669516615
+      all_the_furniture-Sheet_69: -2012360945
+      all_the_furniture-Sheet_7: 532810902
+      all_the_furniture-Sheet_70: 277456243
+      all_the_furniture-Sheet_71: -673355947
+      all_the_furniture-Sheet_72: 742202290
+      all_the_furniture-Sheet_73: -1740277338
+      all_the_furniture-Sheet_74: 711715936
+      all_the_furniture-Sheet_75: 514243671
+      all_the_furniture-Sheet_76: 1970295871
+      all_the_furniture-Sheet_77: -853708528
+      all_the_furniture-Sheet_78: 1766297481
+      all_the_furniture-Sheet_79: 1842467631
+      all_the_furniture-Sheet_8: -694765909
+      all_the_furniture-Sheet_80: 2035723266
+      all_the_furniture-Sheet_81: -1524193487
+      all_the_furniture-Sheet_82: 290319527
+      all_the_furniture-Sheet_83: -2046921083
+      all_the_furniture-Sheet_84: -472489533
+      all_the_furniture-Sheet_85: -983620604
+      all_the_furniture-Sheet_86: -1658879953
+      all_the_furniture-Sheet_87: 1553157153
+      all_the_furniture-Sheet_88: -2008322928
+      all_the_furniture-Sheet_89: 727227046
+      all_the_furniture-Sheet_9: -1085620163
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
