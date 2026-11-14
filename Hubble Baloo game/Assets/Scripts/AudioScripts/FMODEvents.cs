@@ -13,6 +13,9 @@ public class FMODEvents : MonoBehaviour
 
     [field: Header("Interaction")]
 
+    [field: SerializeField]
+    public EventReference flicker { get; private set; }    
+
     // journals
 
     [field: SerializeField]
