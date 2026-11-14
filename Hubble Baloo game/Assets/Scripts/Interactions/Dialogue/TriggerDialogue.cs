@@ -11,6 +11,12 @@ public class TriggerDialogue : MonoBehaviour
     protected List<string> dialogueList = new List<string>();
     protected List<string> emotionList = new List<string>();
     [SerializeField] protected string songName = "";
+    bool[] played;
+
+    void Awake()
+    {
+        played = new bool[acts.Length];
+    }
 
     // Start is called before the first frame update
     void Start()
@@ -35,7 +41,10 @@ public class TriggerDialogue : MonoBehaviour
         }
     }
 
-    void OnTriggerEnter2D(Collider2D other) {
+    void OnTriggerEnter2D(Collider2D other) => TryTrigger(other);
+    void OnTriggerStay2D(Collider2D other)  => TryTrigger(other);
+
+    void TryTrigger(Collider2D other) {
         // if (other.CompareTag("Player")) {
         //     if (other.gameObject.TryGetComponent<Inventory>(out Inventory inventory)){
         //         if (requirement == "" || inventory.search(requirement) >= 1){
@@ -56,6 +65,8 @@ public class TriggerDialogue : MonoBehaviour
             return;
         }
 
+        if (played[index]) return;
+
         ActDialogue entry = acts[index];
 
         if (entry == null || entry.files == null || entry.files.Count == 0) return; // no dialogue set up for an act
@@ -67,9 +78,9 @@ public class TriggerDialogue : MonoBehaviour
             if (inventory.search(entry.requirement) < 1) return;
         }
 
+        played[index] = true;
         LoadDialogue(entry.files);
         DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList);
-        gameObject.SetActive(false);
 
     }
 
