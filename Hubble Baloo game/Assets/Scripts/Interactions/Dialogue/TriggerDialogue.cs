@@ -10,6 +10,7 @@ public class TriggerDialogue : MonoBehaviour
     protected List<string> nameList = new List<string>();
     protected List<string> dialogueList = new List<string>();
     protected List<string> emotionList = new List<string>();
+    [SerializeField] protected string songName = "";
 
     [SerializeField] protected string requirement = "";
 
@@ -45,7 +46,7 @@ public class TriggerDialogue : MonoBehaviour
         if (other.CompareTag("Player")) {
             if (other.gameObject.TryGetComponent<Inventory>(out Inventory inventory)){
                 if (requirement == "" || inventory.search(requirement) >= 1){
-                    DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList);
+                    DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList, songName);
                     gameObject.SetActive(false);
                 }
             }

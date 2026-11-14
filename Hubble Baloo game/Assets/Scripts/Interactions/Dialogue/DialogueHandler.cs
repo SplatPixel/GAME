@@ -20,10 +20,19 @@ public struct DialogueHead
     public int emotionNumber;
 }
 
+[System.Serializable]
+public struct DialogueSong
+{
+    public string songName;
+    public int songNumber;
+}
+
 public class DialogueHandler : MonoBehaviour
 {
     public static DialogueHandler Instance { get; private set; }
     public List<DialogueHead> dialogueHeads;
+    public List<DialogueSong> dialogueSongs;
+    private bool songPlaying = false;
     [SerializeField] private TextMeshProUGUI nameComponent;
     [SerializeField] private TextMeshProUGUI dialogueComponent;
     private Queue<string> dialogueQueue = new Queue<string>();
@@ -188,6 +197,10 @@ public class DialogueHandler : MonoBehaviour
         }
         else
         {
+            if (songPlaying) {
+                AudioManager.Instance.Allmusic.setParameterByName("transition", 1f);
+                songPlaying = false;
+            }
             nameComponent.text = "";
             dialogueComponent.text = "";
             dialogueRunning = false;
@@ -213,8 +226,18 @@ public class DialogueHandler : MonoBehaviour
         }
     }
 
-    public void DisplayDialogue(List<string> dialogueList, List<string> nameList, List<string> emotionList) {
+    public void DisplayDialogue(List<string> dialogueList, List<string> nameList, List<string> emotionList, string songName = "") {
         StateMachineGame.Instance.ChangeState(GameState.Dialogue);
+
+        if (songName != "") {
+            foreach (DialogueSong dialogueSong in dialogueSongs) {
+                if (dialogueSong.songName == songName) {
+                    AudioManager.Instance.Allmusic.setParameterByName("transition", (float) dialogueSong.songNumber);
+                    songPlaying = true;
+                    break;
+                }
+            }
+        }
 
         foreach (string text in dialogueList) {
             dialogueQueue.Enqueue(text);
@@ -239,6 +262,10 @@ public class DialogueHandler : MonoBehaviour
     private void skipDialogue() {
         StopAllCoroutines();
         AudioManager.Instance.StopMusic(Dialogue);
+        if (songPlaying) {
+            AudioManager.Instance.Allmusic.setParameterByName("transition", 1f);
+            songPlaying = false;
+        }
         while(dialogueQueue.Count > 0) {
             dialogueQueue.Dequeue();
         }

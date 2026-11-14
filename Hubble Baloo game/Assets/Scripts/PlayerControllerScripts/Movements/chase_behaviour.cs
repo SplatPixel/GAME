@@ -191,6 +191,7 @@ public class chase_behaviour : MonoBehaviour
     public float getDistanceTravelled() {
         return distanceTravelled;
     }
+    
     void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.yellow;
