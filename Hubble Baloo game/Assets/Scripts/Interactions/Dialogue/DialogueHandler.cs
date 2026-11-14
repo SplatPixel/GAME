@@ -84,16 +84,16 @@ public class DialogueHandler : MonoBehaviour
         if (dialogueRunning) {
             //somg
 
-        if (!izzystarted && dialogue != null && dialogue.izzydialogue)
-        {
+        //if (!izzystarted && dialogue != null && dialogue.izzydialogue)
+        //{
             // NEW: Only create the FMOD event if a valid event is assigned.
             // Prevents EventNotFoundException when the reference is empty.
-            if (!izzy.IsNull)
-            {
-                izzysong = RuntimeManager.CreateInstance(izzy);
-                Debug.Log("starting somg");
-                izzysong.start();
-                izzystarted = true;
+            //if (!izzy.IsNull)
+            //{
+                // izzysong = RuntimeManager.CreateInstance(izzy);
+                // Debug.Log("starting somg");
+                // izzysong.start();
+                // izzystarted = true;
 
                 // Temporarily disabled until chase music references
                 // are restored correctly.
@@ -101,13 +101,13 @@ public class DialogueHandler : MonoBehaviour
                 //     AudioManager.Instance.StopMusic(chase.finesong);
                 //     finestarted = false;
                 // }
-            }
-            else
-            {
+            //}
+           // else
+           // {
                 // The dialogue can continue without this optional music.
-                Debug.LogWarning("DialogueHandler: Izzy FMOD event is not assigned.");
-            }
-        }
+                //Debug.LogWarning("DialogueHandler: Izzy FMOD event is not assigned.");
+          //  }
+        //}
             if (dialogueComponent.text == currentLine) {
                 AudioManager.Instance.StopMusic(Dialogue);
             }
@@ -181,8 +181,8 @@ public class DialogueHandler : MonoBehaviour
                 }
             }
             Dialogue = RuntimeManager.CreateInstance(refDialogue);
-            Dialogue.setParameterByName("speaker", speakerNumber);
-            Dialogue.setParameterByName("emotion", emotionNumber);
+            FMODUnity.RuntimeManager.StudioSystem.setParameterByName("speaker", speakerNumber);
+            FMODUnity.RuntimeManager.StudioSystem.setParameterByName("emotion", emotionNumber);
             Dialogue.start();
 
         }
