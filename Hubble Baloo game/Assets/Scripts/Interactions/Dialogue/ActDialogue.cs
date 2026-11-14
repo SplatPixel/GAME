@@ -7,4 +7,7 @@ public class ActDialogue
 {
     public List<TextAsset> files;
     public string requirement = "";
+    public string songName = "";
+    public Sprite jsImage;
+    public Sprite backgroundImage;
 }
