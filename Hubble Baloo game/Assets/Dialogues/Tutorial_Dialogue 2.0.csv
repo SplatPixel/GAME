@@ -1,10 +1,18 @@
 Speaker,Portrait,Dialogue
-Lyra,neutraltalk,Senior citizen no. 3; reporting to the refinery?
+Lyra,neutraltalk,Senior citizen no. 3; reporting to Clarity-09?
 Duncan,smirk,Is resident pipsqueak here to supervise?
-Lyra,raspberry,On the left; sir Duncan; with the red marker.
-Lyra,smirk,Make sure I don't die.
-Duncan,smirk,Last thing to kill us here would be this ship opening up.
-Lyra,happy,Because you're here!
+Lyra,raspberry,Whatever; loser.
+Lyra,smirk,How'd it go?
+Duncan,smirk,Just fine. Made our quota; and we'll get our break.
+Lyra,happy,Back at it... in a week?
+Duncan,pissed,If we're lucky. Those bastards...
+Lyra,raspberry,You fit right in with those bastards.
+Duncan,smirk,Not wrong.
+Lyra,smirk,Heading to bed?
+Duncan,neutral,Yeah. I'm exhausted.
+Lyra,raspberry,And Captain didn't kick you out?
+Duncan,pissed,How'd you know?
+Lyra,smirk,He really doesn't like you.
 Duncan,pissed,I'll hit you.
-Lyra,raspberry,I'd win that fight; and you know it.
+Lyra,raspberry,I'd win that fight and you know it.
 Duncan,smirk,Not wrong.
