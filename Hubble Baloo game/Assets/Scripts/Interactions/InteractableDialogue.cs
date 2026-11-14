@@ -15,6 +15,8 @@ public class InteractableDialogue : Interactable
     private List<string> eEmotionList = new List<string>();
     private bool dialogueExhausted = false;
     [SerializeField] private string songName = "";
+    [SerializeField] private Sprite jsImage;
+    [SerializeField] private Sprite backgroundImage;
     public bool izzydialogue = true;
     
 
@@ -64,10 +66,10 @@ public class InteractableDialogue : Interactable
         //Debug.Log($"exhausted: {eDialogueList.Count}");
         // DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList);
         if (!dialogueExhausted) {
-            DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList, songName);
+            DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList, songName, jsImage, backgroundImage);
             dialogueExhausted = true;
         } else {
-            Debug.Log("Should be exhausted dialogue");
+            // Debug.Log("Should be exhausted dialogue");
             DialogueHandler.Instance.DisplayDialogue(eDialogueList, eNameList, eEmotionList);
         }
         

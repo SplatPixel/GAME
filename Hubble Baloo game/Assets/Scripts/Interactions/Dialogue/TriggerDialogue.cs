@@ -11,6 +11,8 @@ public class TriggerDialogue : MonoBehaviour
     protected List<string> dialogueList = new List<string>();
     protected List<string> emotionList = new List<string>();
     [SerializeField] protected string songName = "";
+    [SerializeField] protected Sprite jsImage;
+    [SerializeField] protected Sprite backgroundImage;
     bool[] played;
 
     void Awake()
@@ -80,7 +82,7 @@ public class TriggerDialogue : MonoBehaviour
 
         played[index] = true;
         LoadDialogue(entry.files);
-        DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList);
+        DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList, songName, jsImage, backgroundImage);
 
     }
 
