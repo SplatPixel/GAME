@@ -2,6 +2,8 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
+using FMODUnity;
+using FMOD.Studio;
 
 public class LightFlicker: MonoBehaviour
 {
@@ -20,5 +22,9 @@ public class LightFlicker: MonoBehaviour
     {
         float randomIntensity = Random.Range(minIntensity, maxIntensity);
         light.intensity = randomIntensity;
+        AudioManager.Instance.PlayOneShot(
+            FMODEvents.instance.flicker,
+            transform.position
+        );        
     }
 }
