@@ -100,6 +100,14 @@ public class StateMachineGame : MonoBehaviour
         //     ChangeAct(Act.ActThree);
         // }
 
+        if (currentAct == Act.Tutorial)
+        {
+            if (PlayerStateMachine.Instance.inventory.search("helmet") >= 1)
+            {
+                CompleteTutorial();
+            }
+        }
+
     }
 
     public void RevertState()
@@ -143,7 +151,7 @@ public class StateMachineGame : MonoBehaviour
 
         int parts = PlayerStateMachine.Instance.inventory.search("DEVICEPART");
 
-        // CHNAGE VALUES AFTER VERTICAL SLICE
+        
         if (parts >= 2)
         {
             ChangeAct(Act.ActThree);

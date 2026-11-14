@@ -4,8 +4,10 @@ using UnityEngine;
 
 public class DialogueTriggerJS : TriggerDialogue
 {
+    [SerializeField] protected TextAsset csvFile;
+    [SerializeField] protected string jsRequirement = "";
     public GameObject jSImage;
-    // Start is called before the first frame update
+    // Start is called before the first frame updat
     void Start()
     {
         if (csvFile != null) {
@@ -27,7 +29,7 @@ public class DialogueTriggerJS : TriggerDialogue
     void OnTriggerEnter2D(Collider2D other) {
         if (other.CompareTag("Player")) {
             if (other.gameObject.TryGetComponent<Inventory>(out Inventory inventory)){
-                if (requirement == "" || inventory.search(requirement) >= 1){
+                if (jsRequirement == "" || inventory.search(jsRequirement) >= 1){
                     JSDialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList, jSImage);
                     gameObject.SetActive(false);
                 }
