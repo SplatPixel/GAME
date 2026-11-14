@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{c882f151-9e3d-4b81-a178-3d3facf330d4}">
+		<property name="note">
+			<value>folder doesnt exist. it wont let me delete it</value>
+		</property>
+		<property name="assetPath">
+			<value>ambient effects/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8bbfbac8-1540-415e-82f6-260d44d8f12e}</destination>
+		</relationship>
+	</object>
+</objects>

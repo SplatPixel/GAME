@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{d02b8b85-3c01-47ac-97eb-5bf5353216f6}">
+		<property name="assetPath">
+			<value>real ambient effects/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8bbfbac8-1540-415e-82f6-260d44d8f12e}</destination>
+		</relationship>
+	</object>
+</objects>
