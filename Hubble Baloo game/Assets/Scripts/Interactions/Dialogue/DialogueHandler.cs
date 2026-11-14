@@ -44,6 +44,11 @@ public class DialogueHandler : MonoBehaviour
     [SerializeField] private float textSpeed = 0.06f;
     [SerializeField] private KeyCode interactKey = KeyCode.E;
     [SerializeField] private Image dialogueImage;
+    [SerializeField] private Image jsImageShower;
+    private bool hasJS = false;
+    private bool showJS = false;
+    private bool jsShown = false;
+    [SerializeField] private Image backgroundImage;
 
     // NEW: UI GameObjects displaying "E - Continue" and "C - Skip".
     [Header("Dialogue Button Prompts")]
@@ -72,6 +77,8 @@ public class DialogueHandler : MonoBehaviour
         }
         Instance = this;
         dialogueImage.gameObject.SetActive(false);
+        jsImageShower.gameObject.SetActive(false);
+        backgroundImage.gameObject.SetActive(false);
 
 
         // Dialogue = RuntimeManager.CreateInstance(refDialogue);
@@ -157,6 +164,26 @@ public class DialogueHandler : MonoBehaviour
                 }
             }
         }
+        if (showJS) {
+            StateMachineGame.Instance.ChangeState(GameState.MonsterDialogue);
+            jsImageShower.gameObject.SetActive(true);
+            if (!jsShown){
+                AudioManager.Instance.PlayOneShot(
+                    FMODEvents.instance.jumpscare,
+                    transform.position
+                ); 
+            }
+            jsShown = true;
+
+            if (Input.GetKeyDown(interactKey)) {
+                jsImageShower.gameObject.SetActive(false);
+                showJS = false;
+                hasJS = false;
+                jsShown = false;
+                StateMachineGame.Instance.RevertState();
+            }
+
+        }
     }
 
     void NextLine() {
@@ -206,10 +233,13 @@ public class DialogueHandler : MonoBehaviour
             dialogueRunning = false;
             firstLine = true;
             dialogueImage.gameObject.SetActive(false);
+            backgroundImage.gameObject.SetActive(false);
 
             // NEW: Hide E/C prompts on dialogue completion or skip.
             UpdateDialoguePrompts();
-
+            if (hasJS) {
+                showJS = true;
+            }
             StateMachineGame.Instance.RevertState();
         }
     }
@@ -226,9 +256,16 @@ public class DialogueHandler : MonoBehaviour
         }
     }
 
-    public void DisplayDialogue(List<string> dialogueList, List<string> nameList, List<string> emotionList, string songName = "") {
+    public void DisplayDialogue(List<string> dialogueList, List<string> nameList, List<string> emotionList, string songName = "", Sprite jsImage = null, Sprite background = null) {
         StateMachineGame.Instance.ChangeState(GameState.Dialogue);
-
+        if (jsImage != null) {
+            jsImageShower.sprite = jsImage;
+            hasJS = true;
+        }
+        if (background != null) {
+            backgroundImage.sprite = background;
+            backgroundImage.gameObject.SetActive(true);
+        }
         if (songName != "") {
             foreach (DialogueSong dialogueSong in dialogueSongs) {
                 if (dialogueSong.songName == songName) {
