@@ -5,7 +5,7 @@
 			<value>metal clang</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{03d98b62-cf22-4e81-b631-cad13227a84b}</destination>
@@ -96,6 +96,7 @@
 	<object class="MixerBusEffectChain" id="{4de8a3d0-5d91-43da-a1bf-e768742ccf49}">
 		<relationship name="effects">
 			<destination>{4a1540d6-4836-42ee-8093-628bd45e05f3}</destination>
+			<destination>{637a8101-ee08-452a-97c9-3bb8afa91c6c}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{413b5409-f80a-437f-a07c-c8c59a177ebc}" />
@@ -106,4 +107,5 @@
 	</object>
 	<object class="MixerBusFader" id="{b2d809a7-a20d-4152-905b-e83b49b19228}" />
 	<object class="MixerBusFader" id="{4a1540d6-4836-42ee-8093-628bd45e05f3}" />
+	<object class="SpatialiserEffect" id="{637a8101-ee08-452a-97c9-3bb8afa91c6c}" />
 </objects>

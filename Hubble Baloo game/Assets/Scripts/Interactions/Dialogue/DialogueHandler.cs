@@ -20,10 +20,19 @@ public struct DialogueHead
     public int emotionNumber;
 }
 
+[System.Serializable]
+public struct DialogueSong
+{
+    public string songName;
+    public int songNumber;
+}
+
 public class DialogueHandler : MonoBehaviour
 {
     public static DialogueHandler Instance { get; private set; }
     public List<DialogueHead> dialogueHeads;
+    public List<DialogueSong> dialogueSongs;
+    private bool songPlaying = false;
     [SerializeField] private TextMeshProUGUI nameComponent;
     [SerializeField] private TextMeshProUGUI dialogueComponent;
     private Queue<string> dialogueQueue = new Queue<string>();
@@ -35,6 +44,11 @@ public class DialogueHandler : MonoBehaviour
     [SerializeField] private float textSpeed = 0.06f;
     [SerializeField] private KeyCode interactKey = KeyCode.E;
     [SerializeField] private Image dialogueImage;
+    [SerializeField] private Image jsImageShower;
+    private bool hasJS = false;
+    private bool showJS = false;
+    private bool jsShown = false;
+    [SerializeField] private Image backgroundImage;
 
     // NEW: UI GameObjects displaying "E - Continue" and "C - Skip".
     [Header("Dialogue Button Prompts")]
@@ -63,6 +77,8 @@ public class DialogueHandler : MonoBehaviour
         }
         Instance = this;
         dialogueImage.gameObject.SetActive(false);
+        jsImageShower.gameObject.SetActive(false);
+        backgroundImage.gameObject.SetActive(false);
 
 
         // Dialogue = RuntimeManager.CreateInstance(refDialogue);
@@ -84,16 +100,16 @@ public class DialogueHandler : MonoBehaviour
         if (dialogueRunning) {
             //somg
 
-        if (!izzystarted && dialogue != null && dialogue.izzydialogue)
-        {
+        //if (!izzystarted && dialogue != null && dialogue.izzydialogue)
+        //{
             // NEW: Only create the FMOD event if a valid event is assigned.
             // Prevents EventNotFoundException when the reference is empty.
-            if (!izzy.IsNull)
-            {
-                izzysong = RuntimeManager.CreateInstance(izzy);
-                Debug.Log("starting somg");
-                izzysong.start();
-                izzystarted = true;
+            //if (!izzy.IsNull)
+            //{
+                // izzysong = RuntimeManager.CreateInstance(izzy);
+                // Debug.Log("starting somg");
+                // izzysong.start();
+                // izzystarted = true;
 
                 // Temporarily disabled until chase music references
                 // are restored correctly.
@@ -101,13 +117,13 @@ public class DialogueHandler : MonoBehaviour
                 //     AudioManager.Instance.StopMusic(chase.finesong);
                 //     finestarted = false;
                 // }
-            }
-            else
-            {
+            //}
+           // else
+           // {
                 // The dialogue can continue without this optional music.
-                Debug.LogWarning("DialogueHandler: Izzy FMOD event is not assigned.");
-            }
-        }
+                //Debug.LogWarning("DialogueHandler: Izzy FMOD event is not assigned.");
+          //  }
+        //}
             if (dialogueComponent.text == currentLine) {
                 AudioManager.Instance.StopMusic(Dialogue);
             }
@@ -148,6 +164,26 @@ public class DialogueHandler : MonoBehaviour
                 }
             }
         }
+        if (showJS) {
+            StateMachineGame.Instance.ChangeState(GameState.MonsterDialogue);
+            jsImageShower.gameObject.SetActive(true);
+            if (!jsShown){
+                AudioManager.Instance.PlayOneShot(
+                    FMODEvents.instance.jumpscare,
+                    transform.position
+                ); 
+            }
+            jsShown = true;
+
+            if (Input.GetKeyDown(interactKey)) {
+                jsImageShower.gameObject.SetActive(false);
+                showJS = false;
+                hasJS = false;
+                jsShown = false;
+                StateMachineGame.Instance.RevertState();
+            }
+
+        }
     }
 
     void NextLine() {
@@ -181,22 +217,29 @@ public class DialogueHandler : MonoBehaviour
                 }
             }
             Dialogue = RuntimeManager.CreateInstance(refDialogue);
-            Dialogue.setParameterByName("speaker", speakerNumber);
-            Dialogue.setParameterByName("emotion", emotionNumber);
+            FMODUnity.RuntimeManager.StudioSystem.setParameterByName("speaker", speakerNumber);
+            FMODUnity.RuntimeManager.StudioSystem.setParameterByName("emotion", emotionNumber);
             Dialogue.start();
 
         }
         else
         {
+            if (songPlaying) {
+                AudioManager.Instance.Allmusic.setParameterByName("transition", 1f);
+                songPlaying = false;
+            }
             nameComponent.text = "";
             dialogueComponent.text = "";
             dialogueRunning = false;
             firstLine = true;
             dialogueImage.gameObject.SetActive(false);
+            backgroundImage.gameObject.SetActive(false);
 
             // NEW: Hide E/C prompts on dialogue completion or skip.
             UpdateDialoguePrompts();
-
+            if (hasJS) {
+                showJS = true;
+            }
             StateMachineGame.Instance.RevertState();
         }
     }
@@ -213,8 +256,25 @@ public class DialogueHandler : MonoBehaviour
         }
     }
 
-    public void DisplayDialogue(List<string> dialogueList, List<string> nameList, List<string> emotionList) {
+    public void DisplayDialogue(List<string> dialogueList, List<string> nameList, List<string> emotionList, string songName = "", Sprite jsImage = null, Sprite background = null) {
         StateMachineGame.Instance.ChangeState(GameState.Dialogue);
+        if (jsImage != null) {
+            jsImageShower.sprite = jsImage;
+            hasJS = true;
+        }
+        if (background != null) {
+            backgroundImage.sprite = background;
+            backgroundImage.gameObject.SetActive(true);
+        }
+        if (songName != "") {
+            foreach (DialogueSong dialogueSong in dialogueSongs) {
+                if (dialogueSong.songName == songName) {
+                    AudioManager.Instance.Allmusic.setParameterByName("transition", (float) dialogueSong.songNumber);
+                    songPlaying = true;
+                    break;
+                }
+            }
+        }
 
         foreach (string text in dialogueList) {
             dialogueQueue.Enqueue(text);
@@ -239,6 +299,10 @@ public class DialogueHandler : MonoBehaviour
     private void skipDialogue() {
         StopAllCoroutines();
         AudioManager.Instance.StopMusic(Dialogue);
+        if (songPlaying) {
+            AudioManager.Instance.Allmusic.setParameterByName("transition", 1f);
+            songPlaying = false;
+        }
         while(dialogueQueue.Count > 0) {
             dialogueQueue.Dequeue();
         }

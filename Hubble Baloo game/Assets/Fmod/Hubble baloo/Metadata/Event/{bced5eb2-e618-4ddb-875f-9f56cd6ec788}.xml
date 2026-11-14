@@ -3,7 +3,8 @@
 	<object class="Event" id="{bced5eb2-e618-4ddb-875f-9f56cd6ec788}">
 		<property name="note">
 			<value>0 - normal
-</value>
+1 - shakey
+2 - angy</value>
 		</property>
 		<property name="name">
 			<value>Lyra</value>

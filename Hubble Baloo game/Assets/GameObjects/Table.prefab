@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6750301224286901944}
   - component: {fileID: 2770932710763314295}
   - component: {fileID: 2560411870190030680}
+  - component: {fileID: 7818256350432739749}
   m_Layer: 0
   m_Name: Table
   m_TagString: Untagged
@@ -158,3 +159,24 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 1.0851884, y: 0.41524732}
   m_EdgeRadius: 0
+--- !u!114 &7818256350432739749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6058000738085631880}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f3b1e1efbc4ac48681883602dda0b5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound:
+    Guid:
+      Data1: 2094555363
+      Data2: 1205383736
+      Data3: -1869354049
+      Data4: 361527157
+    Path: event:/Interaction/collisions/metal big thump
+  minSpeed: 0.5
+  maxSpeed: 8
