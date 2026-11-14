@@ -108,6 +108,22 @@ public class StateMachineGame : MonoBehaviour
             }
         }
 
+        if (currentAct == Act.ActTwo)
+        {
+            if (PlayerStateMachine.Instance.inventory.search("Energy Cell") == 1)
+            {
+                ChangeAct(Act.ActThree);
+            }
+        }
+
+        if (currentAct == Act.ActOne)
+        {
+            if (PlayerStateMachine.Instance.inventory.search("Trigger") == 1)
+            {
+                ChangeAct(Act.ActTwo);
+            }
+        }
+        
     }
 
     public void RevertState()
@@ -140,7 +156,6 @@ public class StateMachineGame : MonoBehaviour
         //Debug.Log("rules applied HAHA");
 
         ApplyRules(currentState);
-        if (next == GameState.Hub) RefreshAct();
         
         //OnEnterState(currentState);
     }
@@ -148,15 +163,12 @@ public class StateMachineGame : MonoBehaviour
     public void RefreshAct(){
         // If player is back in hub and has collected the device part the act will change
         //if (currentAct == Act.Tutorial) return;   // ended by the title screen, not parts
-
-        int parts = PlayerStateMachine.Instance.inventory.search("DEVICEPART");
-
         
-        if (parts >= 2)
+        if (PlayerStateMachine.Instance.inventory.search("Energy Cell") == 1)
         {
             ChangeAct(Act.ActThree);
         }
-        else if (parts == 1)
+        else if (PlayerStateMachine.Instance.inventory.search("Trigger") == 1)
         {
             ChangeAct(Act.ActTwo);
         }

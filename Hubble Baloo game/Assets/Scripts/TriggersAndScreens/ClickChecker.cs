@@ -24,7 +24,7 @@ public class ClickChecker : MonoBehaviour
         {
             if (tabbedin)
             {
-                SceneManager.LoadScene("Tech Demo Room");
+                SceneManager.LoadScene("Tutorial Intro");
                 titleMusic.PlayButtonSound();
             }
             tabbedin = true;
