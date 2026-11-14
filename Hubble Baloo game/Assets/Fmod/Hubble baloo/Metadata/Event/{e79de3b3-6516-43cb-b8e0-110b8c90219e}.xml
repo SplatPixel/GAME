@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{e79de3b3-6516-43cb-b8e0-110b8c90219e}">
+		<property name="note">
+			<value>0 - normal
+1 - shakey
+2 - angy</value>
+		</property>
 		<property name="name">
 			<value>Arik</value>
 		</property>
@@ -235,6 +240,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{f764dfd7-3aa9-4026-a103-7ed7a6ba9dbb}">
+		<property name="volume">
+			<value>10</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{5b8f05fb-bb5a-4916-b4f2-172c516ded05}</destination>
 		</relationship>
@@ -537,6 +545,9 @@
 		<property name="timelockedOffset">
 			<value>2.930383835453382</value>
 		</property>
+		<property name="volume">
+			<value>-6</value>
+		</property>
 		<relationship name="audioFile">
 			<destination>{9423ffe7-e8a1-4920-9230-b2f34494116e}</destination>
 		</relationship>
@@ -687,6 +698,9 @@
 		<property name="length">
 			<value>0.5</value>
 		</property>
+		<property name="volume">
+			<value>-8</value>
+		</property>
 		<relationship name="sounds">
 			<destination>{7aa37010-5f68-4c4d-8427-d3026babdd50}</destination>
 			<destination>{52cc2f51-9dc3-4b12-adcb-d247fc1e1f4b}</destination>
@@ -701,6 +715,9 @@
 		</property>
 		<property name="length">
 			<value>0.5</value>
+		</property>
+		<property name="volume">
+			<value>-7.5</value>
 		</property>
 		<relationship name="sounds">
 			<destination>{1dc1bd33-1810-42c1-9d03-de55b80b84cb}</destination>

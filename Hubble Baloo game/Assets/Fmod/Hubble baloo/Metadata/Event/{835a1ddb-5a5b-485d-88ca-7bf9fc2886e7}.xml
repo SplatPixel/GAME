@@ -2,7 +2,9 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{835a1ddb-5a5b-485d-88ca-7bf9fc2886e7}">
 		<property name="note">
-			<value>0 - normal</value>
+			<value>0 - normal
+1 - shakey
+2 - angy</value>
 		</property>
 		<property name="name">
 			<value>duncan</value>
