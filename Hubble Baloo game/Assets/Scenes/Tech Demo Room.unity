@@ -79157,7 +79157,7 @@ MonoBehaviour:
   player: {fileID: 4014391734367251554}
   playerTimerExtension: 3
   keepOpenProx: 1
-  ActsToChange: 01000000
+  ActsToChange: 02000000
   reasonForNoOpen: 
 --- !u!1 &1082908824
 GameObject:
@@ -81359,7 +81359,7 @@ MonoBehaviour:
   player: {fileID: 4014391734367251554}
   playerTimerExtension: 3
   keepOpenProx: 1
-  ActsToChange: 01000000
+  ActsToChange: 02000000
   reasonForNoOpen: 
 --- !u!43 &1120283298
 Mesh:
@@ -88953,7 +88953,7 @@ MonoBehaviour:
     requirement: 
   songName: 
   csvFile: {fileID: 4900000, guid: 9545ffd27e302f646bd7281eb2546ea9, type: 3}
-  jsRequirement: 
+  jsRequirement: Energy Cell
   jSImage: {fileID: 25225463}
 --- !u!43 &1309552934
 Mesh:
@@ -94045,19 +94045,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3826917588552537212, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
       propertyPath: m_Size.x
-      value: 1.8383868
+      value: 0.95611715
       objectReference: {fileID: 0}
     - target: {fileID: 3826917588552537212, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
       propertyPath: m_Size.y
-      value: 1.2953408
+      value: 0.24280882
       objectReference: {fileID: 0}
     - target: {fileID: 3826917588552537212, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
       propertyPath: m_Offset.x
-      value: 0.03810838
+      value: 0.061326027
       objectReference: {fileID: 0}
     - target: {fileID: 3826917588552537212, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
       propertyPath: m_Offset.y
-      value: -0.14767039
+      value: 0.3785956
       objectReference: {fileID: 0}
     - target: {fileID: 7594042259353519717, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
       propertyPath: m_Icon
@@ -94069,15 +94069,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7594042259353519717, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8537216157116400003, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.519
+      value: -0.58
       objectReference: {fileID: 0}
     - target: {fileID: 8537216157116400003, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.319
+      value: -3.89
       objectReference: {fileID: 0}
     - target: {fileID: 8537216157116400003, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
       propertyPath: m_LocalPosition.z
@@ -124350,7 +124350,7 @@ MonoBehaviour:
   player: {fileID: 4014391734367251554}
   playerTimerExtension: 3
   keepOpenProx: 1
-  ActsToChange: 01000000
+  ActsToChange: 0100000002000000
   reasonForNoOpen: 
 --- !u!1001 &1781827733
 PrefabInstance:
@@ -133099,7 +133099,7 @@ MonoBehaviour:
   player: {fileID: 4014391734367251554}
   playerTimerExtension: 3
   keepOpenProx: 1
-  ActsToChange: 01000000
+  ActsToChange: 0100000002000000
   reasonForNoOpen: 
 --- !u!43 &1984021563
 Mesh:
@@ -134536,7 +134536,7 @@ MonoBehaviour:
   player: {fileID: 4014391734367251554}
   playerTimerExtension: 3
   keepOpenProx: 1
-  ActsToChange: 01000000
+  ActsToChange: 0100000002000000
   reasonForNoOpen: 
 --- !u!1001 &2010987264
 PrefabInstance:
@@ -141740,11 +141740,19 @@ PrefabInstance:
       value: helmet
       objectReference: {fileID: 0}
     - target: {fileID: 3251103777360668417, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
+      propertyPath: acts.Array.data[2].requirement
+      value: Trigger
+      objectReference: {fileID: 0}
+    - target: {fileID: 3251103777360668417, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
       propertyPath: acts.Array.data[0].files.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3251103777360668417, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
       propertyPath: acts.Array.data[1].files.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3251103777360668417, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
+      propertyPath: acts.Array.data[2].files.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3251103777360668417, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
@@ -141755,6 +141763,10 @@ PrefabInstance:
       propertyPath: acts.Array.data[1].files.Array.data[0]
       value: 
       objectReference: {fileID: 4900000, guid: ba6e07fd71247f37ba71bd8f76169e6a, type: 3}
+    - target: {fileID: 3251103777360668417, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
+      propertyPath: acts.Array.data[2].files.Array.data[0]
+      value: 
+      objectReference: {fileID: 4900000, guid: c95c6e346a05b2a47b9ebcb1f68dd2e0, type: 3}
     - target: {fileID: 7594042259353519717, guid: 846e567e953e42b4bbe14e67479f7179, type: 3}
       propertyPath: m_Name
       value: DialogueTrigger
