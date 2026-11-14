@@ -23,6 +23,10 @@ public class HoleMinigame : MonoBehaviour
     [Header("Close Minigame Prompt")]
     public GameObject minigameClosePrompt;
 
+    // For darkening screen when Minigame is open
+    [Header("Minigame Background")]
+    public GameObject minigameDarkOverlay;
+
     // The currently active hole's UI panel.
     private GameObject holePanel;
 
@@ -157,6 +161,11 @@ public class HoleMinigame : MonoBehaviour
             // Activate the minigame UI.
             holePanel.SetActive(true);
 
+            if (minigameDarkOverlay != null)
+            {
+                minigameDarkOverlay.SetActive(true);
+            }
+
             // NEW: Show the gun when the minigame opens.
             if (minigameGun != null)
             {
@@ -219,6 +228,11 @@ public class HoleMinigame : MonoBehaviour
 
             // Hide the panel without destroying it.
             holePanel.SetActive(false);
+
+            if (minigameDarkOverlay != null)
+            {
+                minigameDarkOverlay.SetActive(false);
+            }
             cursorParticles.deactivate();
         }
 
