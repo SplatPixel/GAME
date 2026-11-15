@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6569493229459650435}
   - component: {fileID: 5407569176353629297}
   - component: {fileID: 6653395390076500026}
+  - component: {fileID: -506442024782612334}
   m_Layer: 0
   m_Name: bandages
   m_TagString: Untagged
@@ -158,3 +159,24 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 0.3, y: 0.23333333}
   m_EdgeRadius: 0
+--- !u!114 &-506442024782612334
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6698937136823125434}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f3b1e1efbc4ac48681883602dda0b5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound:
+    Guid:
+      Data1: -127203491
+      Data2: 1182289814
+      Data3: 1204304556
+      Data4: 1669799135
+    Path: event:/Interaction/collisions/cardboard hit
+  minSpeed: 0.5
+  maxSpeed: 8

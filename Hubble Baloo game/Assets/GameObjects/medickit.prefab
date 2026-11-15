@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8929852807639619887}
   - component: {fileID: -2664207172470681683}
   - component: {fileID: 3349498909922491597}
+  - component: {fileID: -4508275040604287922}
   m_Layer: 0
   m_Name: medickit
   m_TagString: Untagged
@@ -158,3 +159,24 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 0.45, y: 0.38333333}
   m_EdgeRadius: 0
+--- !u!114 &-4508275040604287922
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6344295101276895466}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f3b1e1efbc4ac48681883602dda0b5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sound:
+    Guid:
+      Data1: -59051885
+      Data2: 1223750812
+      Data3: -1423769676
+      Data4: -1487031675
+    Path: event:/Interaction/collisions/small thump
+  minSpeed: 0.5
+  maxSpeed: 8
