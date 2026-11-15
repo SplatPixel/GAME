@@ -15,6 +15,8 @@ public class HolePanelManager : MonoBehaviour
 
     [Header("Grid Settings")]
 
+    public bool canPlayFoamSound = false;
+
     // Number of logical tiles in the hole.
     private GameObject foamBar;
 
@@ -332,7 +334,7 @@ public class HolePanelManager : MonoBehaviour
         if (Input.GetMouseButton(0))
         {
             foamTimer += Time.deltaTime;
-            if (!usestarted && minigame.isOpen){
+            if (!usestarted && canPlayFoamSound){
                 //Debug.Log("reached");
                 usesong = RuntimeManager.CreateInstance(foamUse);
                 usesong.start();
