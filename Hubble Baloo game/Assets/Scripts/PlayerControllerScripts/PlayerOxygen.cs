@@ -219,11 +219,15 @@ public class PlayerOxygen : MonoBehaviour
             
         }
         
-
+        if (oxygenChange < 0 || (!timerOn && !timerOnMon)) {
+            //changing values
+            oxygen += oxygenChange;
+            oxygen = Mathf.Clamp(oxygen, 0, maxOxygen); //just incase it goes over
+        }
 
         //changing values
-        oxygen += oxygenChange;
-        oxygen = Mathf.Clamp(oxygen, 0, maxOxygen); //just incase it goes over
+        // oxygen += oxygenChange;
+        // oxygen = Mathf.Clamp(oxygen, 0, maxOxygen); //just incase it goes over
 
         oxygenBar.SetValue(oxygen);
         if(oxygen >= 75){ //crappy way of making the parameter match health

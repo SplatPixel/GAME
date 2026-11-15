@@ -30,7 +30,9 @@ public class JournalScript : Interactable
     void Start()
     {
         type = "Journal";
-        journalPanel.SetActive(false);
+        if (journalPanel != null) {
+            journalPanel.SetActive(false);
+        }
 
         // NEW: Hide prompt when starting the game.
         if (closePrompt != null)

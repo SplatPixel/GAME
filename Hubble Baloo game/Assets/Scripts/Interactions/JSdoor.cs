@@ -42,7 +42,7 @@ public class JSDoor : Door
     public override void interactWith(GameObject interactor) {
         if (!isShowing) {
             SetPopup(true);
-            StateMachineGame.Instance.ChangeState(GameState.JSRoom);
+            StateMachineGame.Instance.ChangeState(GameState.Cutscene);
             AudioManager.Instance.PlayOneShot(
                 FMODEvents.instance.jumpscare,
                 transform.position
