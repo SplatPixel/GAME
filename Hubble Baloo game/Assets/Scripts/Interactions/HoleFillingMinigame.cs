@@ -160,6 +160,7 @@ public class HoleMinigame : MonoBehaviour
 
             // Activate the minigame UI.
             holePanel.SetActive(true);
+            holeManager.canPlayFoamSound = true;
 
             if (minigameDarkOverlay != null)
             {
@@ -228,6 +229,7 @@ public class HoleMinigame : MonoBehaviour
 
             // Hide the panel without destroying it.
             holePanel.SetActive(false);
+            holeManager.canPlayFoamSound = false;
 
             if (minigameDarkOverlay != null)
             {
