@@ -15,14 +15,14 @@ public class InteractionDetector : MonoBehaviour
     private bool keyHeld = false;
 
     // NEW: Prefab with a SpriteRenderer that displays the key above the player's head.
-    [Header("Interaction Prompt")]
-    [SerializeField] private GameObject promptPrefab;
+    // [Header("Interaction Prompt")]
+    // [SerializeField] private GameObject promptPrefab;
 
     // NEW: World-space offset, so the key stays above the player during rotation.
     [SerializeField] private Vector3 promptOffset = new Vector3(0, 1f, 0);
 
-    private GameObject promptInstance;
-    private SpriteRenderer promptRenderer;
+    // private GameObject promptInstance;
+    // private SpriteRenderer promptRenderer;
     [SerializeField] private Sprite eKeySprite;
     private GameObject interactablePrompt;
     private SpriteRenderer interactablePromptRenderer;
@@ -30,25 +30,25 @@ public class InteractionDetector : MonoBehaviour
     // NEW: Create a single prompt, independent of the Player's transform hierarchy.
     void Start()
     {
-        if (promptPrefab != null)
-        {
-            promptInstance = Instantiate(promptPrefab);
-            promptInstance.transform.position = transform.position + promptOffset;
-            promptInstance.transform.rotation = Quaternion.identity;
-            promptRenderer = promptInstance.GetComponent<SpriteRenderer>();
-            promptInstance.SetActive(false);
-        }
+        // if (promptPrefab != null)
+        // {
+        //     promptInstance = Instantiate(promptPrefab);
+        //     promptInstance.transform.position = transform.position + promptOffset;
+        //     promptInstance.transform.rotation = Quaternion.identity;
+        //     promptRenderer = promptInstance.GetComponent<SpriteRenderer>();
+        //     promptInstance.SetActive(false);
+        // }
     }
 
     // NEW: Follow world position, not player rotation. Runs after Update.
-    void LateUpdate()
-    {
-        if (promptInstance == null)
-            return;
+    // void LateUpdate()
+    // {
+    //     if (promptInstance == null)
+    //         return;
 
-        promptInstance.transform.position = transform.position + promptOffset;
-        promptInstance.transform.rotation = Quaternion.identity;
-    }
+    //     promptInstance.transform.position = transform.position + promptOffset;
+    //     promptInstance.transform.rotation = Quaternion.identity;
+    // }
 
     // Update is called once per frame
     void Update()
@@ -63,7 +63,7 @@ public class InteractionDetector : MonoBehaviour
         }
 
         // NEW: Show/hide the sprite of the currently selected interactable.
-        UpdatePrompt(selectedInteractable);
+        // UpdatePrompt(selectedInteractable);
 
         if (selectedInteractable != null) {
             if (interactablePrompt == null) {
@@ -107,36 +107,36 @@ public class InteractionDetector : MonoBehaviour
     }
 
     // NEW: Read the target's key sprite and display it above the player.
-    private void UpdatePrompt(Interactable interactable)
-    {
-        if (promptInstance == null || promptRenderer == null)
-            return;
+    // private void UpdatePrompt(Interactable interactable)
+    // {
+    //     if (promptInstance == null || promptRenderer == null)
+    //         return;
 
-        if (interactable == null)
-        {
-            promptInstance.SetActive(false);
-            return;
-        }
+    //     if (interactable == null)
+    //     {
+    //         promptInstance.SetActive(false);
+    //         return;
+    //     }
 
         
-        // NEW: Look for our KeyPromptSprite component
-        // on the selected interactable object.
-        KeyPromptSprite target =
-            interactable.GetComponent<KeyPromptSprite>();
+    //     // NEW: Look for our KeyPromptSprite component
+    //     // on the selected interactable object.
+    //     KeyPromptSprite target =
+    //         interactable.GetComponent<KeyPromptSprite>();
 
-        // If a sprite has been assigned, display it.
-        if (target != null && target.keySprite != null)
-        {
-            promptRenderer.sprite = target.keySprite;
-            promptInstance.SetActive(true);
-        }
-        else
-        {
-            // Hide the prompt if no sprite is assigned.
-            promptInstance.SetActive(false);
-        }
+    //     // If a sprite has been assigned, display it.
+    //     if (target != null && target.keySprite != null)
+    //     {
+    //         promptRenderer.sprite = target.keySprite;
+    //         promptInstance.SetActive(true);
+    //     }
+    //     else
+    //     {
+    //         // Hide the prompt if no sprite is assigned.
+    //         promptInstance.SetActive(false);
+    //     }
 
-    }
+    // }
 
     // ORIGINAL: Look for interactables within a box in front of the player.
     private List<Interactable> getInteractables() {
@@ -184,10 +184,10 @@ public class InteractionDetector : MonoBehaviour
     // NEW: Destroy the separately instantiated prompt when the player is destroyed.
     void OnDestroy()
     {
-        if (promptInstance != null)
-        {
-            Destroy(promptInstance);
-        }
+        // if (promptInstance != null)
+        // {
+        //     Destroy(promptInstance);
+        // }
         if (interactablePrompt != null) {
             Destroy(interactablePrompt);
         }

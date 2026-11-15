@@ -2,10 +2,16 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+// public struct InventoryItem {
+//     public string itemName;
+//     public Sprite itemSprite;
+// }
+
 public class Inventory : MonoBehaviour
 {
 
     [SerializeField] private List<Item> itemList = new List<Item>();
+    public List<string> nonImportantItems = new List<string> {"piece of yarn", "EnergyPickup"};
 
     public bool addToInventory(GameObject item) {
         if (item.TryGetComponent<Item>(out Item itemComponent)) {
@@ -23,7 +29,6 @@ public class Inventory : MonoBehaviour
 
     public bool addToInventory(Item item) {
         itemList.Add(item);
-
         item.gameObject.SetActive(false);
 
         return true;
@@ -47,6 +52,18 @@ public class Inventory : MonoBehaviour
             }
         }
         return false;
+    }
+
+    public List<Sprite> getVisibleInventory() {
+        List<Sprite> result = new List<Sprite>();
+        foreach(Item item in itemList) {
+            if (!nonImportantItems.Contains(item.getName())) {
+                if (item.gameObject.TryGetComponent<SpriteRenderer>(out SpriteRenderer spriteRenderer)) {
+                    result.Add(spriteRenderer.sprite);
+                }
+            }
+        }
+        return result;
     }
 
 }
