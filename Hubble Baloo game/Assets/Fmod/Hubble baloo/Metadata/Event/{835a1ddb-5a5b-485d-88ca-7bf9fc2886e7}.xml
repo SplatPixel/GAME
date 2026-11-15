@@ -395,6 +395,9 @@
 		<property name="timelockedOffset">
 			<value>2.9560834900489894</value>
 		</property>
+		<property name="volume">
+			<value>-4.5</value>
+		</property>
 		<relationship name="audioFile">
 			<destination>{d2279d4d-277f-42e0-ad76-4f2ec91348f9}</destination>
 		</relationship>
@@ -526,6 +529,9 @@
 		<property name="length">
 			<value>0.5</value>
 		</property>
+		<property name="volume">
+			<value>-3</value>
+		</property>
 		<relationship name="sounds">
 			<destination>{b8d0fa04-5851-44f5-8606-e5e07862f7ce}</destination>
 			<destination>{8ea21976-feec-47cf-a900-f21098dfcc69}</destination>
@@ -539,6 +545,9 @@
 		</property>
 		<property name="length">
 			<value>0.5</value>
+		</property>
+		<property name="volume">
+			<value>-4.5</value>
 		</property>
 		<relationship name="sounds">
 			<destination>{7aa29c57-2698-49e9-88aa-664695520ceb}</destination>
