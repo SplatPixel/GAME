@@ -16,6 +16,7 @@ public class ClickChecker : MonoBehaviour
     }
 
     [SerializeField] TitleMusic titleMusic;
+    [SerializeField] AudioManager AudioManager;
 
     // Update is called once per frame
     void Update()
@@ -23,7 +24,7 @@ public class ClickChecker : MonoBehaviour
         if (Input.anyKeyDown)
         {
             if (tabbedin)
-            {
+            {                
                 SceneManager.LoadScene("Tutorial Intro");
                 titleMusic.PlayButtonSound();
             }

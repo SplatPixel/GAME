@@ -48,9 +48,6 @@ public class JSDialogueHandler : MonoBehaviour
         if (chase == null){
             chase = FindObjectOfType<chase_behaviour>();
         }
-        if (AudioManager == null){
-            AudioManager = FindObjectOfType<AudioManager>();
-        }
         if (dialogue == null)
         {
             dialogue = FindObjectOfType<InteractableDialogue>();
@@ -65,7 +62,7 @@ public class JSDialogueHandler : MonoBehaviour
         if (dialogueRunning) {
             //somg
             if (!izzystarted && dialogue.izzydialogue){
-                AudioManager.Allmusic.setParameterByName("transition", 2f);
+                AudioManager.Instance.Allmusic.setParameterByName("transition", 2f);
                 Debug.Log("starting somg");
     
                 izzystarted = true;         
@@ -96,7 +93,7 @@ public class JSDialogueHandler : MonoBehaviour
                 dialogue.izzydialogue = false;
                 if (!finestarted){
                     chase.finestarted = true;
-                    AudioManager.Allmusic.setParameterByName("transition", 1f);
+                    AudioManager.Instance.Allmusic.setParameterByName("transition", 1f);
                 }
              
             }           

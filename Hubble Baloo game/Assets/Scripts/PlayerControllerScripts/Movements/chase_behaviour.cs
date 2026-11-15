@@ -52,16 +52,13 @@ public class chase_behaviour : MonoBehaviour
 
     // Start is called before the first frame update
     void Start()
-    {
-        if (AudioManager == null){
-            AudioManager = FindObjectOfType<AudioManager>();
-        }        
+    {     
         rb = GetComponent<Rigidbody2D>();
         restingPos = transform.position;
         spawnAnimMaxTimer = timeDelay/(float)(spawnSprites.Count);
         //casually makes main song play through here
-        AudioManager.Allmusic.setParameterByName("transition", 1f);
-        AudioManager.Allmusic.setParameterByName("chasehealth", 2f);  
+        AudioManager.Instance.Allmusic.setParameterByName("transition", 1f);
+        AudioManager.Instance.Allmusic.setParameterByName("chasehealth", 2f);  
         finestarted = true;
     }
 
@@ -73,10 +70,10 @@ public class chase_behaviour : MonoBehaviour
                 Destroy(spawnAnim);
             } else {
                 
-                AudioManager.Allmusic.setParameterByName("transition", 5f);
-                AudioManager.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MINIMUM_DISTANCE, minDistance);
-                AudioManager.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MAXIMUM_DISTANCE, maxDistance);
-                FMODUnity.RuntimeManager.AttachInstanceToGameObject(AudioManager.Allmusic, transform, rb);
+                AudioManager.Instance.Allmusic.setParameterByName("transition", 5f);
+                AudioManager.Instance.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MINIMUM_DISTANCE, minDistance);
+                AudioManager.Instance.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MAXIMUM_DISTANCE, maxDistance);
+                FMODUnity.RuntimeManager.AttachInstanceToGameObject(AudioManager.Instance.Allmusic, transform, rb);
 
                 spawnAnimTimer += Time.deltaTime;
                 if (spawnAnimTimer >= spawnAnimMaxTimer) {
@@ -179,7 +176,7 @@ public class chase_behaviour : MonoBehaviour
                 //Debug.Log(AudioManager.IsEventPlaying(finesong));
                 if (!finestarted && StateMachineGame.Instance.ReturnCurrentState() != GameState.Death){
                     Debug.Log("reached");
-                    AudioManager.Allmusic.setParameterByName("transition", 1f);
+                    AudioManager.Instance.Allmusic.setParameterByName("transition", 1f);
                     finestarted = true;
                 }
                 

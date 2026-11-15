@@ -20,7 +20,7 @@ public class TitleMusic : MonoBehaviour
             yield return null;
 
          //this bozo wasnt playing which is why this start is weird
-        AudioManager.Allmusic.setParameterByName("transition", 0f);
+        AudioManager.Instance.Allmusic.setParameterByName("transition", 0f);
     }
 
     //Play a sound when a title screen button is pressed

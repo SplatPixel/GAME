@@ -61,11 +61,7 @@ public class PlayerOxygen : MonoBehaviour
         deathstarted = false;
         if (chase == null){
             chase = FindObjectOfType<chase_behaviour>();
-        }
-        if (AudioManager == null){
-            AudioManager = FindObjectOfType<AudioManager>();
-        }    
-
+        }  
     }
 
     // Update is called once per frame
@@ -90,7 +86,7 @@ public class PlayerOxygen : MonoBehaviour
             gameObject.SetActive(false); 
             if (!deathstarted){
             Debug.Log("playing death song");
-            AudioManager.Allmusic.setParameterByName("transition", 3f); 
+            AudioManager.Instance.Allmusic.setParameterByName("transition", 3f); 
             deathstarted = true;  
             }          
         }
@@ -231,11 +227,11 @@ public class PlayerOxygen : MonoBehaviour
 
         oxygenBar.SetValue(oxygen);
         if(oxygen >= 75){ //crappy way of making the parameter match health
-            AudioManager.Allmusic.setParameterByName("chasehealth", 2f);
+            AudioManager.Instance.Allmusic.setParameterByName("chasehealth", 2f);
         }else if(oxygen <= 50){
-            AudioManager.Allmusic.setParameterByName("chasehealth", 0f);
+            AudioManager.Instance.Allmusic.setParameterByName("chasehealth", 0f);
         }else{
-            AudioManager.Allmusic.setParameterByName("chasehealth", 1f);
+            AudioManager.Instance.Allmusic.setParameterByName("chasehealth", 1f);
         }
         
 
