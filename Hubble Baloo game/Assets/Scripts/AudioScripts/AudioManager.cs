@@ -16,9 +16,10 @@ public class AudioManager : MonoBehaviour
     private EventReference refAllmusic;
     public EventInstance Allmusic;
 
+    public bool musicReady;
+
     void Awake()
     {
-        // Make certain there is only one AudioManager
         if (Instance != null)
         {
             Destroy(gameObject);
@@ -26,11 +27,19 @@ public class AudioManager : MonoBehaviour
         }
 
         Instance = this;
-
-        // Keep the AudioManager when Scenes change
         DontDestroyOnLoad(gameObject);
+    }
+
+    IEnumerator Start()
+    {
+        if (Instance != this) yield break; //stops man if its a dupe
+
+        while (!RuntimeManager.HaveAllBanksLoaded)
+            yield return null;
+
         Allmusic = RuntimeManager.CreateInstance(refAllmusic);
         Allmusic.start();
+        musicReady = true;
     }
 
     // Plays a sound only once
