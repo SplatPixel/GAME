@@ -74,7 +74,7 @@ public class InteractionDetector : MonoBehaviour
                 interactablePromptRenderer.sortingOrder = 1;
                 interactablePromptRenderer.sortingLayerName = "UI";
                 Color currentColor = interactablePromptRenderer.color;
-                currentColor.a = 0.5f;
+                currentColor.a = 0.75f;
                 interactablePromptRenderer.color = currentColor;
             }
             if (selectedInteractable.getType() == "Hole")

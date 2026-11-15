@@ -75,6 +75,52 @@ public class InteractableDialogue : Interactable
         
     }
 
+    public void addDialogue(List<TextAsset> files, string newSongName = "", Sprite newJSImage = null, Sprite newBackground = null, TextAsset exhausted = null) {
+        foreach (TextAsset csv in files)
+        {
+            if (csv != null)
+                ReadCSV(csv, nameList, dialogueList, emotionList);
+            else
+                Debug.Log("Please put a csv file in the dialogue");
+        }
+        if (newSongName != "") {
+            songName = newSongName;
+        }
+        if (newJSImage != null) {
+            jsImage = newJSImage;
+        }
+        if (newBackground != null) {
+            backgroundImage = newBackground;
+        }
+
+        if (exhausted != null) {
+            ReadCSV(exhausted, eNameList, eDialogueList, eEmotionList);
+        }
+    }
+
+    public void addDialogue(ActDialogue dialogueInfo, TextAsset exhausted = null) {
+        foreach (TextAsset csv in dialogueInfo.files)
+        {
+            if (csv != null)
+                ReadCSV(csv, nameList, dialogueList, emotionList);
+            else
+                Debug.Log("Please put a csv file in the dialogue");
+        }
+        if (dialogueInfo.songName != "") {
+            songName = dialogueInfo.songName;
+        }
+        if (dialogueInfo.jsImage != null) {
+            jsImage = dialogueInfo.jsImage;
+        }
+        if (dialogueInfo.backgroundImage != null) {
+            backgroundImage = dialogueInfo.backgroundImage;
+        }
+
+        if (exhausted != null) {
+            ReadCSV(exhausted, eNameList, eDialogueList, eEmotionList);
+        }
+    }
+
     // Update is called once per frame
     void Update()
     {

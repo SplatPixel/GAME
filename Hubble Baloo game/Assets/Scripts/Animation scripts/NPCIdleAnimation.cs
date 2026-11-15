@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class IzzyIdleAnimation : AnimatedEntity
+public class NPCIdleAnimation : AnimatedEntity
 {
     [SerializeField] private List<Sprite> idle;
     // Start is called before the first frame update
@@ -16,5 +16,11 @@ public class IzzyIdleAnimation : AnimatedEntity
     void Update()
     {
         AnimationUpdate();
+    }
+
+    public void ChangeIdleAnim(List<Sprite> newIdle) {
+        AnimationSetup();
+        AnimationCycle = newIdle;
+        idle = newIdle;
     }
 }
