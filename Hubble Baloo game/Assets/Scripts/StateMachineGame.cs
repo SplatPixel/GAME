@@ -21,7 +21,8 @@ public enum Act
     Tutorial, // CHANGES STATE WHEN TITLESCREEN HAS BEEN PRESSED
     ActOne,
     ActTwo, 
-    ActThree  // Bonus Level rooms, Main Story Rooms
+    ActThree,  // Bonus Level rooms, Main Story Rooms
+    Ending
 }
 
 public class StateMachineGame : MonoBehaviour
@@ -121,6 +122,14 @@ public class StateMachineGame : MonoBehaviour
             if (PlayerStateMachine.Instance.inventory.search("Trigger") == 1)
             {
                 ChangeAct(Act.ActTwo);
+            }
+
+        }
+        if (currentAct == Act.ActThree)
+        {
+            if (PlayerStateMachine.Instance.inventory.search("Thruster") == 1)
+            {
+                ChangeAct(Act.Ending);
             }
         }
         
