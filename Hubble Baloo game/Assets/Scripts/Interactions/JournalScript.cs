@@ -12,6 +12,7 @@ public class JournalScript : Interactable
     public string words = "HAI";
     private bool isActive = false;
     public GameObject journalPanel;
+    public GameObject tutorialImage;
 
     public Sprite[] sprites = new Sprite[2];
     public SpriteRenderer spriteRenderer;
@@ -30,8 +31,10 @@ public class JournalScript : Interactable
     void Start()
     {
         type = "Journal";
-        if (journalPanel != null) {
-            journalPanel.SetActive(false);
+        journalPanel.SetActive(false);
+        if (tutorialImage != null)
+        {
+            tutorialImage.SetActive(false);
         }
 
         // NEW: Hide prompt when starting the game.
@@ -67,6 +70,10 @@ public class JournalScript : Interactable
         }
 
         journalPanel.SetActive(false);
+        if (tutorialImage != null)
+        {
+            tutorialImage.SetActive(false);
+        }
         StateMachineGame.Instance.RevertState();
 
         //close audio
@@ -81,6 +88,10 @@ public class JournalScript : Interactable
         isActive = true;
         textBox.text = words;
         journalPanel.SetActive(true);
+        if (tutorialImage != null)
+        {
+            tutorialImage.SetActive(true);
+        }
 
         // NEW: Show the close-key prompt while the journal is open.
         if (closePrompt != null)
