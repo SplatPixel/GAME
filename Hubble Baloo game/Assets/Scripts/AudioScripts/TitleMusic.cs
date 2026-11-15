@@ -13,13 +13,13 @@ public class TitleMusic : MonoBehaviour
     [SerializeField] AudioManager AudioManager;
     private EventInstance musicInstance;
 
-    //this allows start to run across multiple frames
+    //checks if audioman is ready for shenanigans
     IEnumerator Start()
     {
-        while (!RuntimeManager.HaveAllBanksLoaded) //sticks the entire process in a loop until the banks are loaded so event code can be valid
+        while (AudioManager.Instance == null || !AudioManager.Instance.musicReady)//sticks the entire process in a loop until the banks are loaded so event code can be valid
             yield return null;
 
-         //this bozo wasnt playing which is why this start is weird
+        //this bozo wasnt playing which is why this start is weird
         AudioManager.Instance.Allmusic.setParameterByName("transition", 0f);
     }
 
