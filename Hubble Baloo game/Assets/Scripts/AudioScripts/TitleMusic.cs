@@ -28,6 +28,7 @@ public class TitleMusic : MonoBehaviour
     {
         AudioManager.Instance.PlayOneShot(
             FMODEvents.instance.titleButton,transform.position);
+        AudioManager.Instance.Allmusic.setParameterByName("transition", 7f);
     }
 
     // Update is called once per frame
