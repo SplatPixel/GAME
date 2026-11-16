@@ -19,7 +19,7 @@ public class TriggerDialogue : MonoBehaviour
     [SerializeField] protected float fadeTimer = 4f;
     protected float currFadeTimer = 0;
     protected bool doneFading = false;
-    [SerializeField] protected float waitTimer = 4f;
+    [SerializeField] protected float waitTimer = 8f;
     protected bool startFade = false;
     protected bool playedSound = false;
     [SerializeField] GameObject player = null;
@@ -62,7 +62,7 @@ public class TriggerDialogue : MonoBehaviour
 
             if (!playedSound) {
                 AudioManager.Instance.PlayOneShot(
-                    FMODEvents.instance.roar,
+                    FMODEvents.instance.crash,
                     player.transform.position
                 );
                 playedSound = true;
