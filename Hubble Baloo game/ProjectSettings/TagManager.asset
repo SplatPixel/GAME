@@ -15,8 +15,8 @@ TagManager:
   - Player
   - Water
   - UI
-  - 
-  - 
+  - UnderObject
+  - OverheadObstacle
   - 
   - 
   - 
@@ -44,6 +44,9 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Treadmill
+    uniqueID: 1665210093
     locked: 0
   - name: Particles
     uniqueID: 1161219053
