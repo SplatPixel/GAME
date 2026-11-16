@@ -114,6 +114,9 @@ public class FMODEvents : MonoBehaviour
     [field: SerializeField]
     public EventReference roar { get; private set; }
 
+    [field: SerializeField]
+    public EventReference crash { get; private set; }    
+
     private void Awake()
     {
         // Check if there is already another FMODEvents object

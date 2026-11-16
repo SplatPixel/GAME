@@ -332,4 +332,8 @@ public class DialogueHandler : MonoBehaviour
             skipPrompt.SetActive(dialogueRunning);
         }
     }
+
+    public bool isDialogueRunning() {
+        return dialogueRunning;
+    }
 }

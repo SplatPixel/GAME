@@ -212,3 +212,10 @@ MonoBehaviour:
       Data3: -1064798795
       Data4: 376120123
     Path: event:/scares/roar
+  <crash>k__BackingField:
+    Guid:
+      Data1: 1898332558
+      Data2: 1334491824
+      Data3: -1037618034
+      Data4: -254026586
+    Path: event:/scares/crash
