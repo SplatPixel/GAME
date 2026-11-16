@@ -22,7 +22,8 @@ public class TriggerDialogue : MonoBehaviour
     [SerializeField] protected float waitTimer = 8f;
     protected bool startFade = false;
     protected bool playedSound = false;
-    [SerializeField] GameObject player = null;
+    [SerializeField] protected GameObject player = null;
+    [SerializeField] protected List<TextAsset> afterFadeDialogue = new List<TextAsset>();
     bool[] played;
 
     void Awake()
@@ -74,6 +75,10 @@ public class TriggerDialogue : MonoBehaviour
                 StateMachineGame.Instance.RevertState();
                 player.transform.position = new Vector3(0.5f, 15.77f, -0.005601976f);
                 player.transform.rotation = new Quaternion(0, 0, 0, 1);
+                if (afterFadeDialogue.Count > 0) {
+                    LoadDialogue(afterFadeDialogue);
+                    DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList);
+                }
             }
         }
     }
