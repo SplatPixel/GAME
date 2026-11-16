@@ -41,6 +41,9 @@ public class ActDoor : Door
                     case Act.ActThree:
                         dialogue.Add("Just one more piece in the hanger, then I can put this thing together.");
                         break;
+                    case Act.Ending:
+                        dialogue.Add("Gotta head back and make the device. Izzy's waiting.");
+                        break;
                 }
                 if (dialogue.Count == 0) {
                     dialogue.Add("I can't open this right now.");
