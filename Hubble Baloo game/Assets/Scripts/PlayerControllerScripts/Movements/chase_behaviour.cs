@@ -109,7 +109,7 @@ public class chase_behaviour : MonoBehaviour
     void FixedUpdate() {
         prevPos = transform.position;
         
-        if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Chase) {
+        if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Chase && StateMachineGame.Instance.ReturnCurrentAct() != Act.Tutorial) {
             if (timer == 0) {
                 startingPos = movementReference.transform.position;
                 startingRot = movementReference.transform.rotation;

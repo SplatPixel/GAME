@@ -30,10 +30,16 @@ public class ActDoor : Door
             if (reasonForNoOpen == "") {
                 switch (StateMachineGame.Instance.ReturnCurrentAct()) {
                     case Act.Tutorial:
-                        dialogue.Add("Arik locked this door so I have to prove I can use the jetpack.");
+                        dialogue.Add("I just want to check out in the cockpit, and these doors are locked...");
                         break;
                     case Act.ActOne:
-                        dialogue.Add("I should head to the mechanics bay.");
+                        dialogue.Add("Captain said the trigger was in the mechanics bay. I can't waste time.");
+                        break;
+                    case Act.ActTwo:
+                        dialogue.Add("The Energy Cell is in the lab, like Captain said.");
+                        break;
+                    case Act.ActThree:
+                        dialogue.Add("Just one more piece in the hanger, then I can put this thing together.");
                         break;
                 }
                 if (dialogue.Count == 0) {
