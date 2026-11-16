@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 using System;
 
 public class TriggerDialogue : MonoBehaviour
@@ -13,11 +14,27 @@ public class TriggerDialogue : MonoBehaviour
     protected string currsongName = "";
     protected Sprite currjsImage;
     protected Sprite currbackgroundImage;
+    protected bool hasFadeToBlack = false;
+    [SerializeField] protected Image imageToFadeTo = null;
+    [SerializeField] protected float fadeTimer = 4f;
+    protected float currFadeTimer = 0;
+    protected bool doneFading = false;
+    [SerializeField] protected float waitTimer = 4f;
+    protected bool startFade = false;
+    protected bool playedSound = false;
+    [SerializeField] GameObject player = null;
     bool[] played;
 
     void Awake()
     {
         played = new bool[acts.Length];
+        if (imageToFadeTo != null && player != null) {
+            hasFadeToBlack = true;
+            imageToFadeTo.gameObject.SetActive(false);
+            Color currentColor = imageToFadeTo.color;
+            currentColor.a = 0f;
+            imageToFadeTo.color = currentColor;
+        }
     }
 
     // Start is called before the first frame update
@@ -25,6 +42,39 @@ public class TriggerDialogue : MonoBehaviour
     {
         if (!TryGetComponent<Collider2D>(out Collider2D col)) {
             Debug.Log($"Please give a Collider2D to {gameObject.name}!");
+        }
+    }
+
+    void Update() {
+        if (startFade) {
+            currFadeTimer += Time.deltaTime;
+            if (currFadeTimer < fadeTimer) {
+                Color currentColor = imageToFadeTo.color;
+                currentColor.a = Mathf.InverseLerp(0f, fadeTimer, currFadeTimer);
+                imageToFadeTo.color = currentColor;
+            } else {
+                startFade = false;
+                doneFading = true;
+                currFadeTimer = 0;
+            }
+        }
+        if (doneFading) {
+
+            if (!playedSound) {
+                AudioManager.Instance.PlayOneShot(
+                    FMODEvents.instance.roar,
+                    player.transform.position
+                );
+                playedSound = true;
+            }
+            waitTimer -= Time.deltaTime;
+            if (waitTimer < 0) {
+                doneFading = false;
+                imageToFadeTo.gameObject.SetActive(false);
+                StateMachineGame.Instance.RevertState();
+                player.transform.position = new Vector3(0.5f, 15.77f, -0.005601976f);
+                player.transform.rotation = new Quaternion(0, 0, 0, 1);
+            }
         }
     }
 
@@ -86,7 +136,9 @@ public class TriggerDialogue : MonoBehaviour
         currjsImage = entry.jsImage;
         currbackgroundImage = entry.backgroundImage;
         DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList, currsongName, currjsImage, currbackgroundImage);
-
+        if (hasFadeToBlack) {
+            StartCoroutine(waitForDialogue());
+        }
     }
 
     protected void LoadDialogue(List<TextAsset> files)
@@ -103,4 +155,12 @@ public class TriggerDialogue : MonoBehaviour
                 Debug.Log("Please put a csv file in the dialogue");
         }
     }
+
+    protected IEnumerator waitForDialogue() {
+        yield return new WaitUntil(() => !DialogueHandler.Instance.isDialogueRunning());
+        startFade = true;
+        StateMachineGame.Instance.ChangeState(GameState.Cutscene);
+        imageToFadeTo.gameObject.SetActive(true);
+    }
+
 }

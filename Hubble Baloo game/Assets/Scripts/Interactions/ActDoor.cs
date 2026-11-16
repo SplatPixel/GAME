@@ -30,7 +30,7 @@ public class ActDoor : Door
             if (reasonForNoOpen == "") {
                 switch (StateMachineGame.Instance.ReturnCurrentAct()) {
                     case Act.Tutorial:
-                        dialogue.Add("I just want to check out in the cockpit, and these doors are locked...");
+                        dialogue.Add("Lyra's still in the lab. I said I'd help her out of there.");
                         break;
                     case Act.ActOne:
                         dialogue.Add("Captain said the trigger was in the mechanics bay. I can't waste time.");
