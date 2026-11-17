@@ -60,6 +60,7 @@ public class DialogueHandler : MonoBehaviour
     //AUDIO ------bleeeeh---------------------------------
     [SerializeField] chase_behaviour chase;
     [SerializeField] InteractableDialogue dialogue;
+    [SerializeField] private wasd_movement player;
     
 
     
@@ -100,7 +101,10 @@ public class DialogueHandler : MonoBehaviour
 
     void Update() {
         if (dialogueRunning) {
-            //somg
+
+            player.movementSound.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT); // stops event if nothing is pressed
+            player.soundstarted = false;
+            player.movementSound.release();
 
         //if (!izzystarted && dialogue != null && dialogue.izzydialogue)
         //{
