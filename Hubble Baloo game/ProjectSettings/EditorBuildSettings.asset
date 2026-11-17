@@ -26,4 +26,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MainEnding.unity
     guid: b55001c98aee24656ae689b746299b72
+  - enabled: 1
+    path: Assets/Scenes/CatEnding.unity
+    guid: 3056fc5090c294ec99680c9ddb23c6dd
   m_configObjects: {}
