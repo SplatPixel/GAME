@@ -178,11 +178,11 @@ public class TriggerDialogue : MonoBehaviour
             if (PlayerStateMachine.Instance.inventory.search("piece of yarn") == 3)
             {
                 RuntimeManager.StudioSystem.setParameterByName("cat ending", 1f);
-                vidPlayer.Setup();
+                vidPlayer.Setup("CatEndingDraft.mp4");
             } else
             {
                 RuntimeManager.StudioSystem.setParameterByName("cat ending", 0f);
-                vidPlayer.Setup();
+                vidPlayer.Setup("MainEndingCredits.mp4");
             }
             
         }

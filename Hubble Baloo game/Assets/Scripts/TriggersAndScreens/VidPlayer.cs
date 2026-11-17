@@ -12,7 +12,7 @@ public class VidPlayer : MonoBehaviour
     public BarUI foamBar;
     public VideoPlayer videoPlayer = null;
 
-    public void Setup()
+    public void Setup(string videoURL)
     {
         gameObject.SetActive(true);
         oxygenBar.deactivateParticles();
@@ -21,7 +21,7 @@ public class VidPlayer : MonoBehaviour
 
         if (videoPlayer)
         {
-            videoPlayer.url = Application.streamingAssetsPath + "/" + "MainEndingCredits.mp4";
+            videoPlayer.url = Application.streamingAssetsPath + "/" + videoURL;
             videoPlayer.Prepare();
             videoPlayer.Play();
         }
