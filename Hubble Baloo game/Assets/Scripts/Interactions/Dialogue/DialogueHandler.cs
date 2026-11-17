@@ -51,6 +51,8 @@ public class DialogueHandler : MonoBehaviour
     [SerializeField] private Image backgroundImage;
     private float jsTimer = 4f;
 
+    private float jsTimer = 3f;
+
     // NEW: UI GameObjects displaying "E - Continue" and "C - Skip".
     [Header("Dialogue Button Prompts")]
     [SerializeField] private GameObject progressPrompt;

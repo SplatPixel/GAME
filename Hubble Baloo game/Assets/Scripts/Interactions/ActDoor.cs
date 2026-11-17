@@ -42,7 +42,7 @@ public class ActDoor : Door
                         dialogue.Add("Just one more piece in the hanger, then I can put this thing together.");
                         break;
                     case Act.Ending:
-                        dialogue.Add("Gotta head back and make the device. Izzy's waiting.");
+                        dialogue.Add("Gotta head back and make the weapon. Izzy's waiting.");
                         break;
                 }
                 if (dialogue.Count == 0) {

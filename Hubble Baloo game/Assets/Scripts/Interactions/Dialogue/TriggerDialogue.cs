@@ -25,6 +25,7 @@ public class TriggerDialogue : MonoBehaviour
     [SerializeField] protected GameObject player = null;
     [SerializeField] protected List<TextAsset> afterFadeDialogue = new List<TextAsset>();
     bool[] played;
+    public bool moveLyra = false;
 
     void Awake()
     {
@@ -55,6 +56,7 @@ public class TriggerDialogue : MonoBehaviour
                 imageToFadeTo.color = currentColor;
             } else {
                 startFade = false;
+                moveLyra = true;
                 doneFading = true;
                 currFadeTimer = 0;
             }
@@ -71,6 +73,7 @@ public class TriggerDialogue : MonoBehaviour
             waitTimer -= Time.deltaTime;
             if (waitTimer < 0) {
                 doneFading = false;
+                //moveLyra = true;
                 imageToFadeTo.gameObject.SetActive(false);
                 StateMachineGame.Instance.RevertState();
                 player.transform.position = new Vector3(0.5f, 15.77f, -0.005601976f);
