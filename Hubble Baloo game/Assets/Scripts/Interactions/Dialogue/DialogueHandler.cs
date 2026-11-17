@@ -49,6 +49,7 @@ public class DialogueHandler : MonoBehaviour
     private bool showJS = false;
     private bool jsShown = false;
     [SerializeField] private Image backgroundImage;
+    private float jsTimer = 4f;
 
     // NEW: UI GameObjects displaying "E - Continue" and "C - Skip".
     [Header("Dialogue Button Prompts")]
@@ -174,11 +175,12 @@ public class DialogueHandler : MonoBehaviour
                 ); 
             }
             jsShown = true;
-
-            if (Input.GetKeyDown(interactKey)) {
+            jsTimer -= Time.deltaTime;
+            if (Input.GetKeyDown(interactKey) && jsTimer < 0f) {
                 jsImageShower.gameObject.SetActive(false);
                 showJS = false;
                 hasJS = false;
+                jsTimer = 4f;
                 jsShown = false;
                 StateMachineGame.Instance.RevertState();
             }
