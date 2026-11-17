@@ -2,28 +2,43 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Video;
+using UnityEngine.SceneManagement;
 
 public class VidPlayer : MonoBehaviour
 {
 
-    [SerializeField] string videoFileName;
-    // Start is called before the first frame update
-    void Start()
-    {
-        PlayVideo();
-    }
+    public ShowEnergyPickup EnergyAmount;
+    public BarUI oxygenBar;
+    public BarUI foamBar;
+    public VideoPlayer videoPlayer = null;
 
-    public void PlayVideo()
+    public void Setup()
     {
-        VideoPlayer videoPlayer = GetComponent<VideoPlayer>();
+        gameObject.SetActive(true);
+        oxygenBar.deactivateParticles();
+        oxygenBar.clearParticles();
+        foamBar.deactivateParticles();
 
         if (videoPlayer)
         {
-            string videoPath = Application.streamingAssetsPath + "/" + videoFileName;
-            Debug.Log(videoPath);
-            videoPlayer.url = videoPath;
+            videoPlayer.url = Application.streamingAssetsPath + "/" + "MainEndingCredits.mp4";
             videoPlayer.Prepare();
             videoPlayer.Play();
+        }
+    }
+
+    private bool tabbedin = false;
+    void Update()
+    {
+        if (Input.anyKeyDown)
+        {
+            if (tabbedin)
+            {                
+                SceneManager.LoadScene("TitleScreen");
+            }
+            tabbedin = true;
+
+
         }
     }
 

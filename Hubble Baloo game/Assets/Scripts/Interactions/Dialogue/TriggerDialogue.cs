@@ -30,6 +30,7 @@ public class TriggerDialogue : MonoBehaviour
     public bool moveLyra = false;
 
     [SerializeField] protected bool isFinal = false;
+    [SerializeField] protected VidPlayer vidPlayer;
 
     void Awake()
     {
@@ -177,11 +178,11 @@ public class TriggerDialogue : MonoBehaviour
             if (PlayerStateMachine.Instance.inventory.search("piece of yarn") == 3)
             {
                 RuntimeManager.StudioSystem.setParameterByName("cat ending", 1f);
-                SceneManager.LoadScene("CatEnding");
+                vidPlayer.Setup();
             } else
             {
                 RuntimeManager.StudioSystem.setParameterByName("cat ending", 0f);
-                SceneManager.LoadScene("MainEnding");
+                vidPlayer.Setup();
             }
             
         }
