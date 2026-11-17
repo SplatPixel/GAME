@@ -127,13 +127,16 @@ public class PlayerOxygen : MonoBehaviour
         }
         
 
-        if (!noDeplete.Contains(StateMachineGame.Instance.ReturnCurrentState()) && Time.frameCount % 1000 == 0)
+        if (!noDeplete.Contains(StateMachineGame.Instance.ReturnCurrentState()))
         {
             if (!oxygenBar.particlesPlaying())
             {
                 oxygenBar.activateParticles();
             }
-            changeOxygen(MainAreaDamage);
+            if (Time.frameCount % 1000 == 0)
+            {
+                changeOxygen(MainAreaDamage);
+            }
         }
         else if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Hub && Time.frameCount % 50 == 0)
         {
@@ -144,6 +147,14 @@ public class PlayerOxygen : MonoBehaviour
             }
             changeOxygen(replenishPerSec);
          
+        }
+        else if (StateMachineGame.Instance.ReturnCurrentState() == GameState.JSRoom || StateMachineGame.Instance.ReturnCurrentState() == GameState.Cutscene || StateMachineGame.Instance.ReturnCurrentState() == GameState.Dialogue || StateMachineGame.Instance.ReturnCurrentState() == GameState.MonsterDialogue)
+        {
+            if (oxygenBar.particlesPlaying())
+            {
+                oxygenBar.deactivateParticles();
+                oxygenBar.clearParticles();
+            }
         }
     }
 

@@ -66,6 +66,7 @@ public class StateMachineGame : MonoBehaviour
     public Act CurrentAct => currentAct;
     private int yarnCount;
     private int deviceParts;
+
     void Awake()
     {   
         Instance = this;
