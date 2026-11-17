@@ -43,6 +43,7 @@ public class chase_behaviour : MonoBehaviour
     //public EventInstance chasingsong;
     [SerializeField] float minDistance = 5f;
     [SerializeField] float maxDistance = 20f;
+    private bool inDialogue = false;
 
     //[SerializeField]
     //public EventReference fine;
@@ -110,6 +111,14 @@ public class chase_behaviour : MonoBehaviour
         prevPos = transform.position;
         
         if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Chase && StateMachineGame.Instance.ReturnCurrentAct() != Act.Tutorial) {
+            if (inDialogue){
+                AudioManager.Instance.Allmusic.setParameterByName("transition", 5f);
+                AudioManager.Instance.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MINIMUM_DISTANCE, minDistance);
+                AudioManager.Instance.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MAXIMUM_DISTANCE, maxDistance);
+                FMODUnity.RuntimeManager.AttachInstanceToGameObject(AudioManager.Instance.Allmusic, transform, rb);   
+                inDialogue = false;             
+            }
+
             if (timer == 0) {
                 startingPos = movementReference.transform.position;
                 startingRot = movementReference.transform.rotation;
@@ -154,6 +163,11 @@ public class chase_behaviour : MonoBehaviour
                 if (StateMachineGame.Instance.ReturnCurrentState() != GameState.Dialogue && StateMachineGame.Instance.ReturnCurrentState() != GameState.Cutscene) {
                     started = false;
                     
+
+
+                    
+                } else{
+                    inDialogue = true;
                 }
             } else {
                 if (despawnAnim == null && hasSpawned) {
@@ -166,6 +180,7 @@ public class chase_behaviour : MonoBehaviour
                     despawnAnimIndex = spawnSprites.Count - 1;
                     despawnAnimTotalTimer = 0f;
                 }
+
                 transform.position = restingPos;
                 timer = 0;
                 listTimes.Clear();

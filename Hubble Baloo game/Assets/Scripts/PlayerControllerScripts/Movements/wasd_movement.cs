@@ -22,8 +22,8 @@ public class wasd_movement : MonoBehaviour
     private Vector2 targetVelocity;
     private int running = 0;
 
-    private EventInstance movementSound;
-    private bool soundstarted = false;
+    public EventInstance movementSound;
+    public bool soundstarted = false;
 
     private Rigidbody2D rb;
 
