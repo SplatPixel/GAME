@@ -49,6 +49,10 @@ public class DialogueHandler : MonoBehaviour
     private bool showJS = false;
     private bool jsShown = false;
     [SerializeField] private Image backgroundImage;
+<<<<<<< Updated upstream
+=======
+    private float jsTimer = 3f;
+>>>>>>> Stashed changes
 
     // NEW: UI GameObjects displaying "E - Continue" and "C - Skip".
     [Header("Dialogue Button Prompts")]
