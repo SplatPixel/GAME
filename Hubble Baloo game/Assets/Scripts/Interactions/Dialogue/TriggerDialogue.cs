@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using System;
+using UnityEngine.SceneManagement;
 
 public class TriggerDialogue : MonoBehaviour
 {
@@ -26,6 +27,8 @@ public class TriggerDialogue : MonoBehaviour
     [SerializeField] protected List<TextAsset> afterFadeDialogue = new List<TextAsset>();
     bool[] played;
     public bool moveLyra = false;
+
+    [SerializeField] protected bool isFinal = false;
 
     void Awake()
     {
@@ -84,6 +87,7 @@ public class TriggerDialogue : MonoBehaviour
                 }
             }
         }
+
     }
 
     protected void ReadCSV(TextAsset csvFile, List<string> nameList, List<string> dialogueList, List<string> emotionList) {
@@ -144,7 +148,7 @@ public class TriggerDialogue : MonoBehaviour
         currjsImage = entry.jsImage;
         currbackgroundImage = entry.backgroundImage;
         DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList, currsongName, currjsImage, currbackgroundImage);
-        if (hasFadeToBlack) {
+        if (hasFadeToBlack || isFinal) {
             StartCoroutine(waitForDialogue());
         }
     }
@@ -166,9 +170,24 @@ public class TriggerDialogue : MonoBehaviour
 
     protected IEnumerator waitForDialogue() {
         yield return new WaitUntil(() => !DialogueHandler.Instance.isDialogueRunning());
-        startFade = true;
-        StateMachineGame.Instance.ChangeState(GameState.Cutscene);
-        imageToFadeTo.gameObject.SetActive(true);
+        if (isFinal)
+        {
+            AudioManager.Instance.Allmusic.setParameterByName("transition", 9f);
+            if (PlayerStateMachine.Instance.inventory.search("piece of yarn") == 3)
+            {
+                SceneManager.LoadScene("CatEnding");
+            } else
+            {
+                SceneManager.LoadScene("MainEnding");
+            }
+            
+        }
+        else
+        {
+            startFade = true;
+            StateMachineGame.Instance.ChangeState(GameState.Cutscene);
+            imageToFadeTo.gameObject.SetActive(true);
+        }
     }
 
 }

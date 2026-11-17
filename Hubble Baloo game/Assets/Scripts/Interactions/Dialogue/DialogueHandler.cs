@@ -49,7 +49,6 @@ public class DialogueHandler : MonoBehaviour
     private bool showJS = false;
     private bool jsShown = false;
     [SerializeField] private Image backgroundImage;
-    private float jsTimer = 4f;
 
     private float jsTimer = 3f;
 
