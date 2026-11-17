@@ -115,7 +115,10 @@ public class FMODEvents : MonoBehaviour
     public EventReference roar { get; private set; }
 
     [field: SerializeField]
-    public EventReference crash { get; private set; }    
+    public EventReference crash { get; private set; }  
+
+    [field: SerializeField]
+    public EventReference rip { get; private set; }      
 
     private void Awake()
     {

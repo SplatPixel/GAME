@@ -219,3 +219,10 @@ MonoBehaviour:
       Data3: -1037618034
       Data4: -254026586
     Path: event:/scares/crash
+  <rip>k__BackingField:
+    Guid:
+      Data1: -1748232842
+      Data2: 1206277369
+      Data3: 2060729479
+      Data4: -504093665
+    Path: event:/scares/rip and tear
