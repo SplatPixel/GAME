@@ -12,7 +12,7 @@ public class ActDoor : Door
         return ActsToChange.Contains(StateMachineGame.Instance.ReturnCurrentAct());
     }
 
-    protected override void Update() //gay
+    protected override void Update() //gay and more gay
     {
         // Close the door if the act ends while it's open
         if (!ActAllows()) doorOpen = false;
