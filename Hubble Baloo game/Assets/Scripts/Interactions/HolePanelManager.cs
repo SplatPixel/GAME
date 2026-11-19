@@ -109,7 +109,11 @@ public class HolePanelManager : MonoBehaviour
 
     [SerializeField]
     private EventReference foamUse;
-    private EventInstance usesong;    
+    private EventInstance usesong;
+
+    [Header("Reload Sound")]
+    [SerializeField]
+    private EventReference reloadSound;    
 
     void Awake()
     {
@@ -328,6 +332,14 @@ public class HolePanelManager : MonoBehaviour
             AudioManager.Instance.StopMusic(usesong);
             usestarted = false;
             return;
+        }
+
+        if(Input.GetKeyDown(KeyCode.Q))
+        {
+            if (!reloadSound.IsNull)
+            {
+                RuntimeManager.PlayOneShot(reloadSound);
+            }
         }
 
         // Spray foam while holding the left mouse button.
