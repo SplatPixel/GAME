@@ -35,7 +35,7 @@ public class BarUI : MonoBehaviour
     public void SetValue(float value)
     {
         // Check if oxygen increased before updating value
-        if (value > Value && oxygenGainParticles != null)
+        if (value > Value && oxygenGainParticles != null && value > 0f)
         {
             oxygenGainParticles.EmitParticles();
         }

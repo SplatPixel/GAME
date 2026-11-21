@@ -41,7 +41,10 @@ public class OxygenUIParticles : MonoBehaviour
 
     // Called by BarUI whenever oxygen increases
     public void EmitParticles()
-    {
+{
+    // Do not emit particles when this component is disabled.
+    if (!isActiveAndEnabled)
+        return;
         // Prevent errors if required references are missing
         if (oxygenBar == null)
         {
@@ -212,5 +215,18 @@ public class OxygenUIParticles : MonoBehaviour
 
         // Destroy the particle and its child glow together
         Destroy(rect.gameObject);
+    }
+    // Immediately remove all oxygen particles when the player dies.
+    public void ClearParticles()
+    {
+        StopAllCoroutines();
+
+        foreach (Transform child in oxygenBar)
+        {
+            if (child.name == "OxygenBubble")
+            {
+                Destroy(child.gameObject);
+            }
+        }
     }
 }

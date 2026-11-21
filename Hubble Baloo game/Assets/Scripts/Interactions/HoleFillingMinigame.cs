@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using FMODUnity;
 
 public class HoleMinigame : MonoBehaviour
 {
@@ -17,6 +18,9 @@ public class HoleMinigame : MonoBehaviour
     // Assign MinigameGun from the Canvas in the Inspector.
     [Header("Minigame Gun")]
     public GameObject minigameGun;
+
+    [Header("Gun Reload Sound")]
+    [SerializeField] private EventReference reloadSound;
 
     // NEW: Text prompt shown only while the minigame is open.
     // Assign MinigameClosePrompt from the Canvas in the Inspector.
@@ -69,6 +73,16 @@ public class HoleMinigame : MonoBehaviour
 
     void Update()
     {
+        // Play reload sound anywhere in the game.
+        if (Input.GetKeyDown(KeyCode.Q))
+        {
+        if (!reloadSound.IsNull)
+            {
+            FMODUnity.RuntimeManager.PlayOneShot(reloadSound);
+            }
+        }
+
+
         // Do nothing if the minigame is closed.
         if (!isOpen)
             return;

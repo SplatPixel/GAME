@@ -1,12 +1,15 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
+using FMODUnity;
 
 public class PlayerFoam : MonoBehaviour
 {
     public float foam = 100, maxFoam= 100;
     public BarUI foamBar;
+
+    [Header("Reload Sound")]
+    [SerializeField] private EventReference reloadSound;
 
     private Coroutine drainEverySecond;
     [SerializeField] private KeyCode interactKey = KeyCode.Q;
@@ -21,6 +24,11 @@ public class PlayerFoam : MonoBehaviour
             if (gameObject.TryGetComponent<Inventory>(out Inventory inventory)) {
                 if (inventory.removeItem("EnergyPickup")) {
                     setFoam(maxFoam);
+                // Play reload sound only after successful reload.
+                if (!reloadSound.IsNull)
+                {
+                    FMODUnity.RuntimeManager.PlayOneShot(reloadSound);
+                }
                 }
             }
         }
