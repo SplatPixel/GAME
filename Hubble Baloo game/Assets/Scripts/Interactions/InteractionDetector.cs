@@ -162,6 +162,11 @@ public class InteractionDetector : MonoBehaviour
     // ORIGINAL: Item > Door > Hole > first other interactable.
     private Interactable selectInteraction(List<Interactable> interactables) {
         foreach (Interactable interactable in interactables) {
+            if (interactable.getType() == "Priority") {
+                return interactable;
+            }
+        }
+        foreach (Interactable interactable in interactables) {
             if (interactable.getType() == "Item") {
                 return interactable;
             }
