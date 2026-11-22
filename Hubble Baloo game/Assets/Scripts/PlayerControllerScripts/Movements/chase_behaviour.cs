@@ -110,7 +110,7 @@ public class chase_behaviour : MonoBehaviour
     void FixedUpdate() {
         prevPos = transform.position;
         
-        if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Chase && StateMachineGame.Instance.ReturnCurrentAct() != Act.Tutorial) {
+        if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Chase && StateMachineGame.Instance.ReturnCurrentAct() != Act.Tutorial && StateMachineGame.Instance.ReturnCurrentAct() != Act.ActOne && StateMachineGame.Instance.ReturnCurrentAct() != Act.Ending) {
             if (inDialogue){
                 AudioManager.Instance.Allmusic.setParameterByName("transition", 5f);
                 AudioManager.Instance.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MINIMUM_DISTANCE, minDistance);
