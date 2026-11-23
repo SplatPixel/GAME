@@ -18,6 +18,12 @@ public class GameOverScreen : MonoBehaviour
     //public string videoFileName = "death screen.mp4";
     //public float delaybySeconds = 3f;
     [SerializeField] PlayerOxygen oxygen;
+    [SerializeField] PlayerFoam foam;
+
+    [SerializeField] protected GameObject player;
+    
+    [SerializeField] PlayerRespawner respawner;
+    
 
     // Start is called before the first frame update
     public void Setup()
@@ -27,6 +33,7 @@ public class GameOverScreen : MonoBehaviour
         oxygenBar.deactivateParticles();
         oxygenBar.clearParticles();
         foamBar.deactivateParticles();
+        PlayerStateMachine.Instance.ChangeState(PlayerState.Idle);
 
         // Remove all oxygen bubbles when the death screen appears.
         ClearAllOxygenParticles();
@@ -46,13 +53,33 @@ public class GameOverScreen : MonoBehaviour
     }
 
     public void RestartButton() { 
-        {
-            //To hide the button at first.
-           // RestartButton.SetActive(false);
-        }
 
         {
-        SceneManager.LoadScene("Tech Demo Room");
+        //SceneManager.LoadScene("Tech Demo Room");
+            // deathScreen.SetActive(false);
+            // if (deathvideo) deathvideo.Stop();
+            
+            // oxygenBar.activateParticles();
+            // foamBar.activateParticles();
+
+            // oxygen.setOxygen(100);
+            // foam.setFoam(100);
+
+            // Vector3 respawnPos;
+
+            // if (StateMachineGame.Instance.ReturnCurrentAct() == Act.Tutorial)
+            // {
+            //     StateMachineGame.Instance.ChangeState(GameState.MainArea);
+            //     respawnPos = new Vector3(10.34f, 12.43f, -0.005601976f);
+            // } else {
+            //     StateMachineGame.Instance.ChangeState(GameState.Hub);
+            //     respawnPos = new Vector3(2.73f, 14.54f, -0.005601976f);
+            // }
+
+            // player.transform.SetPositionAndRotation(respawnPos, Quaternion.identity);
+
+
+            respawner.Respawn();
         }
     }
     public void ExitButton(){
@@ -85,5 +112,15 @@ public class GameOverScreen : MonoBehaviour
             // Prevent further particle emission.
             particleScript.enabled = false;
         }
+    }
+
+    public void Hide()
+    {
+        if (deathvideo) deathvideo.Stop();
+        gameObject.SetActive(false);
+        oxygenBar.activateParticles();
+        foamBar.activateParticles();
+        foreach (var p in FindObjectsOfType<OxygenUIParticles>(true))
+            p.enabled = true;
     }
 }
