@@ -15,7 +15,7 @@ public class PauseMenu : MonoBehaviour
 
     private GameObject stuckButton;
     private GameObject player;
-    private GameOverScreen gameOver;
+    private PlayerRespawner respawner;
 
     void Awake()
     {
@@ -85,7 +85,7 @@ public class PauseMenu : MonoBehaviour
         menuPanel.SetActive(paused);
         Time.timeScale = paused ? 0f : 1f;
         if (!paused) PlayerPrefs.Save();
-        gameOver.RestartButton();
+        respawner.Respawn();
     }
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
@@ -93,8 +93,8 @@ public class PauseMenu : MonoBehaviour
         if (SceneManager.GetActiveScene().name == "Tech Demo Room")
         {
             stuckButton.SetActive(true);
-            gameOver = FindFirstObjectByType<GameOverScreen>(FindObjectsInactive.Include); //gets first instance it finds (works since theres only 1 GameOverScreen)
-            if(gameOver == null)
+            respawner = FindFirstObjectByType<PlayerRespawner>(FindObjectsInactive.Include); //gets first instance it finds (works since theres only 1 GameOverScreen)
+            if(respawner == null)
             {
                 Debug.Log("Failed"); 
             }

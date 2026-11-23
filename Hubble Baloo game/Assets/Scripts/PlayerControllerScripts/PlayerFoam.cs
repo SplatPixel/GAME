@@ -41,11 +41,16 @@ public class PlayerFoam : MonoBehaviour
         foam = Mathf.Clamp(foam, 0, maxFoam);
 
         foamBar.SetValue(foam);
-    }
+    } 
     public void setFoam(float foamChange)
     {
         foam = foamChange;
         foamBar.SetValue(foam);
+    }
+
+    public void disableParticles()
+    {
+        foamBar.deactivateParticles();
     }
 
 
