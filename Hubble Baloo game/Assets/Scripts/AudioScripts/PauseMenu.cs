@@ -85,7 +85,7 @@ public class PauseMenu : MonoBehaviour
         menuPanel.SetActive(paused);
         Time.timeScale = paused ? 0f : 1f;
         if (!paused) PlayerPrefs.Save();
-        player.transform.position = new Vector3(1.25f, 16.5f, player.transform.localPosition.z);
+        SceneManager.LoadScene("Tech Demo Room");
     }
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
