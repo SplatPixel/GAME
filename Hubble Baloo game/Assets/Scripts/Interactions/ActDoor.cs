@@ -5,11 +5,13 @@ using UnityEngine;
 public class ActDoor : Door
 {
     [SerializeField] private List<Act> ActsToChange = new List<Act>();
-    public string reasonForNoOpen = "";
+    [SerializeField] private Dialogues dialogueRequirement = Dialogues.Beginning;
+    [SerializeField] private string[] reasonsForNoOpen = new string[5];
+    // public string reasonForNoOpen = "";
 
     private bool ActAllows()
     {
-        return ActsToChange.Contains(StateMachineGame.Instance.ReturnCurrentAct());
+        return ActsToChange.Contains(StateMachineGame.Instance.ReturnCurrentAct()) && (int)StateMachineGame.Instance.CurrentDialogues >= (int)dialogueRequirement;
     }
 
     protected override void Update() //gay and more gay
@@ -27,7 +29,7 @@ public class ActDoor : Door
             List<string> dialogue = new List<string>();
             List<string> names = new List<string>();
             List<string> emotions = new List<string>();
-            if (reasonForNoOpen == "") {
+            if (reasonsForNoOpen[(int)StateMachineGame.Instance.ReturnCurrentAct()] == "") {
                 switch (StateMachineGame.Instance.ReturnCurrentAct()) {
                     case Act.Tutorial:
                         dialogue.Add("Lyra's still in the lab. I said I'd help her out of there.");
@@ -49,7 +51,7 @@ public class ActDoor : Door
                     dialogue.Add("I can't open this right now.");
                 }
             } else {
-                dialogue.Add(reasonForNoOpen);
+                dialogue.Add(reasonsForNoOpen[(int)StateMachineGame.Instance.ReturnCurrentAct()]);
             }
             
             names.Add("");
