@@ -149,6 +149,9 @@ public class TriggerDialogue : MonoBehaviour
         currsongName = entry.songName;
         currjsImage = entry.jsImage;
         currbackgroundImage = entry.backgroundImage;
+        if (entry.progressesDialogue) {
+            StateMachineGame.Instance.ProgressDialogues();
+        }
         DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList, currsongName, currjsImage, currbackgroundImage);
         if (hasFadeToBlack || isFinal) {
             StartCoroutine(waitForDialogue());
