@@ -5,7 +5,7 @@
 			<value>door open</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{9a773b0c-bacc-4ec2-8807-d84dee0f057a}</destination>
@@ -72,6 +72,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{df6ed3e7-3639-42e3-8685-2d87419b8ee3}">
+		<property name="volume">
+			<value>-10.5</value>
+		</property>
 		<property name="pitch">
 			<value>-0.400000006</value>
 		</property>
@@ -113,6 +116,7 @@
 	<object class="MixerBusEffectChain" id="{8a82a312-4967-418b-a484-fa3c427760b6}">
 		<relationship name="effects">
 			<destination>{9d3ba399-c24f-4197-b4fe-bbb3e818a713}</destination>
+			<destination>{c66501ea-2815-4bd2-aa5e-dbe42fb2b489}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{e2271ab8-ba26-481c-ad3d-d0ba674da873}" />
@@ -123,4 +127,5 @@
 	</object>
 	<object class="MixerBusFader" id="{c41492d2-4e04-4a7c-a494-6ee9e43c028a}" />
 	<object class="MixerBusFader" id="{9d3ba399-c24f-4197-b4fe-bbb3e818a713}" />
+	<object class="SpatialiserEffect" id="{c66501ea-2815-4bd2-aa5e-dbe42fb2b489}" />
 </objects>

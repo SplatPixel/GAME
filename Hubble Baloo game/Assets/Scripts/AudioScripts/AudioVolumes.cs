@@ -56,7 +56,7 @@ public class AudioVolumes : MonoBehaviour
     }
 
     //function to save the current volume
-    public float Get(string key) => PlayerPrefs.GetFloat(key, 1f);
+    public float Get(string key) => PlayerPrefs.GetFloat(key, 0.5f);
 
     //use these to change volumes 0-1
     public void SetMaster(float v)      { v = Mathf.Clamp01(v); PlayerPrefs.SetFloat("vol_master", v);      if (ready) masterBus.setVolume(v); }
