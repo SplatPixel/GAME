@@ -112,7 +112,7 @@
 	</object>
 	<object class="EventMixerMaster" id="{f83c5bda-d6d9-4616-8208-afaf4b46f14a}">
 		<property name="volume">
-			<value>4</value>
+			<value>-2</value>
 		</property>
 		<relationship name="modulators">
 			<destination>{6d8dca9f-4c27-45b2-bdd0-735fb6776af3}</destination>
@@ -507,7 +507,7 @@
 			<value>0</value>
 		</property>
 		<property name="value">
-			<value>63.3387222</value>
+			<value>50.5</value>
 		</property>
 		<property name="curveShape">
 			<value>0.738713145</value>
@@ -518,7 +518,7 @@
 			<value>1</value>
 		</property>
 		<property name="value">
-			<value>10.0000019</value>
+			<value>4.00000191</value>
 		</property>
 	</object>
 </objects>
