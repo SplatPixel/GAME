@@ -1,15 +1,15 @@
 Speaker,Portrait,Dialogue
-Duncan,smilescared,How about... we just talk. For a bit.
+Duncan,scaredsmile,How about... we just talk. For a bit.
 Izzy,shadow,Duncan...?
 Duncan,scared,There's somethings I want to get off my chest. I'm afraid...
-Duncan,smilescared,... I won't get the chance again.
+Duncan,scaredsmile,... I won't get the chance again.
 Duncan,scared,...
 Duncan,worried,I wonder why I couldn't be happy; just spending my time on Earth; like Samantha did.
 Duncan,worried,Unable to sit still with our little corner of the world; two stools at the bar with glasses in our hands; laughing about nothing.
 Duncan,scared,...
 Duncan,scared,No. Not nothing.
-Duncan,smilingscared,I think those were the happiest moments of my life.
-Duncan,smilingscared,Absorbed in her laughter that lifted me back up to the stars.
+Duncan,scaredsmile,I think those were the happiest moments of my life.
+Duncan,scaredsmile,Absorbed in her laughter that lifted me back up to the stars.
 Duncan,scared,... to Saturn.
 Duncan,worried,She had hopes that I didn't understand.
 Duncan,worried,She was better than me. She found a way to smile.
@@ -20,11 +20,11 @@ Izzy,shadow,Samantha... did you...?
 Duncan,worried,No. I never even held her hand. Never tried.
 Duncan,neutraltalk,It was after I was senteced to death for desertion; I found her at the bar we went to.
 Duncan,worried,She almost looked relieved to see me.
-Duncan,neutraltalk, We caught up. I didn't tell her where I was for the past month. I didn't want to lose a single moment of her voice.
+Duncan,neutraltalk,We caught up. I didn't tell her where I was for the past month. I didn't want to lose a single moment of her voice.
 Duncan,scared,Isn't that terrible; Izzy? She had a direction. I want to revel in her prosperity. So I... said nothing at all.
 Duncan,neutral,I walked her home.
 Duncan,worried,When I said goodbye; she gave me a hug; and said:
-Duncan,smilingscared,"""When you get home; call me and tell me about your day."""
+Duncan,scaredsmile,When you get home; call me and tell me about your day.
 Duncan,scared,... I never called. I didn't tell her I was sentenced to death that morning. I didn't want her to worry.
 Izzy,shadow,Did you love her?
 Duncan,worried,I'm not sure if anyone has ever loved in their entire lives. We've lost that a long time ago.
@@ -32,7 +32,7 @@ Duncan,worried,That's the stuff of stories at the bedside when you're a kid.
 Izzy,shadow,Then what was she?
 Duncan,scared,A friend. A good friend.
 Izzy,shadow,You didn't... hug her back; Duncan...
-Duncan,smilingscared,I was a dead man. I didn't want her to worry.
+Duncan,scaredsmile,I was a dead man. I didn't want her to worry.
 Izzy,shadow,You loved her.
 Duncan,scared,...
 Duncan,scared,...
@@ -43,11 +43,11 @@ Izzy,shadow,Never.
 Duncan,worried,Would it have changed a thing If I just... tried?
 Izzy,shadow,Do you understand?
 Izzy,shadow,She doesn't matter. None of it matters now. I'm here. I'm here. Me. It's only you and I.
-Duncan,smilingscared,...
+Duncan,scaredsmile,...
 Izzy,shadow,Look at me.
-Duncan,smilingscared,Maybe we could've kept going to the bar together after work; and spent the rest of our lives counting coins for our next glass.
+Duncan,scaredsmile,Maybe we could've kept going to the bar together after work; and spent the rest of our lives counting coins for our next glass.
 Duncan,scared,As long as it was with her... I don't care...
 Duncan,scared,...
-Duncan,smilingscared,Mother...
+Duncan,scaredsmile,Mother...
 Duncan,scared,Samantha... I'm sorry. Please...
 Izzy,shadow,LOOK AT ME!
