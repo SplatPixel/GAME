@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{ff8e8539-88f0-44ac-8b91-a27d8a533ce0}">
+		<property name="assetPath">
+			<value>duncan shekey - Track 13.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.64732426303854873</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8bbfbac8-1540-415e-82f6-260d44d8f12e}</destination>
+		</relationship>
+	</object>
+</objects>

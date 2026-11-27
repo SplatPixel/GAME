@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{a24c58ea-bf3c-4a33-b91d-6573bf1495fd}">
+	<object class="AudioFile" id="{d95b71f2-39eb-41da-90d4-f758d28cb979}">
 		<property name="assetPath">
-			<value>me to someone after they say they like coal power.mp3</value>
+			<value>duncan normal - Track 5.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>
@@ -11,7 +11,7 @@
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>4.4930612244897956</value>
+			<value>0.72321995464852606</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{8bbfbac8-1540-415e-82f6-260d44d8f12e}</destination>
