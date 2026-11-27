@@ -382,6 +382,9 @@
 		<property name="start">
 			<value>10.355329664819035</value>
 		</property>
+		<property name="volume">
+			<value>-4.5</value>
+		</property>
 		<relationship name="sounds">
 			<destination>{0ece1e20-d996-4733-a6fd-fdeec1a5c862}</destination>
 			<destination>{ba782659-3202-4a2b-a50a-c592e27d04a9}</destination>

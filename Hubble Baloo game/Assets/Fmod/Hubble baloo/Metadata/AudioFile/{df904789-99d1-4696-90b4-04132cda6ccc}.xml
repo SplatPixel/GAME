@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{df904789-99d1-4696-90b4-04132cda6ccc}">
 		<property name="assetPath">
-			<value>why do you want to kill yourself.mp3</value>
+			<value>everything else/why do you want to kill yourself.mp3</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

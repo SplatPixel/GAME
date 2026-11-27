@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{ad814c82-680b-4880-a3f0-a2731d8b41ef}">
 		<property name="assetPath">
-			<value>duncan shekey - Track 14.wav</value>
+			<value>duncan/skehey/duncan shekey - Track 14.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>
