@@ -1,4 +1,3 @@
-
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -11,6 +10,9 @@ public class InteractionDetector : MonoBehaviour
     [Header("Detection Settings")]
     [SerializeField] private Vector2 boxSize = new Vector2(2f, 2f);
     [SerializeField] private float forwardDistance = 1.5f;
+
+    // WALL DETECTION: Determines which layers block item interactions.
+    [SerializeField] private LayerMask wallLayer;
 
     private bool keyHeld = false;
 
@@ -118,7 +120,7 @@ public class InteractionDetector : MonoBehaviour
     //         return;
     //     }
 
-        
+
     //     // NEW: Look for our KeyPromptSprite component
     //     // on the selected interactable object.
     //     KeyPromptSprite target =
@@ -138,6 +140,34 @@ public class InteractionDetector : MonoBehaviour
 
     // }
 
+    // WALL DETECTION: Checks whether a wall blocks the player
+    // from reaching the target item's collider.
+    private bool IsWallBlocking(Collider2D targetCollider)
+    {
+        Vector2 startPosition = transform.position;
+
+        // Use the center of the item's actual collider
+        // rather than relying on the item's transform position.
+        Vector2 targetPosition = targetCollider.bounds.center;
+
+        // Check for any wall between the player and the item.
+        RaycastHit2D hit = Physics2D.Linecast(
+            startPosition,
+            targetPosition,
+            wallLayer
+        );
+
+        // Draw red if blocked and green if accessible.
+        Debug.DrawLine(
+            startPosition,
+            targetPosition,
+            hit.collider != null ? Color.red : Color.green
+        );
+
+        // Returns true if a wall was detected.
+        return hit.collider != null;
+    }
+
     // ORIGINAL: Look for interactables within a box in front of the player.
     private List<Interactable> getInteractables() {
         List<Interactable> results = new List<Interactable>();
@@ -152,6 +182,15 @@ public class InteractionDetector : MonoBehaviour
 
         foreach (Collider2D col in hitColliders) {
             if (col.TryGetComponent<Interactable>(out Interactable interactable)) {
+
+                // WALL DETECTION: Ignore collectible items behind walls.
+                // Continue skips this item and checks the next collider.
+                // Doors, holes and other interactables remain unaffected.
+                if (interactable.getType() == "Item" && IsWallBlocking(col))
+                {
+                    continue;
+                }
+
                 results.Add(interactable);
             }
         }
