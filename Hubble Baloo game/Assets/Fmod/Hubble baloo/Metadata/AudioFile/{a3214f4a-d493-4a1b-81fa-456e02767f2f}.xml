@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{a3214f4a-d493-4a1b-81fa-456e02767f2f}">
 		<property name="assetPath">
-			<value>when i loved i loved alone.mp3</value>
+			<value>everything else/when i loved i loved alone.mp3</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>

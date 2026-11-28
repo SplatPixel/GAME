@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2942818191420059955}
   - component: {fileID: 4942289817899909603}
   - component: {fileID: 8309672812191661013}
+  - component: {fileID: 4764198650837575998}
   m_Layer: 0
   m_Name: OxygenNode
   m_TagString: Untagged
@@ -977,7 +978,7 @@ ParticleSystem:
     m_BurstCount: 0
     m_Bursts: []
   SizeModule:
-    enabled: 0
+    enabled: 1
     curve:
       serializedVersion: 2
       minMaxState: 1
@@ -3685,7 +3686,7 @@ ParticleSystem:
     m_Bounce:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 0
+      scalar: 1
       minScalar: 1
       maxCurve:
         serializedVersion: 2
@@ -3738,7 +3739,7 @@ ParticleSystem:
     m_EnergyLossOnCollision:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1
+      scalar: 0
       minScalar: 0
       maxCurve:
         serializedVersion: 2
@@ -3793,7 +3794,7 @@ ParticleSystem:
     radiusScale: 1
     collidesWith:
       serializedVersion: 2
-      m_Bits: 4294967295
+      m_Bits: 223
     maxCollisionShapes: 256
     quality: 0
     voxelSize: 0.5
@@ -4843,4 +4844,35 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 638cfc85917a65141bb1ff0cb2b5bba7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  oxygenPerParticle: 2
+  oxygenPerParticle: 1
+--- !u!114 &4764198650837575998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1612496434608210783}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1295286679
+      Data2: 1120652173
+      Data3: 1639476635
+      Data4: -1863575757
+    Path: event:/Interaction/vent/vent
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 2
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 1
+  OverrideMinDistance: 0.6
+  OverrideMaxDistance: 7.7

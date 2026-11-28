@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using System;
+using System.Linq;
 
 public enum GameState
     {
@@ -23,6 +25,13 @@ public enum Act
     ActTwo, 
     ActThree,  // Bonus Level rooms, Main Story Rooms
     Ending
+}
+
+public enum Dialogues
+{
+    Beginning,
+    LyraLab,
+    LyraDoor
 }
 
 public class StateMachineGame : MonoBehaviour
@@ -66,6 +75,8 @@ public class StateMachineGame : MonoBehaviour
     public Act CurrentAct => currentAct;
     private int yarnCount;
     private int deviceParts;
+    private Dialogues currentDialogues = Dialogues.Beginning;
+    public Dialogues CurrentDialogues => currentDialogues;
 
     void Awake()
     {   
@@ -134,6 +145,12 @@ public class StateMachineGame : MonoBehaviour
             }
         }
         
+    }
+
+    public void ProgressDialogues() {
+        if (currentDialogues < Enum.GetValues(typeof(Dialogues)).Cast<Dialogues>().Max()) {
+            currentDialogues = (Dialogues)((int)currentDialogues + 1);
+        }
     }
 
     public void RevertState()

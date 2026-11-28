@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{c0769afe-5dad-4af2-a57c-69880bec7ab8}">
 		<property name="assetPath">
-			<value>Lyra it's me Lyra let me let me in.mp3</value>
+			<value>everything else/Lyra it's me Lyra let me let me in.mp3</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>
