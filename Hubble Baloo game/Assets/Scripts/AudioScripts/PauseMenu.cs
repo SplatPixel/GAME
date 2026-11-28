@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class PauseMenu : MonoBehaviour
 {
@@ -12,6 +13,10 @@ public class PauseMenu : MonoBehaviour
 
     bool paused;
 
+    private GameObject stuckButton;
+    private GameObject player;
+    private PlayerRespawner respawner;
+
     void Awake()
     {
         Debug.Log($"{GetType().Name} Awake in scene '{gameObject.scene.name}', duplicate: {Instance != null}", this);
@@ -20,6 +25,10 @@ public class PauseMenu : MonoBehaviour
         if (Instance != null) { Destroy(gameObject); return; }
         Instance = this;
         DontDestroyOnLoad(gameObject);
+        Transform stuckButtonTransform = transform.Find("AudioCanvas/MenuPanel/StuckButton");
+        stuckButton = stuckButtonTransform.gameObject;
+        SceneManager.sceneLoaded += OnSceneLoaded; //makes it so OnSceneLoaded runs once per every scene load
+
     }
 
     void Start()
@@ -40,6 +49,7 @@ public class PauseMenu : MonoBehaviour
         playerSlider.onValueChanged.AddListener(a.SetPlayer);
         scaresSlider.onValueChanged.AddListener(a.SetScares);
 
+        
         menuPanel.SetActive(false);
     }
 
@@ -47,6 +57,17 @@ public class PauseMenu : MonoBehaviour
     {
         //the pause trigger
         if (Input.GetKeyDown(KeyCode.P)) SetPaused(!paused);
+
+        if (SceneManager.GetActiveScene().name != "Tech Demo Room")
+        {
+            stuckButton.SetActive(false);
+        }
+        else
+        {
+            player = GameObject.Find("Entities/Player");
+            stuckButton.SetActive(true);
+        }
+
     }
 
     public void SetPaused(bool value) // also hook your Resume button to SetPaused(false)
@@ -56,5 +77,35 @@ public class PauseMenu : MonoBehaviour
         menuPanel.SetActive(paused);
         Time.timeScale = paused ? 0f : 1f;
         if (!paused) PlayerPrefs.Save();
+    }
+
+    public void stuck(bool value)
+    {
+        paused = value;
+        menuPanel.SetActive(paused);
+        Time.timeScale = paused ? 0f : 1f;
+        if (!paused) PlayerPrefs.Save();
+        respawner.Respawn();
+    }
+
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        if (SceneManager.GetActiveScene().name == "Tech Demo Room")
+        {
+            stuckButton.SetActive(true);
+            respawner = FindFirstObjectByType<PlayerRespawner>(FindObjectsInactive.Include); //gets first instance it finds (works since theres only 1 GameOverScreen)
+            if(respawner == null)
+            {
+                Debug.Log("Failed"); 
+            }
+            else
+            {
+                Debug.Log("Success");
+            }
+        }
+        else
+        {
+            stuckButton.SetActive(false);
+        }
     }
 }

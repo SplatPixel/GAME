@@ -6,6 +6,9 @@ public class PlayerRespawner : MonoBehaviour
     [SerializeField] GameOverScreen gameOverScreen;
     [SerializeField] PlayerOxygen oxygen;
     [SerializeField] PlayerFoam foam;
+
+    [SerializeField] BarUI foamBar;
+
     [SerializeField] Transform tutorialSpawn;
     [SerializeField] Transform hubSpawn;
 
@@ -41,7 +44,14 @@ public class PlayerRespawner : MonoBehaviour
         oxygen.setOxygen(100);
         foam.setFoam(100);
 
+        foamBar.clearParticles();
         gameOverScreen.Hide();
         Time.timeScale = 1f;
+        while (foamBar.particlesPlaying())
+        {
+            foamBar.deactivateParticles();
+            Debug.Log("WORK");
+        }
+        Debug.Log("Stopped");
     }
 }

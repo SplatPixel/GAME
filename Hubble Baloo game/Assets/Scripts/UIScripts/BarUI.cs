@@ -86,6 +86,8 @@ public class BarUI : MonoBehaviour
         particles.Emit(amount);
     }
 
+   
+
     public void damageParticles(float amount)
     {
         var main = particles.main;
