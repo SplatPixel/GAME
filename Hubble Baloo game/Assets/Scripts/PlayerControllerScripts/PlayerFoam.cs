@@ -1,7 +1,8 @@
+using FMODUnity;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using FMODUnity;
+using static UnityEngine.ParticleSystem;
 
 public class PlayerFoam : MonoBehaviour
 {
@@ -32,6 +33,7 @@ public class PlayerFoam : MonoBehaviour
                 }
             }
         }
+        Debug.Log(foamBar.particlesPlaying());
     }
 
     // Update is called once per frame

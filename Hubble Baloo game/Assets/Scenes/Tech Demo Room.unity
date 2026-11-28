@@ -150797,6 +150797,7 @@ MonoBehaviour:
   gameOverScreen: {fileID: 3170404412247705377}
   oxygen: {fileID: 4014391734367251592}
   foam: {fileID: 4014391734367251594}
+  foamBar: {fileID: 2644037476023415769}
   tutorialSpawn: {fileID: 449022997}
   hubSpawn: {fileID: 1385838583}
 --- !u!43 &1493818009
@@ -208421,7 +208422,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7751908957052093385, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
       propertyPath: oxygen
-      value: 75
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 7751908957052093385, guid: c43eb8e97ddcafd44b65aa3f0a997c64, type: 3}
       propertyPath: gasp.Path
