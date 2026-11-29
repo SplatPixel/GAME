@@ -64,6 +64,9 @@ public class TriggerDialogue : MonoBehaviour
                 moveLyra = true;
                 doneFading = true;
                 currFadeTimer = 0;
+                Color currentColor = imageToFadeTo.color;
+                currentColor.a = 1;
+                imageToFadeTo.color = currentColor;
             }
         }
         if (doneFading) {
