@@ -71,7 +71,7 @@ public class wasd_movement : MonoBehaviour
 
         moveSpeed = walkSpeed;
 
-        if (Input.GetKey(KeyCode.W))
+        if (Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow))
         {
             notMoving = 0;
 
@@ -101,7 +101,7 @@ public class wasd_movement : MonoBehaviour
                 movementSound.setParameterByName("sprinting", 0f); //change to not sprinting param
             }
         }
-        else if (Input.GetKey(KeyCode.S))
+        else if (Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.DownArrow))
         {
             notMoving = 0;
             moveInput = -1f;
@@ -119,7 +119,7 @@ public class wasd_movement : MonoBehaviour
 
         turnInput = 0f;
 
-        if (Input.GetKey(KeyCode.A))
+        if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow))
         {
             turnInput += 1f;
             if (!soundstarted){ // dont start the event if its already playing
@@ -130,7 +130,7 @@ public class wasd_movement : MonoBehaviour
             movementSound.setParameterByName("direction", 2f);
         }
 
-        if (Input.GetKey(KeyCode.D))
+        if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow))
         {
             turnInput -= 1f;
             if (!soundstarted){ // dont start the event if its already playing
@@ -140,7 +140,8 @@ public class wasd_movement : MonoBehaviour
             }
             movementSound.setParameterByName("direction", 1f);
         }
-        if (!(Input.GetKey(KeyCode.D)) && !(Input.GetKey(KeyCode.A)) && !(Input.GetKey(KeyCode.S)) && !(Input.GetKey(KeyCode.W))){
+        if (!(Input.GetKey(KeyCode.D)) && !(Input.GetKey(KeyCode.A)) && !(Input.GetKey(KeyCode.S)) && !(Input.GetKey(KeyCode.W)) && !(Input.GetKey(KeyCode.RightArrow)) && !(Input.GetKey(KeyCode.LeftArrow)) && !(Input.GetKey(KeyCode.DownArrow)) && !(Input.GetKey(KeyCode.UpArrow)))
+        {
             movementSound.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT); // stops event if nothing is pressed
             soundstarted = false;
             movementSound.release();
