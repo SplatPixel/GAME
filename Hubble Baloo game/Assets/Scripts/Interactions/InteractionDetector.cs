@@ -183,13 +183,17 @@ public class InteractionDetector : MonoBehaviour
         foreach (Collider2D col in hitColliders) {
             if (col.TryGetComponent<Interactable>(out Interactable interactable)) {
 
-                // WALL DETECTION: Ignore collectible items behind walls.
-                // Continue skips this item and checks the next collider.
-                // Doors, holes and other interactables remain unaffected.
-                if (interactable.getType() == "Item" && IsWallBlocking(col))
-                {
-                    continue;
-                }
+        // Check whether the object is an item or has the
+        // PreventWallInteraction component attached.
+        if (interactable.getType() == "Item" ||
+            interactable.GetComponent<PreventWallInteraction>() != null)
+        {
+            // Skip the interactable if a wall is blocking it.
+            if (IsWallBlocking(col))
+            {
+                continue;
+            }
+        }
 
                 results.Add(interactable);
             }
