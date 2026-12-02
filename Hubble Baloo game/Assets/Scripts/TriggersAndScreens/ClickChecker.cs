@@ -17,11 +17,12 @@ public class ClickChecker : MonoBehaviour
 
     [SerializeField] TitleMusic titleMusic;
     [SerializeField] AudioManager AudioManager;
+    [SerializeField] PauseMenu pauseMenu;
 
     // Update is called once per frame
     void Update()
     {
-        if (Input.anyKeyDown)
+        if (Input.anyKeyDown && !Input.GetKeyDown(KeyCode.P) && !pauseMenu.isPaused())
         {
             if (tabbedin)
             {                

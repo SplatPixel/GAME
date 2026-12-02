@@ -1172,6 +1172,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   titleMusic: {fileID: 1062565522}
   AudioManager: {fileID: 2120136177}
+  pauseMenu: {fileID: 871623919}
 --- !u!114 &758762612
 MonoBehaviour:
   m_ObjectHideFlags: 0

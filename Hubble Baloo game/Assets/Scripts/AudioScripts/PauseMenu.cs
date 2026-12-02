@@ -16,6 +16,7 @@ public class PauseMenu : MonoBehaviour
     private GameObject stuckButton;
     private GameObject player;
     private PlayerRespawner respawner;
+    private bool checkingState;
 
     void Awake()
     {
@@ -33,6 +34,7 @@ public class PauseMenu : MonoBehaviour
 
     void Start()
     {
+        checkingState = false;
         //simple var that holds the volume instance
         var a = AudioVolumes.Instance;
 
@@ -56,7 +58,7 @@ public class PauseMenu : MonoBehaviour
     void Update()
     {
         //the pause trigger
-        if (Input.GetKeyDown(KeyCode.P)) SetPaused(!paused);
+        if (Input.GetKeyDown(KeyCode.P) && safeState()) SetPaused(!paused);
 
         if (SceneManager.GetActiveScene().name != "Tech Demo Room")
         {
@@ -66,12 +68,13 @@ public class PauseMenu : MonoBehaviour
         {
             player = GameObject.Find("Entities/Player");
             stuckButton.SetActive(true);
+            checkingState = true;
         }
 
     }
 
     public void SetPaused(bool value) // also hook your Resume button to SetPaused(false)
-    {
+    {;
         //witchcraft that makes sure the game doesnt move and things are saved
         paused = value;
         menuPanel.SetActive(paused);
@@ -107,5 +110,25 @@ public class PauseMenu : MonoBehaviour
         {
             stuckButton.SetActive(false);
         }
+    }
+
+    private bool safeState()
+    {
+        if (checkingState)
+        {
+            Debug.Log("checkign state:");
+            Debug.Log(StateMachineGame.Instance.ReturnCurrentState() == GameState.Cutscene || StateMachineGame.Instance.ReturnCurrentState() == GameState.Dialogue);
+            return !(StateMachineGame.Instance.ReturnCurrentState() == GameState.Cutscene || StateMachineGame.Instance.ReturnCurrentState() == GameState.Dialogue);
+        }
+        else
+        {
+            Debug.Log("not checking state, returning false");
+            return true;
+        }
+    }
+
+    public bool isPaused()
+    {
+        return paused;
     }
 }
