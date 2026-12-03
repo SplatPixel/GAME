@@ -9,7 +9,7 @@ public class chase_behaviour : MonoBehaviour
 
     // public wasd_movement movementReference;
     public GameObject movementReference;
-    public float timeDelay = 3f;
+    public float timeDelay = 1.5f;
     private Rigidbody2D rb;
     private List<float> listTimes = new List<float>();
     private List<Vector3> targetPositions = new List<Vector3>();
@@ -71,10 +71,8 @@ public class chase_behaviour : MonoBehaviour
                 Destroy(spawnAnim);
             } else {
                 
-                AudioManager.Instance.Allmusic.setParameterByName("transition", 5f);
-                AudioManager.Instance.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MINIMUM_DISTANCE, minDistance);
-                AudioManager.Instance.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MAXIMUM_DISTANCE, maxDistance);
-                FMODUnity.RuntimeManager.AttachInstanceToGameObject(AudioManager.Instance.Allmusic, transform, rb);
+    
+
 
                 spawnAnimTimer += Time.deltaTime;
                 if (spawnAnimTimer >= spawnAnimMaxTimer) {
@@ -129,10 +127,16 @@ public class chase_behaviour : MonoBehaviour
                 spawnerSpriteRenderer.sprite = spawnSprites[0];
                 spawnerSpriteRenderer.sortingOrder = 1;
                 spawnAnimIndex = 0;
+
+                // stick the oneshot here
             }
             timer += Time.fixedDeltaTime;
             if (!started && timer >= timeDelay) {
                 transform.position = startingPos;
+                AudioManager.Instance.Allmusic.setParameterByName("transition", 5f);
+                AudioManager.Instance.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MINIMUM_DISTANCE, minDistance);
+                AudioManager.Instance.Allmusic.setProperty(FMOD.Studio.EVENT_PROPERTY.MAXIMUM_DISTANCE, maxDistance);
+                FMODUnity.RuntimeManager.AttachInstanceToGameObject(AudioManager.Instance.Allmusic, transform, rb);
                 started = true;
                 hasSpawned = true;
                 Debug.Log("i am chasing you rah");
