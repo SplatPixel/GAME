@@ -43409,7 +43409,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: EmissionModule.rateOverTime.scalar
-      value: 20
+      value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[0].value
@@ -50750,7 +50750,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: EmissionModule.rateOverTime.scalar
-      value: 20
+      value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[0].value
@@ -62964,8 +62964,12 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
+      propertyPath: CollisionModule.m_Dampen.scalar
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: EmissionModule.rateOverTime.scalar
-      value: 20
+      value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: CollisionModule.collidesWith.m_Bits
@@ -66126,7 +66130,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: EmissionModule.rateOverTime.scalar
-      value: 20
+      value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[0].value
@@ -79199,7 +79203,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1684117702807019791, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -8.25
+      value: -8.216
       objectReference: {fileID: 0}
     - target: {fileID: 1684117702807019791, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: m_LocalPosition.y
@@ -79247,7 +79251,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: EmissionModule.rateOverTime.scalar
-      value: 20
+      value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[0].value
@@ -101009,7 +101013,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: EmissionModule.rateOverTime.scalar
-      value: 20
+      value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[0].value
@@ -113135,78 +113139,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6313350413303568420, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ShapeModule.type
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ShapeModule.angle
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ColorModule.enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ShapeModule.arc.mode
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: VelocityModule.enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: VelocityModule.z.scalar
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ShapeModule.radius.value
-      value: 0.0001
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ShapeModule.radiusThickness
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: EmissionModule.rateOverTime.scalar
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: InitialModule.startLifetime.scalar
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ColorModule.gradient.maxGradient.ctime0
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ColorModule.gradient.maxGradient.key0.b
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ColorModule.gradient.maxGradient.key0.g
-      value: 0.027450982
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ColorModule.gradient.maxGradient.key0.r
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ColorModule.gradient.maxGradient.key1.b
-      value: 0.007843138
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ColorModule.gradient.maxGradient.key1.g
-      value: 0.1137255
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ColorModule.gradient.maxGradient.key1.r
-      value: 0.8588236
-      objectReference: {fileID: 0}
-    - target: {fileID: 9169707191078928335, guid: febae89ef8bc14370b049a838b8906f5, type: 3}
-      propertyPath: ColorModule.gradient.maxGradient.m_ColorSpace
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -136397,7 +136329,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: EmissionModule.rateOverTime.scalar
-      value: 20
+      value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[0].value
@@ -193592,15 +193524,15 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.21614584
-    y: 0.032407407
-    width: 0.25
-    height: 0.25
+    x: 0
+    y: 0
+    width: 1
+    height: 1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 1.35
+  orthographic size: 2.7
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -209458,7 +209390,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: EmissionModule.rateOverTime.scalar
-      value: 20
+      value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[0].value
@@ -211819,7 +211751,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 93.44292, y: -32.000076}
+  m_AnchoredPosition: {x: 93.4429, y: -32.00001}
   m_SizeDelta: {x: 192, y: 64}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3063075571842613573
@@ -216505,7 +216437,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 110.11408, y: -32}
+  m_AnchoredPosition: {x: 110.11399, y: -32}
   m_SizeDelta: {x: 192, y: 64}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!224 &8780190130865380929
