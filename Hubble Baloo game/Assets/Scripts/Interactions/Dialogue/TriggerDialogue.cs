@@ -128,6 +128,10 @@ public class TriggerDialogue : MonoBehaviour
             return;
         }
 
+        if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Dialogue || StateMachineGame.Instance.ReturnCurrentState() == GameState.Cutscene) {
+            return;
+        }
+
         int index = (int)StateMachineGame.Instance.ReturnCurrentAct(); //links to state machine enum where it connects the index of the act enum list
 
         if (index < 0 || index >= acts.Length) {

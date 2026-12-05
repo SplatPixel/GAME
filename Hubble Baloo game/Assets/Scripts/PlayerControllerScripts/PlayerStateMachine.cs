@@ -132,12 +132,16 @@ public class PlayerStateMachine : MonoBehaviour
         {
             player.GetComponent<wasd_movement>().enabled = false;
             rb.velocity = Vector2.zero;
+            rb.freezeRotation = true;
+            rb.bodyType = RigidbodyType2D.Static;
             player.GetComponent<InteractionDetector>().enabled = false;
         }
         else
         {
             //Debug.Log(state);
             player.GetComponent<wasd_movement>().enabled = true;
+            rb.freezeRotation = false;
+            rb.bodyType = RigidbodyType2D.Dynamic;
             player.GetComponent<InteractionDetector>().enabled = true;
         }
     }

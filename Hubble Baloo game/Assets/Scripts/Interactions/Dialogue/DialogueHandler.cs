@@ -27,11 +27,19 @@ public struct DialogueSong
     public int songNumber;
 }
 
+[System.Serializable]
+public struct DialogueSounds
+{
+    public string soundName;
+    public EventReference sound;
+}
+
 public class DialogueHandler : MonoBehaviour
 {
     public static DialogueHandler Instance { get; private set; }
     public List<DialogueHead> dialogueHeads;
     public List<DialogueSong> dialogueSongs;
+    public List<DialogueSounds> dialogueSounds;
     private bool songPlaying = false;
     [SerializeField] private TextMeshProUGUI nameComponent;
     [SerializeField] private TextMeshProUGUI dialogueComponent;
@@ -210,8 +218,22 @@ public class DialogueHandler : MonoBehaviour
             currentLine = dialogueQueue.Dequeue();
             StartCoroutine(TypeLine(currentLine));
             string currName = namesQueue.Dequeue();
-            nameComponent.text = currName;
             string currEmotion = emotionsQueue.Dequeue();
+            if (currName == "sound") {
+                EventReference soundToPlay = dialogueSounds[0].sound;
+                for (int i = 0; i < dialogueSounds.Count; i++) {
+                    if (currEmotion == dialogueSounds[i].soundName) {
+                        soundToPlay = dialogueSounds[i].sound;
+                    }
+                }
+                AudioManager.Instance.PlayOneShot(
+                    soundToPlay,
+                    transform.position
+                );
+                NextLine();
+                return;
+            }
+            nameComponent.text = currName;
             int speakerNumber = 0;
             int emotionNumber = 0;
             for (int i = 0; i < dialogueHeads.Count; i++) {
