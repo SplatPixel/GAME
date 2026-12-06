@@ -30,6 +30,9 @@ public class ChangeStateTrigger : MonoBehaviour
     {
         if (collider.CompareTag("Player"))
         {
+            if (StateMachineGame.Instance.ReturnCurrentState() == GameState.Dialogue || StateMachineGame.Instance.ReturnCurrentState() == GameState.Cutscene) {
+                return;
+            }
             //Debug.Log("STATE CHANGED TO MainArea");
             StateMachineGame.Instance.ChangeState(ChangeStateTo);
         }
