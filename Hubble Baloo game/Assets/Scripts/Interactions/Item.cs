@@ -17,6 +17,9 @@ public class Item : Interactable
     [SerializeField]
     private EventReference nearbyEvent;
 
+    [SerializeField]
+    private int progressAct = 0;
+
     public Sprite[] sprites = new Sprite[2];
     public SpriteRenderer spriteRenderer;
 
@@ -69,6 +72,9 @@ public class Item : Interactable
             List<string> dialogue = new List<string>();
             List<string> names = new List<string>();
             List<string> emotions = new List<string>();
+            if (progressAct != 0) {
+                StateMachineGame.Instance.ProgressActs(progressAct);
+            }
             dialogue.Add($"You got a {itemName}.");
             names.Add("");
             emotions.Add("");

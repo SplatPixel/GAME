@@ -156,8 +156,8 @@ public class TriggerDialogue : MonoBehaviour
         currsongName = entry.songName;
         currjsImage = entry.jsImage;
         currbackgroundImage = entry.backgroundImage;
-        if (entry.progressesDialogue) {
-            StateMachineGame.Instance.ProgressDialogues();
+        if (entry.progressesDialogue != 0) {
+            StateMachineGame.Instance.ProgressActs(entry.progressesDialogue);
         }
         DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList, currsongName, currjsImage, currbackgroundImage);
         if (hasFadeToBlack || isFinal) {
@@ -184,6 +184,7 @@ public class TriggerDialogue : MonoBehaviour
         yield return new WaitUntil(() => !DialogueHandler.Instance.isDialogueRunning());
         if (isFinal)
         {
+            StateMachineGame.Instance.ChangeState(GameState.Cutscene);
             AudioManager.Instance.Allmusic.setParameterByName("transition", 9f);
             if (PlayerStateMachine.Instance.inventory.search("piece of yarn") == 3)
             {
