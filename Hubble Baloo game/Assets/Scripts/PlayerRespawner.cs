@@ -1,3 +1,5 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class PlayerRespawner : MonoBehaviour
@@ -6,7 +8,7 @@ public class PlayerRespawner : MonoBehaviour
     [SerializeField] GameOverScreen gameOverScreen;
     [SerializeField] PlayerOxygen oxygen;
     [SerializeField] PlayerFoam foam;
-
+    [SerializeField] private List<Transform> actSpawns = new List<Transform>();
     [SerializeField] BarUI foamBar;
 
     [SerializeField] Transform tutorialSpawn;
@@ -20,15 +22,16 @@ public class PlayerRespawner : MonoBehaviour
         // foreach (var c in player.GetComponentsInChildren<Collider2D>(true)) c.enabled = true;
         AudioManager.Instance.Allmusic.setParameterByName("transition", 1f); // set the music back to normal
         Transform spawn;
-        if (StateMachineGame.Instance.ReturnCurrentAct() == Act.Tutorial)
+        spawn = actSpawns[(int) StateMachineGame.Instance.ReturnCurrentAct()];
+        if (spawn != hubSpawn)
         {
             StateMachineGame.Instance.ChangeState(GameState.MainArea);
-            spawn = tutorialSpawn;
+            // spawn = tutorialSpawn;
         }
         else
         {
             StateMachineGame.Instance.ChangeState(GameState.Hub);
-            spawn = hubSpawn;
+            // spawn = hubSpawn;
         }
 
         Debug.Log("Respawning at " + spawn.name + " " + spawn.position);

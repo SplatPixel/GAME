@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2513885142822417287}
   - component: {fileID: 1025580837336317138}
   - component: {fileID: 4252956897809397281}
+  - component: {fileID: 14736899212655753}
   m_Layer: 0
   m_Name: BlueDumbell
   m_TagString: Untagged
@@ -180,3 +181,16 @@ MonoBehaviour:
     Path: event:/Interaction/collisions/small thump
   minSpeed: 0.5
   maxSpeed: 8
+--- !u!114 &14736899212655753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5666245682747809867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ce66bc7d9d83ce4eb9ea5ff767411e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  flavourText: It's blue because its for boys.;I can't use this one. :)
