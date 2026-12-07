@@ -10,5 +10,5 @@ public class ActDialogue
     public string songName = "";
     public Sprite jsImage;
     public Sprite backgroundImage;
-    public bool progressesDialogue = false;
+    public int progressesDialogue = 0;
 }

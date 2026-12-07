@@ -21,9 +21,16 @@ public enum GameState
 public enum Act
 {
     Tutorial, // CHANGES STATE WHEN TITLESCREEN HAS BEEN PRESSED
+    TutorialP2,
+    ActZero,
     ActOne,
-    ActTwo, 
+    ActOneP2,
+    ActOneP3,
+    ActTwo,
+    ActTwoP2,
+    ActTwoP3,
     ActThree,  // Bonus Level rooms, Main Story Rooms
+    ActThreeP2,
     Ending
 }
 
@@ -113,43 +120,46 @@ public class StateMachineGame : MonoBehaviour
         //     ChangeAct(Act.ActThree);
         // }
 
-        if (currentAct == Act.Tutorial)
-        {
-            if (PlayerStateMachine.Instance.inventory.search("helmet") >= 1)
-            {
-                CompleteTutorial();
-            }
-        }
+        // if (currentAct == Act.Tutorial)
+        // {
+        //     if (PlayerStateMachine.Instance.inventory.search("helmet") >= 1)
+        //     {
+        //         CompleteTutorial();
+        //     }
+        // }
 
-        if (currentAct == Act.ActTwo)
-        {
-            if (PlayerStateMachine.Instance.inventory.search("Energy Cell") == 1)
-            {
-                ChangeAct(Act.ActThree);
-            }
-        }
+        // if (currentAct == Act.ActTwo)
+        // {
+        //     if (PlayerStateMachine.Instance.inventory.search("Energy Cell") == 1)
+        //     {
+        //         ChangeAct(Act.ActThree);
+        //     }
+        // }
 
-        if (currentAct == Act.ActOne)
-        {
-            if (PlayerStateMachine.Instance.inventory.search("Trigger") == 1)
-            {
-                ChangeAct(Act.ActTwo);
-            }
+        // if (currentAct == Act.ActOne)
+        // {
+        //     if (PlayerStateMachine.Instance.inventory.search("Trigger") == 1)
+        //     {
+        //         ChangeAct(Act.ActTwo);
+        //     }
 
-        }
-        if (currentAct == Act.ActThree)
-        {
-            if (PlayerStateMachine.Instance.inventory.search("Thruster") == 1)
-            {
-                ChangeAct(Act.Ending);
-            }
-        }
+        // }
+        // if (currentAct == Act.ActThree)
+        // {
+        //     if (PlayerStateMachine.Instance.inventory.search("Thruster") == 1)
+        //     {
+        //         ChangeAct(Act.Ending);
+        //     }
+        // }
         
     }
 
-    public void ProgressDialogues() {
-        if (currentDialogues < Enum.GetValues(typeof(Dialogues)).Cast<Dialogues>().Max()) {
-            currentDialogues = (Dialogues)((int)currentDialogues + 1);
+    public void ProgressActs(int amount = 1) {
+        // if (currentDialogues < Enum.GetValues(typeof(Dialogues)).Cast<Dialogues>().Max()) {
+        //     currentDialogues = (Dialogues)((int)currentDialogues + 1);
+        // }
+        if (currentAct < Enum.GetValues(typeof(Act)).Cast<Act>().Max()) {
+            currentAct = (Act)((int)currentAct + amount);
         }
     }
 

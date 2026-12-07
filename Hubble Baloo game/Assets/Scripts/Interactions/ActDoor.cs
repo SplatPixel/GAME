@@ -5,13 +5,14 @@ using UnityEngine;
 public class ActDoor : Door
 {
     [SerializeField] private List<Act> ActsToChange = new List<Act>();
-    [SerializeField] private Dialogues dialogueRequirement = Dialogues.Beginning;
+    // [SerializeField] private Dialogues dialogueRequirement = Dialogues.Beginning;
     [SerializeField] private string[] reasonsForNoOpen = new string[5];
     // public string reasonForNoOpen = "";
 
     private bool ActAllows()
     {
-        return ActsToChange.Contains(StateMachineGame.Instance.ReturnCurrentAct()) && (int)StateMachineGame.Instance.CurrentDialogues >= (int)dialogueRequirement;
+        return ActsToChange.Contains(StateMachineGame.Instance.ReturnCurrentAct());
+        // return ActsToChange.Contains(StateMachineGame.Instance.ReturnCurrentAct()) && (int)StateMachineGame.Instance.CurrentDialogues >= (int)dialogueRequirement;
     }
 
     protected override void Update() //gay and more gay
@@ -32,15 +33,36 @@ public class ActDoor : Door
             if (reasonsForNoOpen[(int)StateMachineGame.Instance.ReturnCurrentAct()] == "") {
                 switch (StateMachineGame.Instance.ReturnCurrentAct()) {
                     case Act.Tutorial:
+                        dialogue.Add("I should go to the cockpit before bed.");
+                        break;
+                    case Act.TutorialP2:
                         dialogue.Add("Lyra's still in the lab. I said I'd help her out of there.");
                         break;
+                    case Act.ActZero:
+                        dialogue.Add("Lyra said her helmet was in her room.");
+                        break;
                     case Act.ActOne:
+                        dialogue.Add("I need to get back to the Lab, Lyra is in trouble.");
+                        break;
+                    case Act.ActOneP2:
+                        dialogue.Add("I need to go to the Cockpit to tell the others.");
+                        break;
+                    case Act.ActOneP3:
                         dialogue.Add("Captain said the trigger was in the mechanics bay. I can't waste time.");
                         break;
                     case Act.ActTwo:
+                        dialogue.Add("I should report back to the Captain in the Cockpit.");
+                        break;
+                    case Act.ActTwoP2:
+                        dialogue.Add("I should report back to the Captain in the Cockpit.");
+                        break;
+                    case Act.ActTwoP3:
                         dialogue.Add("The Energy Cell is in the lab, like Captain said.");
                         break;
                     case Act.ActThree:
+                        dialogue.Add("I should go back to the Cockpit, Izzy should know what happened.");
+                        break;
+                    case Act.ActThreeP2:
                         dialogue.Add("Just one more piece in the hanger, then I can put this thing together.");
                         break;
                     case Act.Ending:
