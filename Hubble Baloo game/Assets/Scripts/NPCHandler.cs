@@ -5,7 +5,8 @@ using UnityEngine;
 public enum Character {
     Izzy,
     Lyra,
-    Arik
+    Arik,
+    LyraM
 }
 
 [System.Serializable]

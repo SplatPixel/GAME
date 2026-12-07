@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: -2615839653041665990}
   - component: {fileID: -5993090248339543757}
   - component: {fileID: 8026719475232397122}
+  - component: {fileID: 2565885827999341488}
   m_Layer: 0
   m_Name: PinkDumbell
   m_TagString: Untagged
@@ -180,3 +181,16 @@ MonoBehaviour:
     Path: event:/Interaction/collisions/small thump
   minSpeed: 0.5
   maxSpeed: 8
+--- !u!114 &2565885827999341488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1652010552271104676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ce66bc7d9d83ce4eb9ea5ff767411e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  flavourText: It's pink because its for girls.;I can't use this one. :(
