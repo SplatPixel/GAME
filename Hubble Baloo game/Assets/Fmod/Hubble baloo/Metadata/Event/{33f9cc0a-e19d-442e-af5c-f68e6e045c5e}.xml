@@ -149,7 +149,6 @@
 			<destination>{45028fbc-8201-4d17-9d64-4c41c117e36a}</destination>
 			<destination>{92217cc8-bc02-4777-9db3-c6c19a293354}</destination>
 			<destination>{51cc253b-2f13-47ac-914c-3f9edd1faf16}</destination>
-			<destination>{ea418491-6183-4831-8641-b1586b153e7e}</destination>
 			<destination>{31e51a8f-2b1e-485f-8091-253ee3d912ac}</destination>
 			<destination>{b9e7267a-5878-43f7-92f1-21e7d732d388}</destination>
 			<destination>{f1d0d178-d3a2-4853-9162-b1109f47d285}</destination>
@@ -212,7 +211,6 @@
 			<destination>{f978fce3-ac9b-4e12-b305-afac0bb3cda2}</destination>
 			<destination>{6e268516-1f65-4483-a03d-4454b47acd0e}</destination>
 			<destination>{22ae4257-b5ff-42c0-9f09-43202cdd0a34}</destination>
-			<destination>{ea418491-6183-4831-8641-b1586b153e7e}</destination>
 		</relationship>
 		<relationship name="markers">
 			<destination>{425a186e-e76f-4fb1-93cb-98a367b46f72}</destination>
@@ -801,7 +799,7 @@
 	</object>
 	<object class="SingleSound" id="{992115ea-4757-4542-a8ba-13191dcccecb}">
 		<property name="start">
-			<value>6</value>
+			<value>90</value>
 		</property>
 		<property name="length">
 			<value>3.5265306122448981</value>
@@ -918,20 +916,6 @@
 		</property>
 		<relationship name="fadeOutCurve">
 			<destination>{8e28bcdf-53ed-4780-a268-0d77d0a3347a}</destination>
-		</relationship>
-	</object>
-	<object class="SingleSound" id="{ea418491-6183-4831-8641-b1586b153e7e}">
-		<property name="length">
-			<value>1.5563265306122447</value>
-		</property>
-		<property name="timelockedOffset">
-			<value>1.5</value>
-		</property>
-		<relationship name="fadeInCurve">
-			<destination>{e95e9f94-af7d-4c12-8e12-702ad237f34e}</destination>
-		</relationship>
-		<relationship name="audioFile">
-			<destination>{0254c2da-253b-4cbc-9ac5-41fb61d4d09c}</destination>
 		</relationship>
 	</object>
 	<object class="TransitionSourceSound" id="{31e51a8f-2b1e-485f-8091-253ee3d912ac}">
@@ -1266,7 +1250,7 @@
 	</object>
 	<object class="NamedMarker" id="{e287c9b3-fec8-40f6-a8a0-73bbdcf3f421}">
 		<property name="position">
-			<value>6</value>
+			<value>90</value>
 		</property>
 		<property name="name">
 			<value>changing</value>
@@ -1275,7 +1259,7 @@
 			<destination>{01922dfe-6ef5-4443-b621-70c8dc9c762e}</destination>
 		</relationship>
 		<relationship name="markerTrack">
-			<destination>{43793d54-00ee-4f33-b0e2-62673c90d9e9}</destination>
+			<destination>{03f6d32e-6867-4755-974e-32aa908d0379}</destination>
 		</relationship>
 	</object>
 	<object class="TransitionRegion" id="{b24f1e39-8a3f-46e5-bb9b-0f829c02fbdb}">
@@ -1360,13 +1344,13 @@
 	</object>
 	<object class="TransitionMarker" id="{3c1a9a27-1236-4596-833e-5f3241d9c18f}">
 		<property name="position">
-			<value>9</value>
+			<value>93</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{01922dfe-6ef5-4443-b621-70c8dc9c762e}</destination>
 		</relationship>
 		<relationship name="markerTrack">
-			<destination>{22646045-d6db-4558-b21d-cac44a1e9328}</destination>
+			<destination>{272a476c-968c-4493-9b58-4b4835c8abcf}</destination>
 		</relationship>
 		<relationship name="destination">
 			<destination>{c801ef7c-b6d8-4eb2-8c19-9c2f9ed631a8}</destination>
@@ -1377,7 +1361,7 @@
 	</object>
 	<object class="TransitionMarker" id="{9524ca08-322e-4f78-9eb3-3aa2f0adb369}">
 		<property name="position">
-			<value>1.5563265306122447</value>
+			<value>0</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{01922dfe-6ef5-4443-b621-70c8dc9c762e}</destination>
@@ -1394,13 +1378,13 @@
 	</object>
 	<object class="TransitionMarker" id="{4a154e6e-e36a-4ab3-a44d-d7c9bfe67025}">
 		<property name="position">
-			<value>1.5563265306122447</value>
+			<value>0</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{01922dfe-6ef5-4443-b621-70c8dc9c762e}</destination>
 		</relationship>
 		<relationship name="markerTrack">
-			<destination>{03f6d32e-6867-4755-974e-32aa908d0379}</destination>
+			<destination>{272a476c-968c-4493-9b58-4b4835c8abcf}</destination>
 		</relationship>
 		<relationship name="destination">
 			<destination>{d8ec2934-eec5-4bad-af3d-50b09bd628cb}</destination>
@@ -1411,7 +1395,7 @@
 	</object>
 	<object class="TransitionMarker" id="{e06b11cc-9674-446b-909f-765a814273c9}">
 		<property name="position">
-			<value>1.5563265306122447</value>
+			<value>0</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{01922dfe-6ef5-4443-b621-70c8dc9c762e}</destination>
@@ -1535,13 +1519,13 @@
 	</object>
 	<object class="TransitionMarker" id="{993e8330-115a-40b9-8791-909b837f42e3}">
 		<property name="position">
-			<value>9</value>
+			<value>93</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{01922dfe-6ef5-4443-b621-70c8dc9c762e}</destination>
 		</relationship>
 		<relationship name="markerTrack">
-			<destination>{03f6d32e-6867-4755-974e-32aa908d0379}</destination>
+			<destination>{22646045-d6db-4558-b21d-cac44a1e9328}</destination>
 		</relationship>
 		<relationship name="destination">
 			<destination>{d8ec2934-eec5-4bad-af3d-50b09bd628cb}</destination>
@@ -1552,13 +1536,13 @@
 	</object>
 	<object class="TransitionMarker" id="{c4491f2f-6c9e-4ac5-9743-478a24e2c9a6}">
 		<property name="position">
-			<value>9</value>
+			<value>93</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{01922dfe-6ef5-4443-b621-70c8dc9c762e}</destination>
 		</relationship>
 		<relationship name="markerTrack">
-			<destination>{43793d54-00ee-4f33-b0e2-62673c90d9e9}</destination>
+			<destination>{03f6d32e-6867-4755-974e-32aa908d0379}</destination>
 		</relationship>
 		<relationship name="transitionTimeline">
 			<destination>{a56234bb-be20-4de7-aec3-01627460ffe3}</destination>
@@ -2000,14 +1984,6 @@
 		</relationship>
 		<relationship name="endPoint">
 			<destination>{13453539-8de6-4acf-aa0a-15e802c95a75}</destination>
-		</relationship>
-	</object>
-	<object class="FadeCurve" id="{e95e9f94-af7d-4c12-8e12-702ad237f34e}">
-		<relationship name="startPoint">
-			<destination>{9c15ae02-955c-4579-85df-bca88262b59e}</destination>
-		</relationship>
-		<relationship name="endPoint">
-			<destination>{06f082e2-0c8e-409e-a009-1108099142c1}</destination>
 		</relationship>
 	</object>
 	<object class="TransitionSourceFadeOutCurve" id="{65a1096a-4c89-4dc8-a7be-2bce5830f14b}">
@@ -3045,7 +3021,7 @@
 	</object>
 	<object class="AutomationPoint" id="{90d007b3-dbe9-46d7-ae8a-57ba2c825fde}">
 		<property name="position">
-			<value>9.5265306122448976</value>
+			<value>93.526530612244898</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -3056,7 +3032,7 @@
 	</object>
 	<object class="AutomationPoint" id="{2aa42883-8afc-4be4-80dd-3881c8c5b0a0}">
 		<property name="position">
-			<value>9.5265306122448976</value>
+			<value>93.526530612244898</value>
 		</property>
 		<property name="value">
 			<value>0</value>
@@ -3212,25 +3188,6 @@
 		</property>
 		<property name="value">
 			<value>0</value>
-		</property>
-	</object>
-	<object class="AutomationPoint" id="{9c15ae02-955c-4579-85df-bca88262b59e}">
-		<property name="position">
-			<value>0</value>
-		</property>
-		<property name="value">
-			<value>0</value>
-		</property>
-		<property name="curveShape">
-			<value>0.190556094</value>
-		</property>
-	</object>
-	<object class="AutomationPoint" id="{06f082e2-0c8e-409e-a009-1108099142c1}">
-		<property name="position">
-			<value>1.5563265306122447</value>
-		</property>
-		<property name="value">
-			<value>1</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{e52dc9f2-37b2-4795-8ab9-120813bf2210}">

@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="MixerMaster" id="{2ca42417-df6c-4534-aa4e-daf058dcfc88}">
-		<property name="volume">
-			<value>10</value>
-		</property>
 		<property name="name">
 			<value>Master Bus</value>
 		</property>

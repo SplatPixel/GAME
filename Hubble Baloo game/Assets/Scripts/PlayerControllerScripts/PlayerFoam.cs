@@ -33,7 +33,7 @@ public class PlayerFoam : MonoBehaviour
                 }
             }
         }
-        Debug.Log(foamBar.particlesPlaying());
+        //Debug.Log(foamBar.particlesPlaying());
     }
 
     // Update is called once per frame

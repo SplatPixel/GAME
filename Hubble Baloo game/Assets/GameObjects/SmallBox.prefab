@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 587247814602464128}
   - component: {fileID: -8734176345429209555}
   - component: {fileID: 6468792179170319483}
+  - component: {fileID: 3149860450756220758}
   m_Layer: 0
   m_Name: SmallBox
   m_TagString: Untagged
@@ -180,3 +181,34 @@ MonoBehaviour:
     Path: event:/Interaction/collisions/cardboard hit
   minSpeed: 0.5
   maxSpeed: 8
+--- !u!114 &3149860450756220758
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5710184773374325181}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1015497783
+      Data2: 1339385525
+      Data3: -307849577
+      Data4: 102348437
+    Path: event:/Interaction/ambience/wind
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 2
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 1
+  OverrideMinDistance: 0
+  OverrideMaxDistance: 2

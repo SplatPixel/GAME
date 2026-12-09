@@ -56,11 +56,9 @@ public class Door : Interactable
                 FMODEvents.instance.doorClose,
                 transform.position);
             }
-            if (currSprite > spriteWhereCollisionTurnsOff) {
-                boxCol.enabled = false;
-            } else {
-                boxCol.enabled = true;
-            }
+
+            boxCol.enabled = false;
+
         } else {
             boxCol.enabled = true;
         }

@@ -198,6 +198,13 @@ MonoBehaviour:
       Data3: 2122755766
       Data4: -1281959127
     Path: event:/Music/Allmusic
+  <chaseStart>k__BackingField:
+    Guid:
+      Data1: 943913763
+      Data2: 1292485489
+      Data3: 1280017796
+      Data4: -194393080
+    Path: event:/Music/chase start
   <jumpscare>k__BackingField:
     Guid:
       Data1: 1976853549

@@ -73,7 +73,7 @@
 	</object>
 	<object class="EventMixerMaster" id="{df6ed3e7-3639-42e3-8685-2d87419b8ee3}">
 		<property name="volume">
-			<value>-10.5</value>
+			<value>-13.5</value>
 		</property>
 		<property name="pitch">
 			<value>-0.400000006</value>

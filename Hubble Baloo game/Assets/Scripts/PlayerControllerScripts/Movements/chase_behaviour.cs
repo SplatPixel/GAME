@@ -129,7 +129,10 @@ public class chase_behaviour : MonoBehaviour
                 spawnerSpriteRenderer.sortingOrder = 1;
                 spawnAnimIndex = 0;
 
-                // stick the oneshot here
+                AudioManager.Instance.PlayOneShot(
+                    FMODEvents.instance.chaseStart,
+                    transform.position
+                );
             }
             timer += Time.fixedDeltaTime;
             if (!started && timer >= timeDelay) {
