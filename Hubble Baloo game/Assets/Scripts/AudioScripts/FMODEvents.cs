@@ -102,6 +102,9 @@ public class FMODEvents : MonoBehaviour
     [field: SerializeField]
     public EventReference Allmusic { get; private set; }
 
+    [field: SerializeField]
+    public EventReference chaseStart { get; private set; }
+
  
 
     // Scares

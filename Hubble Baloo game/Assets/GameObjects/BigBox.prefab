@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3850838114058544000}
   - component: {fileID: -6220390397262761782}
   - component: {fileID: -6416228057781576506}
+  - component: {fileID: 4820678057511283005}
   m_Layer: 0
   m_Name: BigBox
   m_TagString: Untagged
@@ -180,3 +181,34 @@ MonoBehaviour:
     Path: event:/Interaction/collisions/big wood smack
   minSpeed: 0.5
   maxSpeed: 8
+--- !u!114 &4820678057511283005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519483163145124839}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1015497783
+      Data2: 1339385525
+      Data3: -307849577
+      Data4: 102348437
+    Path: event:/Interaction/ambience/wind
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 2
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 1
+  OverrideMinDistance: 0
+  OverrideMaxDistance: 2

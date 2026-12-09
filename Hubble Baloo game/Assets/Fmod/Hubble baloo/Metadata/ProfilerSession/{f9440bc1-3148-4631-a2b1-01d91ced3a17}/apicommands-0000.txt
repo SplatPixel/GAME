@@ -1,0 +1,924 @@
+Playback::frame, 0
+Playback::version, 2, 131860
+#
+# FMOD v2.03.14 command capture
+#   System::setSoftwareChannels(numsoftwarechannels: 256)
+#   System::setDSPBufferSize(bufferlength: 2048, numbuffers: 4)
+#   System::setSoftwareFormat(samplerate: 48000, speakermode: 3, numrawspeakers: 2)
+#   System::setAdvancedSettings(settings: {maxMPEGCodecs: 0, maxADPCMCodecs: 0, maxXMACodecs: 0, maxVorbisCodecs: 256, maxAT9Codecs: 0, maxFADPCMCodecs: 0, maxOpusCodecs: 0
+#       ASIONumChannels: 0, vol0virtualvol: 0, defaultDecodeBufferSize: 400, geometryMaxFadeTime: 0,
+#       distanceFilterCenterFreq: 1500, reverb3Dinstance: 0, DSPBufferPoolSize: 8, resamplerMethod: 2, randomSeed: 109561464})
+#   Studio::System::setAdvancedSettings(settings: {commandqueuesize: 32768, handleinitialsize: 65536, studioupdateperiod: 20, idlesampledatapoolsize: 262144})
+#   Studio::System::initialize(maxchannels: 1024, studioflags: 0x00000009, flags: 0x00030000)
+#
+Playback::frame, 0
+# Printing initial instance state
+System::loadBankFile, Assets/Fmod/Hubble baloo/Build/Desktop/Master.strings.bank, 0, 2097216
+Playback::loadBankFinished, {875a1c00-cb4a-0adb-1d89-b2c7db940400}, 2097216, 0
+System::loadBankFile, Assets/Fmod/Hubble baloo/Build/Desktop/Master.bank, 0, 2097472
+Playback::loadBankFinished, {1f473cd4-ba31-4699-9bc0-38392a670298}, 2097472, 0
+Bank::getBusListItem, 2097472, 0, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setVolume, 2098752, 0.505296
+Bank::getVCAListItem, 2097472, 0, {4486340c-b6db-4a16-a821-a449fa3caea2}, 2099776
+VCA::setVolume, 2099776, 0
+Bank::getVCAListItem, 2097472, 1, {99767ab3-1570-408f-b10d-e175b0a5a88e}, 2099264
+Bank::getVCAListItem, 2097472, 2, {13c776b4-d428-4d67-9cf6-0a8d1692079c}, 2099520
+VCA::setVolume, 2099520, 0
+Bank::getVCAListItem, 2097472, 3, {fd38c2c3-31f9-4087-8cd9-80b087305f88}, 2099008
+VCA::setVolume, 2099008, 0
+System::loadBankFile, Assets/Fmod/Hubble baloo/Build/Desktop/Interaction.bank, 0, 2097728
+Playback::loadBankFinished, {466cd811-fd9d-4b91-8f7e-be05df6e39be}, 2097728, 0
+Bank::getEventListItem, 2097728, 0, {372dc503-a360-4e7b-8d58-b07d23306f03}, 2103616
+Bank::getEventListItem, 2097728, 1, {ccce6d0d-4f53-4d91-a9d8-0d0f41689108}, 2103360
+Bank::getEventListItem, 2097728, 2, {97ed8413-3979-46b5-b6a5-209c9ae9fcf8}, 2101312
+Bank::getEventListItem, 2097728, 3, {5404e73c-5c6b-41f5-9062-fad45a704893}, 2104896
+Bank::getEventListItem, 2097728, 4, {74930d64-d94a-4ebd-a414-10b40b8aad2e}, 2117184
+Bank::getEventListItem, 2097728, 5, {b2cb7e69-cb8d-42cb-9b6d-b8613317ec90}, 2102080
+Bank::getEventListItem, 2097728, 6, {d249a16c-bb21-469f-8698-7491c8726568}, 2103104
+Bank::getEventListItem, 2097728, 7, {caea8a76-a56a-426a-9b1d-ed942c253e43}, 2121024
+Bank::getEventListItem, 2097728, 8, {cd22ab76-bedb-4b03-85c5-aaffdbb7d265}, 2122048
+Bank::getEventListItem, 2097728, 9, {9dcf9fa2-43a9-4c3a-b185-c27a82538ee8}, 2110272
+Bank::getEventListItem, 2097728, 10, {cc55adb2-2330-4925-8b90-70a890912afe}, 2106432
+Bank::getEventListItem, 2097728, 11, {f74526b9-73db-4aa8-adab-2fba1abb7121}, 2118464
+Bank::getEventListItem, 2097728, 12, {c378bbc9-66b5-4fd5-9796-a6ed95b61906}, 2101824
+Bank::getEventListItem, 2097728, 13, {f501e8d0-818f-4555-988c-9bcb7f0248e1}, 2102848
+Bank::getEventListItem, 2097728, 14, {416efed6-1e6e-4444-a4e7-105c5838899a}, 2124864
+Bank::getEventListItem, 2097728, 15, {2cb783fc-c75f-4090-a1b5-eb2ed3e0b8c1}, 2120512
+System::loadBankFile, Assets/Fmod/Hubble baloo/Build/Desktop/Music.bank, 0, 2097984
+Playback::loadBankFinished, {96425686-2f5e-400e-9fc7-fdc77e856e01}, 2097984, 0
+Bank::getEventListItem, 2097984, 0, {86c1d949-7dee-41cd-b6ae-867e29db96b3}, 2100032
+Bank::getEventListItem, 2097984, 1, {cc55adb2-2330-4925-8b90-70a890912afe}, 2106432
+System::loadBankFile, Assets/Fmod/Hubble baloo/Build/Desktop/Player.bank, 0, 2098240
+Playback::loadBankFinished, {eff9b988-2547-4d36-8b56-e796c99dd9e4}, 2098240, 0
+Bank::getEventListItem, 2098240, 0, {a8925201-ab49-4bcc-8ccc-804b9c97987b}, 2113856
+Bank::getEventListItem, 2098240, 1, {9ea7812c-4160-4146-aba4-676972c29ed7}, 2113088
+Bank::getEventListItem, 2098240, 2, {32b29e9e-0a94-4e0a-b075-bc8c1fc089a5}, 2110784
+Bank::getEventListItem, 2098240, 3, {0247fc9f-5d29-496e-89e7-b185f5db5cc1}, 2112576
+Bank::getEventListItem, 2098240, 4, {4e27dce3-c669-46bf-befc-4d481710844c}, 2103872
+System::loadBankFile, Assets/Fmod/Hubble baloo/Build/Desktop/Scares.bank, 0, 2098496
+Playback::loadBankFinished, {2cf47bb1-70e5-482d-a40e-cff55d478ef6}, 2098496, 0
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, false
+EventDescription::createInstance, 2120512, 2127168
+EventInstance::set3DAttributes, 2127168, {{-5.45398,11.9003,0},{0,0,0},{0,0,1},{0,1,0}}
+EventInstance::setVolume, 2127168, 2.68307e-06
+EventInstance::setTimelinePosition, 2127168, 2261
+EventInstance::start, 2127168
+EventInstance::stop, 2127168, 0
+EventInstance::release, 2127168
+EventDescription::createInstance, 2122048, 2126656
+EventInstance::set3DAttributes, 2126656, {{-5.7323,12.3158,0},{0,0,0},{0,0,1},{0,1,0}}
+EventInstance::setVolume, 2126656, 0.0031527
+EventInstance::setTimelinePosition, 2126656, 2816
+EventInstance::start, 2126656
+EventInstance::stop, 2126656, 0
+EventInstance::release, 2126656
+EventDescription::createInstance, 2100032, 2101056
+EventInstance::setParameterByName, 2101056, transition, 1, false
+EventInstance::set3DAttributes, 2101056, {{1e+17,1e+17,1e+17},{0,0,0},{0,0,1},{0,1,0}}
+EventInstance::setTimelinePosition, 2101056, 4577
+EventInstance::start, 2101056
+EventDescription::createInstance, 2106432, 2106688
+EventInstance::setTimelinePosition, 2106688, 27136
+EventInstance::start, 2106688
+EventInstance::release, 2106688
+EventDescription::createInstance, 2101824, 2123328
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+EventInstance::setProperty, 2123328, 3, 0
+EventInstance::setProperty, 2123328, 4, 2.09
+EventInstance::setTimelinePosition, 2123328, 1367
+EventInstance::start, 2123328
+# Finished printing initial instance state
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2101056, chasehealth, 2, false
+EventInstance::setParameterByName, 2101056, chasehealth, 2, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 6144
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventDescription::createInstance, 2103872, 2127936
+EventInstance::start, 2127936
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.57353,11.6103,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.57353,11.6103,-10},{0,0,0},{0,0,1},{0,1,0}}, {-5.55753,11.6101,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.5722,11.6103,-10},{0.0735474,-0.000794534,0},{0,0,1},{0,1,0}}, {-5.52553,11.6098,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2101056, chasehealth, 2, false
+EventInstance::setParameterByName, 2101056, chasehealth, 2, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.56849,11.6103,-10},{0.196783,-0.00207193,0},{0,0,1},{0,1,0}}, {-5.47753,11.6093,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.56092,11.6102,-10},{0.357739,-0.00374006,0},{0,0,1},{0,1,0}}, {-5.41354,11.6086,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.54723,11.61,-10},{0.73231,-0.00760298,0},{0,0,1},{0,1,0}}, {-5.33354,11.6078,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.52961,11.6098,-10},{0.875135,-0.00909281,0},{0,0,1},{0,1,0}}, {-5.23755,11.6068,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.50374,11.6096,-10},{1.42427,-0.0148605,0},{0,0,1},{0,1,0}}, {-5.13755,11.6058,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.47436,11.6093,-10},{1.47154,-0.0153323,0},{0,0,1},{0,1,0}}, {-5.03756,11.6047,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.43599,11.6089,-10},{1.91236,-0.0199144,0},{0,0,1},{0,1,0}}, {-4.93756,11.6037,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.392,11.6084,-10},{2.00098,-0.0208209,0},{0,0,1},{0,1,0}}, {-4.83757,11.6026,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.33861,11.6079,-10},{2.83122,-0.0294855,0},{0,0,1},{0,1,0}}, {-4.73757,11.6016,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.28862,11.6073,-10},{2.50598,-0.0261027,0},{0,0,1},{0,1,0}}, {-4.63758,11.6006,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.23148,11.6067,-10},{2.98959,-0.0311338,0},{0,0,1},{0,1,0}}, {-4.53758,11.5995,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.17301,11.6061,-10},{2.97399,-0.0309972,0},{0,0,1},{0,1,0}}, {-4.43759,11.5985,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.10935,11.6055,-10},{3.10382,-0.0323172,0},{0,0,1},{0,1,0}}, {-4.33759,11.5974,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-5.0398,11.6047,-10},{3.64952,-0.0380294,0},{0,0,1},{0,1,0}}, {-4.2376,11.5964,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-4.97239,11.604,-10},{3.62512,-0.0377485,0},{0,0,1},{0,1,0}}, {-4.13761,11.5954,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-4.90388,11.6033,-10},{3.49226,-0.036364,0},{0,0,1},{0,1,0}}, {-4.03761,11.5943,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-4.82906,11.6026,-10},{3.36574,-0.0350464,0},{0,0,1},{0,1,0}}, {-3.93762,11.5933,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-4.7423,11.6017,-10},{3.77958,-0.0393476,0},{0,0,1},{0,1,0}}, {-3.83762,11.5922,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-4.65156,11.6007,-10},{4.23501,-0.0441068,0},{0,0,1},{0,1,0}}, {-3.73763,11.5912,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-4.56568,11.5998,-10},{4.28878,-0.0446745,0},{0,0,1},{0,1,0}}, {-3.63763,11.5901,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-4.48393,11.599,-10},{3.99216,-0.0415881,0},{0,0,1},{0,1,0}}, {-3.53764,11.5891,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-4.39877,11.5981,-10},{4.66183,-0.0485515,0},{0,0,1},{0,1,0}}, {-3.43764,11.5881,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-4.32122,11.5973,-10},{3.90981,-0.040726,0},{0,0,1},{0,1,0}}, {-3.33765,11.587,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-4.23537,11.5964,-10},{4.54357,-0.0473389,0},{0,0,1},{0,1,0}}, {-3.24979,11.6013,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-4.15322,11.5968,-10},{3.75272,0.0186478,0},{0,0,1},{0,1,0}}, {-3.15073,11.6149,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-4.0571,11.5985,-10},{4.89097,0.0885557,0},{0,0,1},{0,1,0}}, {-3.05166,11.6286,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-3.97009,11.6011,-10},{4.14483,0.12394,0},{0,0,1},{0,1,0}}, {-2.9526,11.6422,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-3.87634,11.6049,-10},{4.59517,0.185708,0},{0,0,1},{0,1,0}}, {-2.85354,11.6559,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-3.78462,11.6095,-10},{4.6572,0.232184,0},{0,0,1},{0,1,0}}, {-2.75448,11.6696,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-3.69398,11.6148,-10},{4.54657,0.265157,0},{0,0,1},{0,1,0}}, {-2.65541,11.6832,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2127936, direction, 0, false
+EventInstance::setParameterByName, 2127936, sprinting, 1, false
+System::setListenerAttributes, 0, {{-3.60259,11.6208,-10},{4.54135,0.29934,0},{0,0,1},{0,1,0}}, {-2.55635,11.6969,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-3.51054,11.6275,-10},{4.43784,0.322735,0},{0,0,1},{0,1,0}}, {-2.45729,11.7105,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-3.41786,11.6348,-10},{4.63159,0.365232,0},{0,0,1},{0,1,0}}, {-2.36219,11.7236,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-3.32497,11.6426,-10},{4.13301,0.347869,0},{0,0,1},{0,1,0}}, {-2.27105,11.7362,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-3.23224,11.6508,-10},{4.7685,0.423503,0},{0,0,1},{0,1,0}}, {-2.18387,11.7482,0}, true
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-3.13999,11.6594,-10},{4.5765,0.425118,0},{0,0,1},{0,1,0}}, {-2.10066,11.7597,0}, true
+EventInstance::stop, 2123328, 0
+EventInstance::release, 2123328
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-3.04854,11.6682,-10},{4.51249,0.435425,0},{0,0,1},{0,1,0}}, {-2.02141,11.7706,0}, true
+EventInstance::stop, 2123328, 0
+EventInstance::release, 2123328
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-2.95817,11.6773,-10},{4.10931,0.409644,0},{0,0,1},{0,1,0}}, {-1.94612,11.781,0}, true
+EventInstance::stop, 2123328, 0
+EventInstance::release, 2123328
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-2.86912,11.6864,-10},{3.37568,0.346119,0},{0,0,1},{0,1,0}}, {-1.80743,11.8001,0}, true
+EventInstance::stop, 2123328, 0
+EventInstance::release, 2123328
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-2.69591,11.7048,-10},{7.09733,0.753648,0},{0,0,1},{0,1,0}}, {-1.74403,11.8089,0}, true
+EventInstance::stop, 2123328, 0
+EventInstance::release, 2123328
+EventInstance::set3DAttributes, 2123328, {{-4.16571,11.1189,0},{0,0,0},{0,0,1},{0,1,0}}
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-2.61216,11.7139,-10},{3.09824,0.338846,0},{0,0,1},{0,1,0}}, {-1.6846,11.8171,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-2.53054,11.723,-10},{3.16106,0.351492,0},{0,0,1},{0,1,0}}, {-1.57761,11.8318,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-2.37436,11.7407,-10},{8.04279,0.913398,0},{0,0,1},{0,1,0}}, {-1.53006,11.8384,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-2.30007,11.7493,-10},{3.78943,0.438205,0},{0,0,1},{0,1,0}}, {-1.48647,11.8444,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-2.22848,11.7577,-10},{3.65086,0.426536,0},{0,0,1},{0,1,0}}, {-1.44684,11.8499,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-2.1597,11.7658,-10},{3.36413,0.396607,0},{0,0,1},{0,1,0}}, {-1.41118,11.8548,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-2.09384,11.7736,-10},{3.4134,0.405687,0},{0,0,1},{0,1,0}}, {-1.37948,11.8591,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-2.03099,11.7812,-10},{3.26264,0.390521,0},{0,0,1},{0,1,0}}, {-1.35174,11.863,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.97122,11.7884,-10},{2.9435,0.354521,0},{0,0,1},{0,1,0}}, {-1.32797,11.8662,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.91462,11.7952,-10},{2.76881,0.335251,0},{0,0,1},{0,1,0}}, {-1.30816,11.869,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::setParameterByName, 2101056, chasehealth, 2, false
+EventInstance::setParameterByName, 2101056, chasehealth, 2, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.86126,11.8017,-10},{2.93239,0.356681,0},{0,0,1},{0,1,0}}, {-1.30816,11.869,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.86126,11.8017,-10},{0,0,0},{0,0,1},{0,1,0}}, {-1.29231,11.8712,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.8112,11.8078,-10},{2.71142,0.331041,0},{0,0,1},{0,1,0}}, {-1.28042,11.8728,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.76449,11.8135,-10},{2.23876,0.274111,0},{0,0,1},{0,1,0}}, {-1.27249,11.8739,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.7212,11.8188,-10},{2.16999,0.26622,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.68137,11.8237,-10},{2.09392,0.257197,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.64505,11.8282,-10},{1.88431,0.23142,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.61192,11.8323,-10},{1.69389,0.208063,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.5817,11.836,-10},{1.48284,0.182114,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.55415,11.8394,-10},{1.36975,0.168242,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.52902,11.8424,-10},{1.24118,0.152463,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.5061,11.8453,-10},{1.13624,0.139564,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.48519,11.8478,-10},{1.06787,0.131154,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.46613,11.8502,-10},{0.97912,0.120247,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.44874,11.8523,-10},{0.862761,0.105957,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.43289,11.8543,-10},{0.833363,0.102347,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+EventInstance::stop, 2127936, 0
+EventInstance::release, 2127936
+System::setListenerAttributes, 0, {{-1.41843,11.856,-10},{0.747433,0.0917779,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-1.40524,11.8577,-10},{0.762244,0.0936434,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-1.39321,11.8591,-10},{0.632268,0.0776494,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-1.38224,11.8605,-10},{0.56706,0.0696563,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-1.37223,11.8617,-10},{0.483719,0.0593878,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-1.36311,11.8628,-10},{0.465513,0.0571689,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-1.35479,11.8638,-10},{0.421084,0.0517307,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-1.3472,11.8648,-10},{0.396831,0.048718,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-1.34028,11.8656,-10},{0.354618,0.0435341,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-1.33396,11.8664,-10},{0.299157,0.0367428,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+Playback::frame, 2048
+System::setListenerAttributes, 0, {{-1.32821,11.8671,-10},{0.294177,0.0361089,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
+System::setListenerAttributes, 0, {{-1.32295,11.8678,-10},{0.26682,0.0327604,0},{0,0,1},{0,1,0}}, {-1.26853,11.8744,0}, true
+System::getBus, {2ca42417-df6c-4534-aa4e-daf058dcfc88}, 2098752
+Bus::setMute, 2098752, false
