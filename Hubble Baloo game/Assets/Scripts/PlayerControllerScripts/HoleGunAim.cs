@@ -23,6 +23,14 @@ public class HoleGunAim : MonoBehaviour
     public bool allowRotation = false;
     public float maximumRotation = 8f;
 
+    [Header("sound stuff")]
+    [SerializeField] float accelerationThreshold = 0.01f; // canvas units per second squared
+    [SerializeField] float cooldown = 0.25f;  
+    Vector2 lastPosition;
+    Vector2 lastVelocity;
+    float nextSoundTime;
+    bool hasLast;      
+
     void Awake()
     {
         if (gunRect == null)
@@ -35,8 +43,10 @@ public class HoleGunAim : MonoBehaviour
             aimArea = transform.parent as RectTransform;
     }
 
+
     void Update()
     {
+        Debug.Log("clicky?");
         if (gunRect == null || aimArea == null)
             return;
 
@@ -75,6 +85,9 @@ public class HoleGunAim : MonoBehaviour
         targetPosition.x += normalizedX * horizontalMovement;
         targetPosition.y += normalizedY * verticalMovement;
 
+        CheckAccel(targetPosition);
+        
+
         if (snapToPixels && pixelStep > 0)
         {
             targetPosition.x =
@@ -109,6 +122,42 @@ public class HoleGunAim : MonoBehaviour
             }
 
             crosshairRect.anchoredPosition = aimPosition;
+        }
+    }
+
+
+
+    void CheckAccel(Vector2 position)
+    {
+        float dt = Time.unscaledDeltaTime;
+
+        // skip if nothing happening so no div 0
+        if (Time.timeScale == 0f || dt <= 0f)
+        {
+            hasLast = false;
+            return;
+        }
+
+        if (!hasLast)
+        {
+            lastPosition = position;
+            lastVelocity = Vector2.zero;
+            hasLast = true;
+            return;
+        }
+
+        Vector2 velocity = (position - lastPosition) / dt;
+        float acceleration = (velocity - lastVelocity).magnitude / dt;
+        lastPosition = position;
+        lastVelocity = velocity;
+
+        if (acceleration > accelerationThreshold && Time.unscaledTime >= nextSoundTime)
+        {
+            nextSoundTime = Time.unscaledTime + cooldown;
+            AudioManager.Instance.PlayOneShot(
+                FMODEvents.instance.gunClick,
+                Vector3.zero
+            );
         }
     }
 }

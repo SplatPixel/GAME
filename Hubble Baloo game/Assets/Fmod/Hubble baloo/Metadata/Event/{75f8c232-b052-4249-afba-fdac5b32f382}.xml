@@ -62,7 +62,11 @@
 			<destination>{a59c67d0-7dd5-489c-aaf1-4aa25b0d5c53}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{4ac9d446-ff27-4b59-a53e-efe5a548d47a}" />
+	<object class="EventAutomatableProperties" id="{4ac9d446-ff27-4b59-a53e-efe5a548d47a}">
+		<property name="triggerCooldown">
+			<value>720</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{eeda5ff6-e61a-4f5a-9435-128e0595ba91}" />
 	<object class="Timeline" id="{9c3ae0ef-30bf-4183-93f0-215e12304a9c}">
 		<property name="isProxyEnabled">
@@ -75,6 +79,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{be1a59cc-c6fc-43f6-be54-412206a6df30}">
+		<property name="volume">
+			<value>3.5</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{83f47aae-4dd2-4d18-b44d-79500c9b4f43}</destination>
 		</relationship>
@@ -98,6 +105,7 @@
 	<object class="MixerBusPanner" id="{7aabcb03-a948-40d0-88e2-ec5a649e0105}" />
 	<object class="MixerBusEffectChain" id="{83f47aae-4dd2-4d18-b44d-79500c9b4f43}">
 		<relationship name="effects">
+			<destination>{49e9b04c-4c14-4e76-9344-e13919a4baa8}</destination>
 			<destination>{bc7d964b-f686-46be-9d1a-2349b5088d47}</destination>
 		</relationship>
 	</object>
@@ -108,5 +116,16 @@
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{662ae683-e5e2-4c9a-ba1a-43ed812873a3}" />
+	<object class="DelayEffect" id="{49e9b04c-4c14-4e76-9344-e13919a4baa8}">
+		<property name="delay">
+			<value>940</value>
+		</property>
+		<property name="feedback">
+			<value>0</value>
+		</property>
+		<property name="dryLevel">
+			<value>-80</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{bc7d964b-f686-46be-9d1a-2349b5088d47}" />
 </objects>

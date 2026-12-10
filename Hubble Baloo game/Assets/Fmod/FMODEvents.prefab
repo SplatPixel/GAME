@@ -191,6 +191,20 @@ MonoBehaviour:
       Data3: 1768400043
       Data4: -677461390
     Path: event:/Player/gasp
+  <gunClick>k__BackingField:
+    Guid:
+      Data1: 98148579
+      Data2: 1282893524
+      Data3: 792048291
+      Data4: -480964257
+    Path: event:/Player/gun click
+  <monsterDeath>k__BackingField:
+    Guid:
+      Data1: 1979236914
+      Data2: 1112125522
+      Data3: -1392657745
+      Data4: -2097991077
+    Path: event:/Player/monster death
   <Allmusic>k__BackingField:
     Guid:
       Data1: -2034116279

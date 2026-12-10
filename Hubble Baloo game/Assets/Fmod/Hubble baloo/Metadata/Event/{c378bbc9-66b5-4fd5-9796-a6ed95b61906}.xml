@@ -74,7 +74,7 @@
 			<value>500</value>
 		</property>
 		<property name="minimumDistance">
-			<value>0.800000012</value>
+			<value>1.20000005</value>
 		</property>
 	</object>
 	<object class="MarkerTrack" id="{cc8454d5-dfef-4335-8d31-7a10e1793cac}" />
@@ -156,9 +156,6 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{91d48a2a-f0f2-4a2e-b117-5b16247e1426}">
-		<property name="volume">
-			<value>-14.5</value>
-		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -251,11 +248,7 @@
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{1d96fc2f-badc-4cbb-8deb-0afe6e2e95f1}" />
-	<object class="ObjectSpatialiserEffect" id="{0f55db3b-42fb-46ad-89df-90555ba7defc}">
-		<property name="distanceRolloffType">
-			<value>2</value>
-		</property>
-	</object>
+	<object class="ObjectSpatialiserEffect" id="{0f55db3b-42fb-46ad-89df-90555ba7defc}" />
 	<object class="AutomationPoint" id="{79c0147f-f7ee-4f50-92ab-a721eee5eae0}">
 		<property name="position">
 			<value>0</value>

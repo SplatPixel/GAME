@@ -35,6 +35,14 @@ public class MinigameGunFollow : MonoBehaviour
     // Rotation increments in degrees.
     public float rotationStep = 5f;
 
+    [Header("sound stuff")]
+    [SerializeField] float accelerationThreshold = 6000000f; // canvas units per second squared
+    [SerializeField] float cooldown = 0.25f;  
+    Vector2 lastPosition;
+    Vector2 lastVelocity;
+    float nextSoundTime;
+    bool hasLast;    
+
     void Awake()
     {
         // Get the gun's RectTransform.
@@ -60,6 +68,8 @@ public class MinigameGunFollow : MonoBehaviour
         // Shift the gun slightly toward the cursor.
         targetPosition.x += mouseX * movementAmount;
         targetPosition.y += mouseY * movementAmount;
+
+        CheckAccel(targetPosition);
 
         // Apply the gun's movement.
         gunRect.anchoredPosition = targetPosition;
@@ -126,6 +136,42 @@ public class MinigameGunFollow : MonoBehaviour
         else
         {
             gunRect.localRotation = Quaternion.identity;
+        }
+    }
+
+
+
+    void CheckAccel(Vector2 position)
+    {
+        float dt = Time.unscaledDeltaTime;
+
+        // skip if nothing happening so no div 0
+        if (Time.timeScale == 0f || dt <= 0f)
+        {
+            hasLast = false;
+            return;
+        }
+
+        if (!hasLast)
+        {
+            lastPosition = position;
+            lastVelocity = Vector2.zero;
+            hasLast = true;
+            return;
+        }
+
+        Vector2 velocity = (position - lastPosition) / dt;
+        float acceleration = (velocity - lastVelocity).magnitude / dt;
+        lastPosition = position;
+        lastVelocity = velocity;
+
+        if (acceleration > accelerationThreshold && Time.unscaledTime >= nextSoundTime)
+        {
+            nextSoundTime = Time.unscaledTime + cooldown;
+            AudioManager.Instance.PlayOneShot(
+                FMODEvents.instance.gunClick,
+                Vector3.zero
+            );
         }
     }
 }

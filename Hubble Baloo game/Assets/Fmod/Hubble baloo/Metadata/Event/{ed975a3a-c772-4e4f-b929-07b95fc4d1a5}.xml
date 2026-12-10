@@ -49,6 +49,9 @@
 		</relationship>
 	</object>
 	<object class="MixerInput" id="{3e05cd63-de67-44c2-b49c-8001cbe9ba79}">
+		<relationship name="masters">
+			<destination>{99767ab3-1570-408f-b10d-e175b0a5a88e}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{d3cedf4e-0f3f-48f5-8530-c6c53d838d7b}</destination>
 		</relationship>

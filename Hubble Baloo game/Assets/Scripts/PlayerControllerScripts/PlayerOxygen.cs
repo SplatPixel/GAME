@@ -178,7 +178,7 @@ public class PlayerOxygen : MonoBehaviour
             //changeOxygen(monsterDamage, true);
             timerOnMon = true;
             AudioManager.Instance.PlayOneShot(
-                FMODEvents.instance.roar,
+                FMODEvents.instance.monsterDeath,
                 transform.position
             );
             AudioManager.Instance.PlayOneShot(

@@ -93,6 +93,12 @@ public class FMODEvents : MonoBehaviour
     [field: SerializeField]
     public EventReference gasp { get; private set; }
 
+    [field: SerializeField]
+    public EventReference gunClick { get; private set; }
+
+    [field: SerializeField]
+    public EventReference monsterDeath { get; private set; }
+
 
     // Music
 
