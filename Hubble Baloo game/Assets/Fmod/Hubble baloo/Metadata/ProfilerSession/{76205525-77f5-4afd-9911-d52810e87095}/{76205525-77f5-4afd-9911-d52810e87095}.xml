@@ -96,6 +96,7 @@
 	<object class="Timeline" id="{c9de2c01-c46c-4dfc-9369-cedca2499ee9}">
 		<relationship name="markers">
 			<destination>{263dc116-ae7e-4a51-9972-a109a488c80d}</destination>
+			<destination>{0db3cb1a-35a6-4e09-9d1e-a87360dd6c83}</destination>
 		</relationship>
 	</object>
 	<object class="ProfilerTrack" id="{0b9f4e2a-d696-4391-ac98-3ce8c38ce2cc}">
@@ -371,6 +372,20 @@
 		</property>
 		<property name="name">
 			<value>10:22:43 AM</value>
+		</property>
+		<relationship name="timeline">
+			<destination>{c9de2c01-c46c-4dfc-9369-cedca2499ee9}</destination>
+		</relationship>
+		<relationship name="markerTrack">
+			<destination>{fe804bc1-a2d8-46d2-a916-3a7b1c022aec}</destination>
+		</relationship>
+	</object>
+	<object class="LoopRegion" id="{0db3cb1a-35a6-4e09-9d1e-a87360dd6c83}">
+		<property name="position">
+			<value>166</value>
+		</property>
+		<property name="length">
+			<value>12</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{c9de2c01-c46c-4dfc-9369-cedca2499ee9}</destination>
