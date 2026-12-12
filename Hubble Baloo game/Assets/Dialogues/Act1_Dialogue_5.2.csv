@@ -5,8 +5,11 @@ Duncan,scared,Please. Stop.
 Lyra,shadow,Just open it. I can help you find it. I can...
 Duncan,scared,I won't.
 Lyra,shadow,I want... to h-help you; Duncan. Just... open the door. Why...
+sound,banging,
 Lyra,shadow,WHY?
+sound,banging,
 Lyra,shadow,WHY? WHY? WHY?
+sound,banging,
 Lyra,shadow,LET ME IN! LET ME IN; LET ME IN: LET ME--
 Lyra,shadow,...
 Duncan,scared,...
@@ -27,6 +30,7 @@ Lyra,shadow,Worthless.
 Duncan,scared,...
 Lyra,shadow,Do you think she's still there; waiting to die? 
 Lyra,shadow,... Open.
+sound,banging,
 Lyra,shadow,THE DOOR!
 Lyra,shadow,Samantha... what about SAMANTHA? 
 Lyra,scared,Oh; mama; please save me. I want to go home...! MAMA!
