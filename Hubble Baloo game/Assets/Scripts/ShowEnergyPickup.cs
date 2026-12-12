@@ -17,7 +17,7 @@ public class ShowEnergyPickup : MonoBehaviour
     void Update()
     {
         if (player.TryGetComponent<Inventory>(out Inventory inventory) && StateMachineGame.Instance.ReturnCurrentState() != GameState.Death) {
-            int temp = inventory.search("EnergyPickup");
+            int temp = inventory.search("F.O.A.M Canister");
             energyPickupAmount.text = $"{temp}"; 
             if (temp <= 0){
                 energyPickupAmount.text = "";

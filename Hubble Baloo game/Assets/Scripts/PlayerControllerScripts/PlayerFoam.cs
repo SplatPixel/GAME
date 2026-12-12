@@ -23,7 +23,7 @@ public class PlayerFoam : MonoBehaviour
     void Update() {
         if (Input.GetKeyDown(interactKey) && foam < maxFoam) {
             if (gameObject.TryGetComponent<Inventory>(out Inventory inventory)) {
-                if (inventory.removeItem("EnergyPickup")) {
+                if (inventory.removeItem("F.O.A.M Canister")) {
                     setFoam(maxFoam);
                 // Play reload sound only after successful reload.
                 if (!reloadSound.IsNull)

@@ -101,7 +101,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d907bb5830e0a6941ac670cd8d38c9e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  itemName: EnergyPickup
+  itemName: F.O.A.M Canister
   pickupSound:
     Guid:
       Data1: -853365898
@@ -116,6 +116,7 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
+  progressAct: 0
   sprites:
   - {fileID: -2118076127, guid: aa55c547e3d079948a7669b593a3a7a9, type: 3}
   - {fileID: -1122621454, guid: aa55c547e3d079948a7669b593a3a7a9, type: 3}
@@ -4930,7 +4931,7 @@ ParticleSystemRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1161219053
-  m_SortingLayer: 1
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_RenderMode: 0
   m_MeshDistribution: 0
