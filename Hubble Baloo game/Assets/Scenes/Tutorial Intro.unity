@@ -314,8 +314,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Salaries docked by 50% according to the protocols outlined in paragraph
-    No. 9. '
+  m_text: 'Earth is counting on you for water.
+
+    Remember why you are here,
+
+    valued
+    assets.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4aecaa72117401f469bfc8df2bb85c9e, type: 2}
   m_sharedMaterial: {fileID: 5113059542860919129, guid: 4aecaa72117401f469bfc8df2bb85c9e, type: 2}
@@ -493,7 +497,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: This is your attonment. This is how we live.
+  m_text: This is your atonement. This is how we live.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4aecaa72117401f469bfc8df2bb85c9e, type: 2}
   m_sharedMaterial: {fileID: 5113059542860919129, guid: 4aecaa72117401f469bfc8df2bb85c9e, type: 2}
@@ -1564,8 +1568,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Clarity-09 is en route for routine deposit of liquid ozone and all material
-    adjacent to desired ores extracted from rings A and B.
+  m_text: Salaries docked by 50% according to the protocols outlined in paragraph
+    No. 9.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4aecaa72117401f469bfc8df2bb85c9e, type: 2}
   m_sharedMaterial: {fileID: 5113059542860919129, guid: 4aecaa72117401f469bfc8df2bb85c9e, type: 2}

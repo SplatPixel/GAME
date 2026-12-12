@@ -70,7 +70,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 19.9
+    m_Start: 20
     m_ClipIn: 0
     m_Asset: {fileID: -4139700455105528529}
     m_Duration: 5
@@ -402,7 +402,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 13.35
+    m_Start: 14
     m_ClipIn: 0
     m_Asset: {fileID: -8895559755250252491}
     m_Duration: 5
@@ -510,7 +510,7 @@ MonoBehaviour:
     m_Start: 0
     m_ClipIn: 0
     m_Asset: {fileID: -8092102952442225998}
-    m_Duration: 4.983333333333333
+    m_Duration: 6
     m_TimeScale: 1
     m_ParentTrack: {fileID: 6581900349046808868}
     m_EaseInDuration: 0
@@ -600,10 +600,10 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 6.716666666666667
+    m_Start: 7
     m_ClipIn: 0
     m_Asset: {fileID: 4238430168306487671}
-    m_Duration: 4.9833333333333325
+    m_Duration: 6
     m_TimeScale: 1
     m_ParentTrack: {fileID: 6698617717404726729}
     m_EaseInDuration: 0
@@ -810,7 +810,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 32.733333333333334
+    m_Start: 32
     m_ClipIn: 0
     m_Asset: {fileID: 5719038218617940963}
     m_Duration: 1
@@ -903,7 +903,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 26.833333333333332
+    m_Start: 26
     m_ClipIn: 0
     m_Asset: {fileID: -8917659985653794487}
     m_Duration: 5
