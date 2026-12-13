@@ -6,7 +6,7 @@ public class BGGore : MonoBehaviour
 {
     private bool working = false;
     private SpriteRenderer spriteRenderer;
-    public int actOfAppearance = 0;
+    public Act actOfAppearance;
     // Start is called before the first frame update
     void Start()
     {
@@ -22,7 +22,7 @@ public class BGGore : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (working && (int) StateMachineGame.Instance.ReturnCurrentAct() >= actOfAppearance) {
+        if (working && (int) StateMachineGame.Instance.ReturnCurrentAct() >= (int) actOfAppearance) {
             Color tempColor = spriteRenderer.color;
             tempColor.a = 1;
             spriteRenderer.color = tempColor;
