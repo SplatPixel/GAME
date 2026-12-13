@@ -97,7 +97,7 @@ public override void interactWith(GameObject interactor)
         List<string> dialogue = new List<string>();
         List<string> names = new List<string>();
         List<string> emotions = new List<string>();
-        dialogue.Add("I can't open this right now"); // specialize dialogue to the different acts i.e act one the other locked doors should say "I should head to the mechanics bay"
+        dialogue.Add("I can't open this right now."); // specialize dialogue to the different acts i.e act one the other locked doors should say "I should head to the mechanics bay"
         names.Add("");
         emotions.Add("");
         DialogueHandler.Instance.DisplayDialogue(dialogue, names, emotions);
@@ -149,7 +149,7 @@ protected void TryUseKey(GameObject interactor)
             List<string> dialogue = new List<string>();
             List<string> names = new List<string>();
             List<string> emotions = new List<string>();
-            dialogue.Add($"It's locked. I need the {keyNeeded}");
+            dialogue.Add($"It's locked. I need the {keyNeeded}.");
             names.Add("");
             emotions.Add("");
             DialogueHandler.Instance.DisplayDialogue(dialogue, names, emotions);

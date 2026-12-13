@@ -25,7 +25,7 @@ public class TriggerDialogue : MonoBehaviour
     protected bool startFade = false;
     protected bool playedSound = false;
     [SerializeField] protected GameObject player = null;
-    [SerializeField] protected List<TextAsset> afterFadeDialogue = new List<TextAsset>();
+    [SerializeField] protected ActDialogue afterFadeDialogue;
     bool[] played;
     public bool moveLyra = false;
 
@@ -84,12 +84,12 @@ public class TriggerDialogue : MonoBehaviour
                 //moveLyra = true;
                 imageToFadeTo.gameObject.SetActive(false);
                 StateMachineGame.Instance.RevertState();
+                if (afterFadeDialogue.files.Count > 0) {
+                    LoadDialogue(afterFadeDialogue.files);
+                    DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList, afterFadeDialogue.songName, afterFadeDialogue.jsImage, afterFadeDialogue.backgroundImage);
+                }
                 player.transform.position = new Vector3(0.5f, 15.77f, -0.005601976f);
                 player.transform.rotation = new Quaternion(0, 0, 0, 1);
-                if (afterFadeDialogue.Count > 0) {
-                    LoadDialogue(afterFadeDialogue);
-                    DialogueHandler.Instance.DisplayDialogue(dialogueList, nameList, emotionList);
-                }
             }
         }
 
