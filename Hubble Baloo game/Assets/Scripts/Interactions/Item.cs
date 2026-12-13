@@ -75,7 +75,11 @@ public class Item : Interactable
             if (progressAct != 0) {
                 StateMachineGame.Instance.ProgressActs(progressAct);
             }
-            dialogue.Add($"You got a {itemName}.");
+            string pickupDialogue = $"You got a {itemName}.";
+            if (itemName == "piece of yarn") {
+                pickupDialogue += $" {inventory.search("piece of yarn") + 1}/3";
+            }
+            dialogue.Add(pickupDialogue);
             names.Add("");
             emotions.Add("");
             DialogueHandler.Instance.DisplayDialogue(dialogue, names, emotions);
