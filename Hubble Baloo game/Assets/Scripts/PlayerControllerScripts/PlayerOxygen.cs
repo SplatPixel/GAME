@@ -13,7 +13,7 @@ public class PlayerOxygen : MonoBehaviour
     public float holeDamage = -5f;
     public float monsterDamage = -50f;
 
-    public float drainPerSecond = 1f;
+    //public float drainPerSecond = 1f;
 
     public bool timerOn = false;
     private float invincibilityTimer = 0f;
@@ -133,7 +133,7 @@ public class PlayerOxygen : MonoBehaviour
             {
                 oxygenBar.activateParticles();
             }
-            if (Time.frameCount % 750 == 0)
+            if (Time.frameCount % 250 == 0)
             {
                 changeOxygen(MainAreaDamage);
             }
