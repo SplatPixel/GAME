@@ -73,7 +73,7 @@ public class InteractionDetector : MonoBehaviour
                 interactablePrompt.transform.localScale = new Vector3(0.5f, 0.5f, 1f);
                 interactablePromptRenderer = interactablePrompt.AddComponent<SpriteRenderer>();
                 interactablePromptRenderer.sprite = eKeySprite;
-                interactablePromptRenderer.sortingOrder = 1;
+                interactablePromptRenderer.sortingOrder = 2;
                 interactablePromptRenderer.sortingLayerName = "UI";
                 Color currentColor = interactablePromptRenderer.color;
                 currentColor.a = 0.75f;
@@ -86,6 +86,11 @@ public class InteractionDetector : MonoBehaviour
                 BoxCollider2D boxCollider = childGameObject.GetComponent<BoxCollider2D>();
 
                 interactablePrompt.transform.position = boxCollider.bounds.center + promptOffset; // - new Vector3(0f, 0.20f, 0f);
+            }
+            else if (selectedInteractable.getType() == "BigHole") {
+                GameObject childGameObject = selectedInteractable.transform.GetChild(0).gameObject;
+                BoxCollider2D boxCollider = childGameObject.GetComponent<BoxCollider2D>();
+                interactablePrompt.transform.position = childGameObject.transform.position + promptOffset;
             }
             else
             {

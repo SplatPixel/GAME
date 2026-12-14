@@ -40,6 +40,7 @@ public class DialogueHandler : MonoBehaviour
     public List<DialogueHead> dialogueHeads;
     public List<DialogueSong> dialogueSongs;
     public List<DialogueSounds> dialogueSounds;
+    public Image namePlate;
     private bool songPlaying = false;
     [SerializeField] private TextMeshProUGUI nameComponent;
     [SerializeField] private TextMeshProUGUI dialogueComponent;
@@ -90,6 +91,7 @@ public class DialogueHandler : MonoBehaviour
         dialogueImage.gameObject.SetActive(false);
         jsImageShower.gameObject.SetActive(false);
         backgroundImage.gameObject.SetActive(false);
+        namePlate.gameObject.SetActive(false);
 
 
         // Dialogue = RuntimeManager.CreateInstance(refDialogue);
@@ -203,6 +205,7 @@ public class DialogueHandler : MonoBehaviour
 
     void NextLine() {
         dialogueImage.gameObject.SetActive(false);
+        namePlate.gameObject.SetActive(false);
         if (dialogueQueue.Count > 0)
         {
             //dialogue start
@@ -218,6 +221,9 @@ public class DialogueHandler : MonoBehaviour
             currentLine = dialogueQueue.Dequeue();
             StartCoroutine(TypeLine(currentLine));
             string currName = namesQueue.Dequeue();
+            if (currName != "") {
+                namePlate.gameObject.SetActive(true);
+            }
             string currEmotion = emotionsQueue.Dequeue();
             if (currName == "sound") {
                 EventReference soundToPlay = dialogueSounds[0].sound;
