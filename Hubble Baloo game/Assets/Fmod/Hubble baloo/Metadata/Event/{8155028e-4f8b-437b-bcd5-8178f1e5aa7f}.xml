@@ -109,7 +109,7 @@
 	</object>
 	<object class="SingleSound" id="{4748a631-b23a-42ab-872c-6f69b77de6a2}">
 		<property name="start">
-			<value>149.49720080862534</value>
+			<value>153.90837236152291</value>
 		</property>
 		<property name="length">
 			<value>77.531428571428592</value>
@@ -165,7 +165,7 @@
 	</object>
 	<object class="NamedMarker" id="{ee7a94e5-9b67-4e37-bb7e-5dfe6536e1e1}">
 		<property name="position">
-			<value>229.78722916666666</value>
+			<value>245.10637500000001</value>
 		</property>
 		<property name="name">
 			<value>end</value>
@@ -182,7 +182,7 @@
 			<value>145.91439535309971</value>
 		</property>
 		<property name="length">
-			<value>81.085604646900293</value>
+			<value>88.979229646900279</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{781bd1d4-6bf8-4fda-be92-3ab9d23da589}</destination>

@@ -108,6 +108,8 @@ public class PlayerOxygen : MonoBehaviour
             gameOverScreen.Setup();
  
             gameObject.SetActive(false); 
+        } else{
+            deathstarted = false;
         }
 
         if (InMinigame())

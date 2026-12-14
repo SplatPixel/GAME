@@ -95,7 +95,7 @@ public class chase_behaviour : MonoBehaviour
                 if (despawnAnimTimer >= spawnAnimMaxTimer) {
                     despawnAnimTimer = 0;
                     despawnAnimIndex--;
-                    Debug.Log(despawnAnimIndex);
+                    // Debug.Log(despawnAnimIndex);
                     if (despawnAnimIndex < 0) {
                         despawnAnimIndex = 0;
                     }
