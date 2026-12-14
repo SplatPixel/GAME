@@ -30,6 +30,8 @@ public class wasd_movement : MonoBehaviour
     private ParticleSystem particles;
 
     private bool particle = true;
+    private PlayerOxygen playerOxygen;
+    private bool working = false;
 
 
 
@@ -46,7 +48,10 @@ public class wasd_movement : MonoBehaviour
         RuntimeManager.AttachInstanceToGameObject(movementSound, gameObject);
 
 
-
+        if (gameObject.TryGetComponent<PlayerOxygen>(out PlayerOxygen component)) {
+            playerOxygen = component;
+            working = true;
+        }        
     }
 
 
@@ -66,8 +71,12 @@ public class wasd_movement : MonoBehaviour
 
 
         
-              
-
+        if(playerOxygen.oxygen <= 0 && working){
+            movementSound.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT); // stops event if nothing is pressed
+            soundstarted = false;
+            movementSound.release();            
+        }      
+        
 
         moveSpeed = walkSpeed;
 

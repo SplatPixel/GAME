@@ -40,6 +40,9 @@ public class PlayerOxygen : MonoBehaviour
     [SerializeField] AudioManager AudioManager;
     private bool deathstarted = false;
 
+    private wasd_movement movement;
+    private bool working = false;
+
 
     //STATES THAT DONT DEPLETE OXYGEN:
     private List<GameState> noDeplete = new List<GameState>{
@@ -62,6 +65,11 @@ public class PlayerOxygen : MonoBehaviour
         if (chase == null){
             chase = FindObjectOfType<chase_behaviour>();
         }  
+
+        if (gameObject.TryGetComponent<wasd_movement>(out wasd_movement component)) {
+            movement = component;
+            working = true;
+        }       
     }
 
     // Update is called once per frame
@@ -81,14 +89,25 @@ public class PlayerOxygen : MonoBehaviour
 
         if(oxygen <= 0)
         {
+            if (!deathstarted){
+                Debug.Log("playing death song");
+                AudioManager.Instance.SetTransition(3f); 
+                deathstarted = true;  
+            }       
+            if (fillstarted){
+                //Debug.Log("reached");
+                AudioManager.Instance.StopMusic(instoxygenFill);
+                fillstarted = false;
+            }
+            if(working){
+                movement.movementSound.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT); // stops event if nothing is pressed
+                movement.soundstarted = false;
+                movement.movementSound.release();            
+            }         
             StateMachineGame.Instance.ChangeState(GameState.Death);
             gameOverScreen.Setup();
+ 
             gameObject.SetActive(false); 
-            if (!deathstarted){
-            Debug.Log("playing death song");
-            AudioManager.Instance.SetTransition(3f); 
-            deathstarted = true;  
-            }          
         }
 
         if (InMinigame())
