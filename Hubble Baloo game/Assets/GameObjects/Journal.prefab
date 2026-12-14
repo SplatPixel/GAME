@@ -103,12 +103,14 @@ MonoBehaviour:
   textBox: {fileID: 0}
   words: PutTextHere
   journalPanel: {fileID: 0}
+  tutorialImage: {fileID: 0}
   sprites:
   - {fileID: 1577634170, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
   - {fileID: 1447539406, guid: 8e917c909fbea4248af255e0b97ad247, type: 3}
   spriteRenderer: {fileID: 7351606557422602414}
   player: {fileID: 0}
   glowRange: 1.5
+  closePrompt: {fileID: 0}
 --- !u!61 &1075198403963009035
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -408,7 +410,7 @@ ParticleSystem:
     startSize:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 0.1
+      scalar: 0.15
       minScalar: 1
       maxCurve:
         serializedVersion: 2
@@ -4917,7 +4919,7 @@ ParticleSystemRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1161219053
-  m_SortingLayer: 1
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_RenderMode: 0
   m_MeshDistribution: 0

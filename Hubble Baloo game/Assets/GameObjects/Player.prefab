@@ -85,7 +85,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 3
   m_Sprite: {fileID: 1927355613, guid: 0f204a129af613e4fb46604ffb7087d5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -115,6 +115,8 @@ MonoBehaviour:
   deacceleration: 10
   turnSpeed: 160
   runningPenalty: 32
+  nonMovingBonus: 40
+  soundstarted: 0
 --- !u!50 &5244205613272347041
 Rigidbody2D:
   serializedVersion: 4
@@ -192,6 +194,13 @@ MonoBehaviour:
   foam: 100
   maxFoam: 100
   foamBar: {fileID: 0}
+  reloadSound:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
   interactKey: 113
 --- !u!114 &7038573882191288871
 MonoBehaviour:
@@ -208,8 +217,11 @@ MonoBehaviour:
   interactKey: 101
   boxSize: {x: 1, y: 1}
   forwardDistance: 0.5
-  promptPrefab: {fileID: 6651407596357553335, guid: 873faabb4b15d594296d3c5ed0dd1cb4, type: 3}
+  wallLayer:
+    serializedVersion: 2
+    m_Bits: 0
   promptOffset: {x: 0, y: 0.6, z: 0}
+  eKeySprite: {fileID: 0}
 --- !u!114 &7751908957052093385
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -228,7 +240,6 @@ MonoBehaviour:
   oxygenBar: {fileID: 0}
   holeDamage: -10
   monsterDamage: -40
-  drainPerSecond: 1
   timerOn: 0
   maxTimer: 1
   timerOnMon: 0
@@ -263,6 +274,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   itemList: []
+  nonImportantItems:
+  - piece of yarn
+  - FOAM Canister
 --- !u!114 &7914771806078935421
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5088,7 +5102,7 @@ ParticleSystemRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 605436257
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_RenderMode: 0
   m_MeshDistribution: 0
