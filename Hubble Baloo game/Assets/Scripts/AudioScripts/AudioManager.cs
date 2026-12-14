@@ -17,6 +17,7 @@ public class AudioManager : MonoBehaviour
     public EventInstance Allmusic;
 
     public bool musicReady;
+    float lastTransition = -1f;
 
     void Awake()
     {
@@ -69,6 +70,18 @@ public class AudioManager : MonoBehaviour
     {
         eventInstance.getPlaybackState(out PLAYBACK_STATE state);
         return state != PLAYBACK_STATE.STOPPED && state != PLAYBACK_STATE.STOPPING;
+    }    
+
+
+
+    public void SetTransition(float value)
+    {
+        if (!Allmusic.isValid() || value == lastTransition){
+            return;
+        }
+        UnityEngine.Debug.Log("transition " + lastTransition + " -> " + value);
+        lastTransition = value;
+        Allmusic.setParameterByName("transition", value);
     }    
    
 }
