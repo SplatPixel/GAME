@@ -1,11 +1,12 @@
 Speaker,Portrait,Dialogue
-Izzy,worried,Oh; thank god. You're okay.
+Izzy,worried,Oh; thank God. You're okay.
 Arik,neutral,Report?
-Duncan,neutraltalk,I got the handle and trigger.
+Duncan,neutraltalk,I got the trigger.
 Arik,neutraltalk,Good. Did you encounter it?
 Duncan,worried,Yes; sir.
 Arik,neutraltalk,And what have you learned?
 Duncan,neutral,It's wearing Lyra's skin. It tried to lure me out.
+Izzy,scared,Oh my God.
 Arik,worried,I'm assuming it can't open the doors?
 Duncan,neutral,I think so. I had to move throught the server room to get back here. It wouldn't leave the main door to the shop.
 Duncan,neutraltalk,It moves in the floors. It can be anywhere.
@@ -14,9 +15,10 @@ Duncan,neutral,I think so.
 Arik,worried,Fuck.
 Izzy,neutral,The distress signal won't be received for another thirty minutes; if we're lucky.
 Izzy,worried,We don't have a way of killing it now?
-Arik,neutraltalk,Not without the weapon. They made sure we wouldn't have guns on this ship. The energy cell will make an explosion powerful enough to kill it.
+Arik,neutraltalk,Not without the weapon. They made sure we wouldn't have guns on this ship.
+Arik,neutral,An energy cell will make an explosion powerful enough to kill it.
 Duncan,neutral,Are we talking about making an energy cannon?
-Arik,neutral,Just like the ones used on Earth. Can you make it?
+Arik,neutraltalk,Just like the ones used on Earth. Can you make it?
 Duncan,neutraltalk,Of course. That was all I did in combat.
 Izzy,neutral,If that is what we are doing; one of us has to help Duncan. It's too risky out there.
 Izzy,neutraltalk,I'll go.
@@ -24,10 +26,10 @@ Arik,neutral,No. You have no experience in combat. I'm going.
 Izzy,pissed,What?
 Duncan,neutraltalk,Captain; I can do this alone.
 Arik,neutraltalk,We don't have time. Izzy is right. We aren't safe in here.
-Izzy,pissed,What the fuck?
-Arik,neutral,Duncan; I need you to grab an energy cell from the lab. Head straight down. Don't stop for anything
+Izzy,pissed,Hey; what the fuck?
+Arik,neutral,Duncan; I need you to grab an energy cell from the lab. Head straight down. Don't stop for anything.
 Izzy,pissed,Hey! Hey!
-Izzy,sad,What the hell is this? You're just leaving me in here?!
+Izzy,sad,What the hell is this? Don't ignore me! You're just leaving me in here?!
 Arik,neutraltalk,Izzy--
 Izzy,sad,No! This is bullshit!
 Duncan,neutraltalk,You could die out there--
