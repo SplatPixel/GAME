@@ -62,7 +62,7 @@ public class JSDialogueHandler : MonoBehaviour
         if (dialogueRunning) {
             //somg
             if (!izzystarted && dialogue.izzydialogue){
-                AudioManager.Instance.Allmusic.setParameterByName("transition", 2f);
+                AudioManager.Instance.SetTransition(2f);
                 Debug.Log("starting somg");
     
                 izzystarted = true;         
@@ -93,7 +93,7 @@ public class JSDialogueHandler : MonoBehaviour
                 dialogue.izzydialogue = false;
                 if (!finestarted){
                     chase.finestarted = true;
-                    AudioManager.Instance.Allmusic.setParameterByName("transition", 1f);
+                    AudioManager.Instance.SetTransition(1f);
                 }
              
             }           

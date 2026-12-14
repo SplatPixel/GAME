@@ -86,7 +86,7 @@ public class PlayerOxygen : MonoBehaviour
             gameObject.SetActive(false); 
             if (!deathstarted){
             Debug.Log("playing death song");
-            AudioManager.Instance.Allmusic.setParameterByName("transition", 3f); 
+            AudioManager.Instance.SetTransition(3f); 
             deathstarted = true;  
             }          
         }
