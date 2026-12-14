@@ -29569,7 +29569,7 @@ PrefabInstance:
     - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
       propertyPath: journalPanel
       value: 
-      objectReference: {fileID: 1647856833692921887}
+      objectReference: {fileID: 6786044861482758576}
     - target: {fileID: 1642288537921617105, guid: 585d7b1e73a6e7f41b2fafe18cae66c1, type: 3}
       propertyPath: tutorialImage
       value: 
@@ -114263,8 +114263,8 @@ MonoBehaviour:
   keyAmount: 0
   openTimer: 5
   sprites:
+  - {fileID: 1595204708, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
   - {fileID: -373098131, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
-  - {fileID: 1333409791, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
   - {fileID: 1333409791, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
   - {fileID: 553278395, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
   - {fileID: 806826621, guid: 71b1324c294f28043aecb09e5a6533a7, type: 3}
@@ -114275,7 +114275,7 @@ MonoBehaviour:
   player: {fileID: 4014391734367251554}
   playerTimerExtension: 3
   keepOpenProx: 1
-  ActsToChange: 0b000000
+  ActsToChange: 0600000007000000080000000b000000
   reasonsForNoOpen:
   - 
   - 
@@ -133616,7 +133616,7 @@ MonoBehaviour:
   player: {fileID: 4014391734367251554}
   playerTimerExtension: 3
   keepOpenProx: 1
-  ActsToChange: 080000000b000000
+  ActsToChange: 08000000090000000b000000
   reasonsForNoOpen:
   - 
   - 
