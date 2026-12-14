@@ -63,7 +63,7 @@ public class HoleInteractable : Interactable
         filledHole.transform.position = child.transform.position;
         SpriteRenderer filledHoleRenderer = filledHole.AddComponent<SpriteRenderer>();
         filledHoleRenderer.sprite = filledSprite;
-        filledHoleRenderer.sortingOrder = 1;
+        filledHoleRenderer.sortingOrder = 0;
         this.gameObject.SetActive(false);
         this.enabled = false; //ends script
     }
