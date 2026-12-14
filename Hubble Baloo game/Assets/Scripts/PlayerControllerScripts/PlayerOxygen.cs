@@ -133,7 +133,7 @@ public class PlayerOxygen : MonoBehaviour
             {
                 oxygenBar.activateParticles();
             }
-            if (Time.frameCount % 400 == 0)
+            if (Time.frameCount % 450 == 0)
             {
                 changeOxygen(MainAreaDamage);
             }
