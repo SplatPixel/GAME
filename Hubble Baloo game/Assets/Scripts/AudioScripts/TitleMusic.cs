@@ -20,7 +20,7 @@ public class TitleMusic : MonoBehaviour
             yield return null;
 
         //this bozo wasnt playing which is why this start is weird
-        AudioManager.Instance.Allmusic.setParameterByName("transition", 0f);
+        AudioManager.Instance.SetTransition(0f);
     }
 
     //Play a sound when a title screen button is pressed
@@ -28,7 +28,7 @@ public class TitleMusic : MonoBehaviour
     {
         AudioManager.Instance.PlayOneShot(
             FMODEvents.instance.titleButton,transform.position);
-        AudioManager.Instance.Allmusic.setParameterByName("transition", 7f);
+        AudioManager.Instance.SetTransition(7f);
     }
 
     // Update is called once per frame

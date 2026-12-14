@@ -254,7 +254,7 @@ public class DialogueHandler : MonoBehaviour
         else
         {
             if (songPlaying) {
-                AudioManager.Instance.Allmusic.setParameterByName("transition", 1f);
+                AudioManager.Instance.SetTransition(1f);
                 songPlaying = false;
             }
             nameComponent.text = "";
@@ -298,7 +298,7 @@ public class DialogueHandler : MonoBehaviour
         if (songName != "") {
             foreach (DialogueSong dialogueSong in dialogueSongs) {
                 if (dialogueSong.songName == songName) {
-                    AudioManager.Instance.Allmusic.setParameterByName("transition", (float) dialogueSong.songNumber);
+                    AudioManager.Instance.SetTransition((float) dialogueSong.songNumber);
                     songPlaying = true;
                     break;
                 }
@@ -317,7 +317,7 @@ public class DialogueHandler : MonoBehaviour
             emotionsQueue.Enqueue(text);
         }
 
-        Debug.Log(dialogueQueue.Count);
+        // Debug.Log(dialogueQueue.Count);
         dialogueRunning = true;
         firstLine = true;
 
@@ -329,7 +329,7 @@ public class DialogueHandler : MonoBehaviour
         StopAllCoroutines();
         AudioManager.Instance.StopMusic(Dialogue);
         if (songPlaying) {
-            AudioManager.Instance.Allmusic.setParameterByName("transition", 1f);
+            AudioManager.Instance.SetTransition(1f);
             songPlaying = false;
         }
         while(dialogueQueue.Count > 0) {

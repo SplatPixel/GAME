@@ -185,7 +185,7 @@ public class TriggerDialogue : MonoBehaviour
         if (isFinal)
         {
             StateMachineGame.Instance.ChangeState(GameState.Cutscene);
-            AudioManager.Instance.Allmusic.setParameterByName("transition", 9f);
+            AudioManager.Instance.SetTransition(9f);
             if (PlayerStateMachine.Instance.inventory.search("piece of yarn") == 3)
             {
                 RuntimeManager.StudioSystem.setParameterByName("cat ending", 1f);

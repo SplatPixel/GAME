@@ -20,7 +20,7 @@ public class PlayerRespawner : MonoBehaviour
 
         // foreach (var r in player.GetComponentsInChildren<Renderer>(true)) r.enabled = true;
         // foreach (var c in player.GetComponentsInChildren<Collider2D>(true)) c.enabled = true;
-        AudioManager.Instance.Allmusic.setParameterByName("transition", 1f); // set the music back to normal
+        AudioManager.Instance.SetTransition(1f); // set the music back to normal
         Transform spawn;
         spawn = actSpawns[(int) StateMachineGame.Instance.ReturnCurrentAct()];
         if (spawn != hubSpawn)
