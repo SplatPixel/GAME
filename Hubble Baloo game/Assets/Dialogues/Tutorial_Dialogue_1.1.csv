@@ -5,12 +5,12 @@ Duncan,pissed,As you remind me.
 Arik,pissed,Excuse me; boy?
 Duncan,neutral,Sir; yes; sir.
 Arik,neutral,Very good.
-Arik,neutraltalk,Now get the fuck out of my control room and make yourself useful.
+Arik,neutraltalk,Now get the fuck out of my cockpit and make yourself useful.
 Duncan,pissed,How may I be of service; sir?
-Arik,neutral,By leaving my cockpit! Head to bed; and do whatever you do. I don't care.
-Arik,neutraltalk,If I need you for repairs for any holes in the ship; so we can continue to breathe only oxygen; I'll ring you.
+Arik,neutral,By leaving! Head to bed; and do whatever you do. I don't care.
+Arik,neutraltalk,If I need you to patch any holes in the ship; so we can continue to breathe only oxygen; I'll ring you.
 Duncan,neutraltalk,Is Lyra--
-Arik,worried,She's in the cafeteria. Check in with her before you head off.
+Arik,worried,She's in the mess hall. Check in with her before you head off.
 Arik,pissed,Now; get the hell out! Straight down; son!
 Izzy,smirk,We'll continue later; Duncan.
 Duncan,pissed,Alright...
