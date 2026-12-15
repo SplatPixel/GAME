@@ -109,11 +109,14 @@
 	</object>
 	<object class="SingleSound" id="{4748a631-b23a-42ab-872c-6f69b77de6a2}">
 		<property name="start">
-			<value>153.90837236152291</value>
+			<value>152.84404252291105</value>
 		</property>
 		<property name="length">
-			<value>77.531428571428592</value>
+			<value>44.155957477088947</value>
 		</property>
+		<relationship name="fadeOutCurve">
+			<destination>{cc434f03-5e68-4941-9294-35e5fed86630}</destination>
+		</relationship>
 		<relationship name="audioFile">
 			<destination>{7f16a53a-1ccd-4936-8876-b21b1323efe1}</destination>
 		</relationship>
@@ -220,6 +223,14 @@
 			<destination>{6024ac2e-3a67-45de-8082-8e4a75bbe62f}</destination>
 		</relationship>
 	</object>
+	<object class="FadeCurve" id="{cc434f03-5e68-4941-9294-35e5fed86630}">
+		<relationship name="startPoint">
+			<destination>{6a8f34c3-717c-447c-b9cd-9e4f5985d4b3}</destination>
+		</relationship>
+		<relationship name="endPoint">
+			<destination>{dd0caaf9-5c66-4dae-a5d1-dec0cf26b4d6}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusEffectChain" id="{1df983fc-b730-4879-afd8-38705f312fcb}">
 		<relationship name="effects">
 			<destination>{d8046c04-4326-4ce7-b269-2278b110198e}</destination>
@@ -271,6 +282,25 @@
 	<object class="AutomationPoint" id="{6024ac2e-3a67-45de-8082-8e4a75bbe62f}">
 		<property name="position">
 			<value>146.12235160107815</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{6a8f34c3-717c-447c-b9cd-9e4f5985d4b3}">
+		<property name="position">
+			<value>184</value>
+		</property>
+		<property name="value">
+			<value>1</value>
+		</property>
+		<property name="curveShape">
+			<value>0.25471893</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{dd0caaf9-5c66-4dae-a5d1-dec0cf26b4d6}">
+		<property name="position">
+			<value>197</value>
 		</property>
 		<property name="value">
 			<value>0</value>
