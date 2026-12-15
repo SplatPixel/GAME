@@ -39698,7 +39698,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1684117702807019791, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 9.66
+      value: 9.76
       objectReference: {fileID: 0}
     - target: {fileID: 1684117702807019791, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -54757,7 +54757,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1684117702807019791, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 7.95
+      value: 7.857
       objectReference: {fileID: 0}
     - target: {fileID: 1684117702807019791, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -70693,6 +70693,10 @@ PrefabInstance:
       value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
+      propertyPath: CollisionModule.collidesWith.m_Bits
+      value: 479
+      objectReference: {fileID: 0}
+    - target: {fileID: 2942818191420059955, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[0].value
       value: 1
       objectReference: {fileID: 0}
@@ -76630,7 +76634,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1684117702807019791, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 11.72
+      value: 11.77
       objectReference: {fileID: 0}
     - target: {fileID: 1684117702807019791, guid: 7dad3d23873859f48bf7419d12dfe0e3, type: 3}
       propertyPath: m_LocalPosition.z
