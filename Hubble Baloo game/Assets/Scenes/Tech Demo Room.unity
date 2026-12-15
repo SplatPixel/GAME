@@ -105321,24 +105321,26 @@ MonoBehaviour:
       yPos: 17.34
       character: 0
       dialogueInfo:
-        files: []
+        files:
+        - {fileID: 4900000, guid: 7043f39559695f8408cccd73bd1007da, type: 3}
         requirement: 
         songName: 
         jsImage: {fileID: 0}
         backgroundImage: {fileID: 0}
         progressesDialogue: 0
-      exhaustedDialogue: {fileID: 0}
+      exhaustedDialogue: {fileID: 4900000, guid: fb91cb9e640747a419498ed89e6d7193, type: 3}
     - xPos: -0.2
       yPos: 17.34
       character: 2
       dialogueInfo:
-        files: []
+        files:
+        - {fileID: 4900000, guid: ce693b58ab19b81459d5f46def626139, type: 3}
         requirement: 
         songName: 
         jsImage: {fileID: 0}
         backgroundImage: {fileID: 0}
         progressesDialogue: 0
-      exhaustedDialogue: {fileID: 0}
+      exhaustedDialogue: {fileID: 4900000, guid: ce3a6440c1639584db2c17c0b0974f5d, type: 3}
     - xPos: -1.21
       yPos: -4.13
       character: 1
@@ -113711,7 +113713,7 @@ MonoBehaviour:
   player: {fileID: 4014391734367251554}
   playerTimerExtension: 3
   keepOpenProx: 1
-  ActsToChange: 05000000
+  ActsToChange: 050000000b000000
   reasonsForNoOpen:
   - 
   - 
