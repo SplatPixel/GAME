@@ -105090,7 +105090,7 @@ MonoBehaviour:
         files:
         - {fileID: 4900000, guid: 9e51f012bb2ee834392b910c195bb4bb, type: 3}
         requirement: 
-        songName: 
+        songName: Izzy Song
         jsImage: {fileID: 0}
         backgroundImage: {fileID: 0}
         progressesDialogue: 0
