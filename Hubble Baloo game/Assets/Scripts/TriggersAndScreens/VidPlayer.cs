@@ -30,7 +30,7 @@ public class VidPlayer : MonoBehaviour
     private bool tabbedin = false;
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.C))
+        if (Input.anyKeyDown)
         {
             if (tabbedin)
             {                
